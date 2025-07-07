@@ -5,22 +5,41 @@ We are interested in finding the induced velocity at a reference point at $\vec{
 
 ## 3D Scenario
 
-Here, $ds$ represents an element along the curve of a vortex filament. For the case of bound body vortex filaments, this curve runs along the spanwise direction, whereas for shed wake vortex filaments, the curve runs in the flowwise direction.
+Here, $ds$ represents an element along the curve of a vortex filament. For the case of bound body vortex filaments, this curve runs along the spanwise direction, whereas for shed wake vortex filaments, the curve runs in the flow-wise direction.
 
-$$ \gamma(s) = \dfrac{d \Gamma(s)}{ds} \ , \  \Gamma = \int \gamma(s) ds $$
+```math
+ \gamma(s) = \dfrac{d \Gamma(s)}{ds} \ , \  \Gamma = \int \gamma(s) ds
+```
 
 The quantity $\vec{d\ell}$ represents the differential vector acting along the vortex filament curve at the location of the vortex of interest.
 
-$$ \vec{d\ell} = \dfrac{d\vec{x_k}}{ds}   $$
+```math
+ \vec{d\ell} = \dfrac{d\vec{x_k}}{ds}
+```
 
 The vector $\vec{r}$ is the distance vector between $\vec{x}$, the position vector of the probe location, and $\vec{x_k}$, the position vector of the vortex of interest.
 
-$$ \vec{r} = (\vec{x}-\vec{x_k})  $$
+```math
+ \vec{r} = (\vec{x}-\vec{x_k})
+```
 
-$$ \vec{u_i}(\vec{x})= \dfrac{1}{4\pi} \int_{C} \gamma(s) \dfrac{\vec{d\ell} \times \vec{r}}{|\vec{r}|^3}     $$
+```math
+ \vec{u_i}(\vec{x})= \dfrac{1}{4\pi} \int_{C} \gamma(s) \dfrac{\vec{d\ell} \times \vec{r}}{|\vec{r}|^3}
+```
 
 ## 2D Scenario
 ### Bound Body Vortices
 In reducing flow to a two dimensional scenario, we reduce information to be per unit length in the spanwise direction. This has the effect of flattening bound body vortex filaments to vortex points and assuming a constant spanwise vortex strength distribution that can be represented by $\gamma_k$, with $\vec{d\ell}$ acting purely in the $\hat{k}$ direction. This flattening replaces the integral and results in the following formulation.
 
-$$ \vec{u_i}(\vec{x})= \dfrac{\gamma_k}{2\pi} \dfrac{\hat{k} \times \vec{r}}{|\vec{r}|^2}  $$   
+```math
+ \vec{u_i}(\vec{x})= \dfrac{\gamma_k}{2\pi} \dfrac{\hat{k} \times \vec{r}}{|\vec{r}|^2}
+``` 
+
+By converting to vector notation and redefining $\vec{r}$ = $dx\hat{i} + dy\hat{j}$, this equation then becomes
+
+```math
+\vec{u_i}(x,y) = \dfrac{\gamma_k}{2\pi} \dfrac{1}{dx^2 + dy^2} \begin{bmatrix} -dy \\ dx\end{bmatrix}
+```
+
+
+
