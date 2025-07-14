@@ -23,7 +23,7 @@ By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{A} = 0$, the above 
 \nabla^2 \vec{A} = -\vec{\omega}
 ```
 
-This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$ over the domain of interest
+This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$
 ```math
 \vec{A}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV'
 ```
