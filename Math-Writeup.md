@@ -32,9 +32,14 @@ This is of the form of [Poisson's Equation] which can then be solved for the vec
 \vec{A}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV'
 ```
 
-Here, $\mathbf{x}$ denotes the position vector of the probe location where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $dV'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
+Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $dV'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
 ```math
-\vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left(\frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV' \right)
+\vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV' \right) = \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) dV'
+```
+
+Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule
+```math
+
 ```
 
 
