@@ -37,9 +37,12 @@ Here, $\mathbf{x}$ denotes the position vector of the field point where velocity
 \vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV' \right) = \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) dV'
 ```
 
-Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule
+Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\omega}(\mathbf{x}') = 0$
 ```math
-
+\nabla \times \left( \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) = \frac{1}{|\mathbf{x}-\mathbf{x}'|} \left( \nabla \times \vec{\omega}(\mathbf{x}') \right) + \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\omega}(\mathbf{x}') = \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\omega}(\mathbf{x}')
+```
+```math
+\nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\omega}(\mathbf{x}') = - \frac{(\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} \times \vec{\omega}(\mathbf{x}') = \vec{\omega}(\mathbf{x}') \times \frac{(\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3}
 ```
 
 
