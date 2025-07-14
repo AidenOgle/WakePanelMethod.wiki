@@ -1,3 +1,7 @@
+# Derivation of Vortex-Induced Velocity Equation
+
+## General 3D Flow Scenario
+
 From the definition of vorticity
 ```math
 \vec{\omega} \equiv \nabla \times \vec{u}
@@ -30,6 +34,16 @@ This is of the form of [Poisson's Equation] which can then be solved for the vec
 
 
 
+# 2D Flow Scenario
+
+For the 2D flow scenario, the general vector potential $A$ becomes the scalar [stream function] $\psi$ oriented orthogonal to the flow plane
+```math
+\vec{A} = \psi \hat{\mathbf{z}} 
+```
+
+
+
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
 [Coloumb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
+[stream function]: https://en.wikipedia.org/wiki/Stream_function#In_terms_of_vector_potential_and_stream_surfaces
