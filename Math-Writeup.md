@@ -23,7 +23,11 @@ By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{A} = 0$, the above 
 \nabla^2 \vec{A} = -\vec{\omega}
 ```
 
-This is of the form of [Poisson's Equation]
+This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$ over the domain of interest
+```math
+\vec{A}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV'
+```
+
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
