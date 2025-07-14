@@ -34,7 +34,7 @@ This is of the form of [Poisson's Equation] which can then be solved for the vec
 
 
 
-# 2D Flow Scenario
+## 2D Flow Scenario
 
 For the 2D flow scenario, the general vector potential $A$ becomes the scalar [stream function] $\psi$ oriented orthogonal to the flow plane
 ```math
