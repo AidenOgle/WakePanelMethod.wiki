@@ -93,7 +93,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 \nabla^2 \psi(x,y) &= - \omega(x,y)
 \end{aligned}
 ```
-
+Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
 
 
 
@@ -102,3 +102,4 @@ By evaluating the definition of vorticity using this formulation of the stream f
 [Coloumb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
 [stream function]: https://en.wikipedia.org/wiki/Stream_function#In_terms_of_vector_potential_and_stream_surfaces
+[Green's function]: https://en.wikipedia.org/wiki/Green%27s_function
