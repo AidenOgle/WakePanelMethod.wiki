@@ -77,7 +77,7 @@ v(x,y) = -\frac{d\psi}{dx} ,\qquad
 \vec{\mathbf{u}}(x,y) = \nabla \psi(x,y) \times \hat{\mathbf{z}}
 ```
 
-Applying these expressions to the definition of vorticity results in the following expressions
+By evaluating the definition of vorticity using this formulation of the stream function, we arrive at an expression in the form of Poisson's equation
 
 ```math
 \vec{\boldsymbol{\omega}}(x,y) \equiv \nabla \times \vec{\mathbf{u}}(x,y)
@@ -89,7 +89,8 @@ Applying these expressions to the definition of vorticity results in the followi
 \begin{aligned}
 \omega(x,y) &= \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \\
 &= - \frac{\partial^2 \psi(x,y)}{\partial x^2} - \frac{\partial^2 \psi(x,y)}{\partial y^2} \\
-&= -\nabla^2 \psi(x,y)
+&= -\nabla^2 \psi(x,y) \\
+- \omega(x,y) &= \nabla^2 \psi(x,y)
 \end{aligned}
 ```
 
