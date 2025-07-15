@@ -90,7 +90,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 \omega(x,y) &= \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \\
 &= - \frac{\partial^2 \psi(x,y)}{\partial x^2} - \frac{\partial^2 \psi(x,y)}{\partial y^2} \\
 &= -\nabla^2 \psi(x,y) \\
-- \omega(x,y) &= \nabla^2 \psi(x,y)
+\nabla^2 \psi(x,y) &= - \omega(x,y)
 \end{aligned}
 ```
 
