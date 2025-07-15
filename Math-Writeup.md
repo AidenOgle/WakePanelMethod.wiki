@@ -62,6 +62,9 @@ For the 2D flow scenario, the general vector potential $A$ becomes the scalar [s
 
 
 
+
+
+
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
 [Coloumb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
