@@ -85,6 +85,13 @@ Applying these expressions to the definition of vorticity results in the followi
 ```math
 \left[ \omega(x,y) = \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \right] \hat{\mathbf{z}}
 ```
+```math
+\begin{aligned}
+\omega(x,y) &= \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \\
+&= - \frac{\partial^2 \psi(x,y)}{\partial x^2} - \frac{\partial^2 \psi(x,y)}{\partial y^2} \\
+&= -\nabla^2 \psi(x,y)
+\end{aligned}
+```
 
 
 
