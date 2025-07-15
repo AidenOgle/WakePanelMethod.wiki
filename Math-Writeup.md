@@ -12,7 +12,7 @@ with the assumption of incompressibility (divergence free vector field)
 \nabla \cdot \vec{\mathbf{u}} = 0
 ```
 
-Via [Helmholtz Decomposition] and the above assumption, the velocity field can be written as the curl of a vector potential $A$
+Via [Helmholtz Decomposition] and the above assumption, the velocity field can be written as the curl of a vector potential $\vec{\mathbf{A}}$
 ```math
 \vec{\mathbf{u}} = \nabla \times \vec{\mathbf{A}}
 ```
@@ -22,17 +22,17 @@ Substituted into the vorticity equation
 \vec{\boldsymbol{\omega}} = \nabla \times (\nabla \times \vec{\mathbf{A}}) = \nabla (\nabla \cdot \vec{\mathbf{A}}) - \nabla^2 \vec{\mathbf{A}}
 ```
 
-By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{A} = 0$, the above equation simplifies to 
+By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, the above equation simplifies to 
 ```math
 \nabla^2 \vec{\mathbf{A}} = -\vec{\boldsymbol{\omega}}
 ```
 
-This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$
+This is of the form of [Poisson's Equation] which can then be solved for the vector potential $\vec{\mathbf{A}}$
 ```math
 \vec{\mathbf{A}}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} d^3 \mathbf{x}'
 ```
 
-Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $d^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
+Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $d^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}(\mathbf{x}) &= \nabla \times \vec{\mathbf{A}}(\mathbf{x}) \\
