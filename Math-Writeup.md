@@ -63,24 +63,27 @@ This results in the final generalized equation for vortex induced velocity in 3D
 ## 2D Flow Scenario
 For the 2D flow scenario, the fluid flow is only considered in the Cartesian plane $(x,y)$, with the velocity and vorticity fields resolving to the following forms
 ```math
-\vec{\mathbf{u}}(x,y) = \begin{pmatrix} u(x,y) \\ v(x,y) \\ 0 \end{pmatrix} \qquad
-\vec{\boldsymbol{\omega}} = \begin{pmatrix} 0 \\ 0 \\ \omega(x,y) \end{pmatrix}
+\vec{\mathbf{u}}(x,y) = \begin{bmatrix} u(x,y) \\ v(x,y) \\ 0 \end{bmatrix} \qquad
+\vec{\boldsymbol{\omega}} = \begin{bmatrix} 0 \\ 0 \\ \omega(x,y) \end{bmatrix}
 ```
 
 
 
 Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention
 ```math
-\vec{\mathbf{A}} = \begin{pmatrix} 0 \\ 0 \\ \psi(x,y) \end{pmatrix} ,\qquad
+\vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
 u(x,y) = \frac{d\psi}{dy} \qquad
 v(x,y) = -\frac{d\psi}{dx} ,\qquad
 \vec{\mathbf{u}}(x,y) = \nabla \psi(x,y) \times \hat{\mathbf{z}}
 ```
 
+Applying these expressions to the definition of vorticity results in the following expressions
+
 ```math
-\begin{aligned}
-\vec{\boldsymbol{\omega}}(x,y) = \nabla \times \vec{\mathbf{u}}(x,y)
-\end{aligned}
+\vec{\boldsymbol{\omega}}(x,y) \equiv \nabla \times \vec{\mathbf{u}}(x,y)
+```
+```math
+\left[ \omega(x,y) = \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \right] \hat{\mathbf{z}}
 ```
 
 
