@@ -94,7 +94,9 @@ By evaluating the definition of vorticity using this formulation of the stream f
 \end{aligned}
 ```
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
-
+```math
+\psi(\mathbf{x}) = \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}'
+```
 
 
 
