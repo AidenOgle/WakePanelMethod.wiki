@@ -61,15 +61,16 @@ This results in the final generalized equation for vortex induced velocity in 3D
 
 
 ## 2D Flow Scenario
+For the 2D flow scenario, the fluid flow is only considered in the Cartesian plane $(x,y)$, with the velocity and vorticity fields resolving to the following forms
+```math
+\vec{u}(x,y) = \begin{pmatrix} u(x,y) \\ v(x,y) \\ 0 \end{pmatrix}
+```
+
+
 
 For the 2D flow scenario, the general vector potential $A$ becomes the scalar [stream function] $\psi$ oriented orthogonal to the flow plane
 ```math
 \vec{A} = \psi \hat{\mathbf{z}} 
-```
-
-
-```math
-\vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}d^3 \mathbf{x}' \right) = \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) d^3 \mathbf{x}'
 ```
 
 
