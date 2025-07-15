@@ -29,12 +29,12 @@ By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{A} = 0$, the above 
 
 This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$
 ```math
-\vec{A}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV'
+\vec{A}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} d^3 \mathbf{x}'
 ```
 
-Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $dV'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
+Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $d^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
 ```math
-\vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}dV' \right) = \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) dV'
+\vec{u}(\mathbf{x}) = \nabla \times \vec{A}(\mathbf{x}) = \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}d^3 \mathbf{x}' \right) = \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) d^3 \mathbf{x}'
 ```
 
 Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\omega}(\mathbf{x}') = 0$
@@ -47,7 +47,7 @@ Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the a
 
 This results in the final generalized equation for vortex induced velocity in 3D space
 ```math
-\vec{u}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\omega}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} dV'
+\vec{u}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\omega}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} d^3 \mathbf{x}'
 ```
 
 
