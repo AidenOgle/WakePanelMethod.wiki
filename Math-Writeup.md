@@ -4,7 +4,7 @@
 
 From the definition of vorticity
 ```math
-\vec{\omega} \equiv \nabla \times \vec{\mathbf{u}}
+\vec{\boldsymbol{\omega}} \equiv \nabla \times \vec{\mathbf{u}}
 ```
 
 with the assumption of incompressibility (divergence free vector field)
@@ -19,42 +19,42 @@ Via [Helmholtz Decomposition] and the above assumption, the velocity field can b
 
 Substituted into the vorticity equation
 ```math
-\vec{\omega} = \nabla \times (\nabla \times \vec{\mathbf{A}}) = \nabla (\nabla \cdot \vec{\mathbf{A}}) - \nabla^2 \vec{\mathbf{A}}
+\vec{\boldsymbol{\omega}} = \nabla \times (\nabla \times \vec{\mathbf{A}}) = \nabla (\nabla \cdot \vec{\mathbf{A}}) - \nabla^2 \vec{\mathbf{A}}
 ```
 
 By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{A} = 0$, the above equation simplifies to 
 ```math
-\nabla^2 \vec{\mathbf{A}} = -\vec{\omega}
+\nabla^2 \vec{\mathbf{A}} = -\vec{\boldsymbol{\omega}}
 ```
 
 This is of the form of [Poisson's Equation] which can then be solved for the vector potential $A$
 ```math
-\vec{\mathbf{A}}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} d^3 \mathbf{x}'
+\vec{\mathbf{A}}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} d^3 \mathbf{x}'
 ```
 
 Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $d^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $A$ into the original decomposition
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}(\mathbf{x}) &= \nabla \times \vec{\mathbf{A}}(\mathbf{x}) \\
-&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}d^3 \mathbf{x}' \right) \\
-&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) d^3 \mathbf{x}'
+&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|}d^3 \mathbf{x}' \right) \\
+&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) d^3 \mathbf{x}'
 \end{aligned}
 ```
 
-Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\omega}(\mathbf{x}') = 0$
+Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') = 0$
 ```math
 \begin{aligned}
-\nabla \times \left( \frac{\vec{\omega}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) 
-&= \frac{1}{|\mathbf{x}-\mathbf{x}'|} \left( \nabla \times \vec{\omega}(\mathbf{x}') \right) + \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\omega}(\mathbf{x}') \\ 
-&= \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\omega}(\mathbf{x}') \\
-&= - \frac{(\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} \times \vec{\omega}(\mathbf{x}') \\
-&= \frac{\vec{\omega}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3}
+\nabla \times \left( \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) 
+&= \frac{1}{|\mathbf{x}-\mathbf{x}'|} \left( \nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \right) + \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\ 
+&= \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
+&= - \frac{(\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
+&= \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3}
 \end{aligned}
 ```
 
 This results in the final generalized equation for vortex induced velocity in 3D space
 ```math
-\vec{\mathbf{u}}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\omega}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} d^3 \mathbf{x}'
+\vec{\mathbf{u}}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} d^3 \mathbf{x}'
 ```
 
 
