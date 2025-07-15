@@ -69,13 +69,22 @@ For the 2D flow scenario, the fluid flow is only considered in the Cartesian pla
 
 
 
-Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane
+Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention
 ```math
 \vec{\mathbf{A}} = \begin{pmatrix} 0 \\ 0 \\ \psi(x,y) \end{pmatrix} ,\qquad
 u(x,y) = \frac{d\psi}{dy} \qquad
 v(x,y) = -\frac{d\psi}{dx} ,\qquad
-\vec{\mathbf{u}}(x,y) = \nabla^\perp \psi(x,y)
+\vec{\mathbf{u}}(x,y) = \nabla \psi(x,y) \times \hat{\mathbf{z}}
 ```
+
+```math
+\begin{aligned}
+\vec{\boldsymbol{\omega}}(x,y) = \nabla \times \vec{\mathbf{u}}(x,y)
+\end{aligned}
+```
+
+
+
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
