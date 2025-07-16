@@ -147,7 +147,7 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet] as shown below
 
 <p align="center">
-<img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" width="300"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vortex_filament_%28Biot-Savart_law_illustration%29.png" alt="Vortex Filament" height="300"/><img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" height="300"/>
 </p>
 
 ***
