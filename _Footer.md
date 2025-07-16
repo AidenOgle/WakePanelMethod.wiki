@@ -1,1 +1,0 @@
-[1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve
