@@ -22,7 +22,7 @@ Substituted into the vorticity equation
 \vec{\boldsymbol{\omega}} = \nabla \times (\nabla \times \vec{\mathbf{A}}) = \nabla (\nabla \cdot \vec{\mathbf{A}}) - \nabla^2 \vec{\mathbf{A}}
 ```
 
-By applying the [Coloumb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, the above equation simplifies to 
+By applying the [Coulomb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, the above equation simplifies to 
 ```math
 \nabla^2 \vec{\mathbf{A}} = -\vec{\boldsymbol{\omega}}
 ```
@@ -143,6 +143,9 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 ```
 
 # Resolving Vortex Filaments to 2D
+
+The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet], an examble of which is shown below
+
 <p align="center">
 <img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" width="300"/>
 </p>
@@ -153,8 +156,10 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
-[Coloumb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
+[Coulomb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
 [stream function]: https://en.wikipedia.org/wiki/Stream_function#In_terms_of_vector_potential_and_stream_surfaces
 [Green's function]: https://en.wikipedia.org/wiki/Green%27s_function
 [Biot-Savart law]: https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law#Aerodynamics_applications
+[Vortex Filaments]: https://farside.ph.utexas.edu/teaching/336L/Fluidhtml/node61.html
+[Vortex Sheet]: https://en.wikipedia.org/wiki/Vortex_sheet
