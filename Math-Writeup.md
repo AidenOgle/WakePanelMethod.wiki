@@ -150,7 +150,10 @@ The fundamental principle of the panel method involves the discretization of the
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vortex_filament_%28Biot-Savart_law_illustration%29.png" alt="Vortex Filament" height="300"/><img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" height="300"/>
 </p>
 
-The 
+The 'strength' of a vortex filament is represented by its circulation $\Gamma$ acting in the local axial direction of the filament. This term is sometimes alternatively described as 'vortex intensity' and 'vortex flux'
+```math
+\Gamma = \oint_C \mathbf{u} ds = \iint_A \boldsymbol{\omega} \cdot \mathbf{n} dS
+```
 
 ***
 
