@@ -98,6 +98,15 @@ Solving in the same manner as in the 3D flow scenario using a [Green's function]
 \psi(\mathbf{x}) = \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}'
 ```
 
+This solution for the stream function can then be used to evaluate the expression for induced velocity
+```math
+\begin{aligned}
+\vec{\mathbf{u}}(\mathbf{x}) &= \hat{\mathbf{z}} \times \nabla \psi(x,y) \\
+&= \hat{\mathbf{z}} \times \nabla \left( \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}' \right) \\
+&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla ln|\mathbf{x} - \mathbf{x}'| \right) d^2 \mathbf{x}' \\
+&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{|\mathbf{x} - \mathbf{x}'|^2} \right) d^2 \mathbf{x}' \\
+\end{aligned}
+```
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
