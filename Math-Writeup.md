@@ -72,9 +72,9 @@ For the 2D flow scenario, the fluid flow is only considered in the Cartesian pla
 Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention
 ```math
 \vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
-u(x,y) = -\frac{d\psi}{dy} \qquad
-v(x,y) = \frac{d\psi}{dx} ,\qquad
-\vec{\mathbf{u}}(x,y) = \hat{\mathbf{z}} \times \nabla \psi(x,y)
+u(x,y) = \frac{d\psi}{dy} \qquad
+v(x,y) = -\frac{d\psi}{dx} ,\qquad
+\vec{\mathbf{u}}(x,y) = \nabla \psi(x,y) \times \hat{\mathbf{z}}
 ```
 
 By evaluating the definition of vorticity using this formulation of the stream function, we arrive at an expression in the form of Poisson's equation
@@ -88,21 +88,23 @@ By evaluating the definition of vorticity using this formulation of the stream f
 ```math
 \begin{aligned}
 \omega(x,y) &= \frac{\partial v(x,y)}{\partial x} - \frac{\partial u(x,y)}{\partial y} \\
-&= \frac{\partial^2 \psi(x,y)}{\partial x^2} + \frac{\partial^2 \psi(x,y)}{\partial y^2} \\
-&= \nabla^2 \psi(x,y) \\
-\nabla^2 \psi(x,y) &= \omega(x,y)
+&= -\frac{\partial^2 \psi(x,y)}{\partial x^2} - \frac{\partial^2 \psi(x,y)}{\partial y^2} \\
+&= -\nabla^2 \psi(x,y) \\
+\nabla^2 \psi(x,y) &= -\omega(x,y)
 \end{aligned}
 ```
-Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function. Our choice of sign convention above for the stream function results in directionality being consistent with the 3D scenario.
+
+Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
 ```math
-\psi(\mathbf{x}) = \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}'
+\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
 ```math
 \begin{aligned}
-\vec{\mathbf{u}}(\mathbf{x}) &= \hat{\mathbf{z}} \times \nabla \psi(x,y) \\
-&= \hat{\mathbf{z}} \times \nabla \left( \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}' \right) \\
+\vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(x,y) \times \hat{\mathbf{z}} \\
+&= - \hat{\mathbf{z}} \times \nabla \psi(x,y) \\
+&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}' \right) \\
 &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla ln|\mathbf{x} - \mathbf{x}'| \right) d^2 \mathbf{x}' \\
 &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{|\mathbf{x} - \mathbf{x}'|^2} \right) d^2 \mathbf{x}' \\
 \end{aligned}
