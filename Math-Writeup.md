@@ -69,7 +69,7 @@ For the 2D flow scenario, the fluid flow is only considered in the Cartesian pla
 
 
 
-Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention
+Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention <sup>[1](#footnote-1)</sup>
 ```math
 \vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
 u(x,y) = \frac{d\psi}{dy} \qquad
