@@ -128,6 +128,19 @@ If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we ca
 ```math
 \omega(x_k,y_k) = \Gamma \delta(x_k - x_0) \delta(y_k - y_0)
 ```
+```math
+\vec{\mathbf{u}}(x,y) = \frac{\Gamma}{2 \pi} \left( \frac{1}{(x-x_0)^2 + (y-y_0)^2} \right) \begin{bmatrix} -(y-y_0) \\ (x-x_0) \end{bmatrix}
+```
+
+This yields the [Biot-Savart law] result for the velocity induced by a point vortex in 2D space
+```math
+\vec{\mathbf{u}}(x,y) = \frac{\Gamma}{2 \pi r} \hat{\boldsymbol{\theta}}
+```
+
+Furthermore, by using the linearity of the stream function, we can find the resultant induced velocity field created by the interaction of multiple point vortices by finding the algebraic sum of their stream functions and solving the resultant superposition. This resolves to
+```math
+\vec{\mathbf{u}}(x,y) = \sum_k \frac{\Gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+```
 
 ***
 
@@ -140,3 +153,4 @@ If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we ca
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
 [stream function]: https://en.wikipedia.org/wiki/Stream_function#In_terms_of_vector_potential_and_stream_surfaces
 [Green's function]: https://en.wikipedia.org/wiki/Green%27s_function
+[Biot-Savart law]: https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law#Aerodynamics_applications
