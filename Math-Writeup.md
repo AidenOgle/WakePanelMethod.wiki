@@ -45,7 +45,7 @@ Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the a
 ```math
 \begin{aligned}
 \nabla \times \left( \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) 
-&= \frac{1}{|\mathbf{x}-\mathbf{x}'|} \left( \nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \right) + \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\ 
+&= \frac{1}{|\mathbf{x}-\mathbf{x}'|} \cancelto{0}{\left( \nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \right)} + \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\ 
 &= \nabla \left( \frac{1}{|\mathbf{x}-\mathbf{x}'|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
 &= - \frac{(\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
 &= \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3}
