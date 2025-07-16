@@ -12,7 +12,7 @@ with the assumption of incompressibility (divergence free vector field)
 \nabla \cdot \vec{\mathbf{u}} = 0
 ```
 
-Via [Helmholtz Decomposition] and the above assumption, the velocity field can be written as the curl of a vector potential $\vec{\mathbf{A}}$
+Via [Helmholtz Decomposition] and the above assumption, the velocity field can be written as the curl of a [Vector Potential] $\vec{\mathbf{A}}$
 ```math
 \vec{\mathbf{u}} = \nabla \times \vec{\mathbf{A}}
 ```
@@ -150,6 +150,8 @@ The fundamental principle of the panel method involves the discretization of the
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vortex_filament_%28Biot-Savart_law_illustration%29.png" alt="Vortex Filament" height="300"/><img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" height="300"/>
 </p>
 
+A key property of vortex filaments is that circulation $\Gamma$ is inherently constant along their length
+
 ***
 
 <a name="footnote-1"></a> 
@@ -157,6 +159,7 @@ The fundamental principle of the panel method involves the discretization of the
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
+[Vector Potential]: https://en.wikipedia.org/wiki/Vector_potential
 [Coulomb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
 [Poisson's Equation]: https://en.wikipedia.org/wiki/Poisson%27s_equation
 [stream function]: https://en.wikipedia.org/wiki/Stream_function#In_terms_of_vector_potential_and_stream_surfaces
