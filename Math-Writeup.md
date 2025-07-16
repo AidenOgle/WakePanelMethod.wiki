@@ -124,6 +124,11 @@ The $\hat{\mathbf{z}} \times \hat{\mathbf{r}}$ term indicates that the induced v
 \vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} dx_k dy_k
 ```
 
+If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we can represent the vorticity field with the following expression which can then be integrated over
+```math
+\omega(x_k,y_k) = \Gamma \delta(x_k - x_0) \delta(y_k - y_0)
+```
+
 ***
 
 <a name="footnote-1"></a> 
