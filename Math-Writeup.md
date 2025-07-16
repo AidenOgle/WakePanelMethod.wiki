@@ -142,6 +142,10 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\Gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
 
+# Resolving Vortex Filaments to 2D
+<p align="center">
+<img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" width="300"/>
+</p>
 ***
 
 <a name="footnote-1"></a> 
