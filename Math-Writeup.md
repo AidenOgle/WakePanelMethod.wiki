@@ -144,11 +144,12 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 
 # Resolving Vortex Filaments to 2D
 
-The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet], an examble of which is shown below
+The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet] as shown below
 
 <p align="center">
 <img src="https://docs.qblade.org/_images/wake_lattice.png" alt="Vortex Sheet" width="300"/>
 </p>
+
 ***
 
 <a name="footnote-1"></a> 
