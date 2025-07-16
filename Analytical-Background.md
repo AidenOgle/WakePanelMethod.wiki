@@ -160,6 +160,7 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
+This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament
 
 ***
 
