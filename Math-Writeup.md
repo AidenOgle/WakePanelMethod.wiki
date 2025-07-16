@@ -1,4 +1,4 @@
-# Derivation of Vortex-Induced Velocity Equation
+# Derivation of Vortex Biot-Savart equation
 
 ## General 3D Flow Scenario
 
