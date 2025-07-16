@@ -116,11 +116,13 @@ We can further simplify this expression by evaluating the position vectors $\mat
 ```
 
 ```math
-\begin{aligned}
-\vec{\mathbf{u}}(x,y) &= \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{|\mathbf{r}|} \right) dx_k dy_k \\
-\end{aligned}
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{|\mathbf{r}|} \right) dx_k dy_k
 ```
 
+The $\hat{\mathbf{z}} \times \hat{\mathbf{r}}$ term indicates that the induced velocity is directed tangentially to the radial distance to the vorticity source. This expression can be evaluated for Cartesian vectors
+```math
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} dx_k dy_k
+```
 
 ***
 
