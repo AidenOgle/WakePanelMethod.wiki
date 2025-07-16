@@ -110,12 +110,18 @@ This solution for the stream function can then be used to evaluate the expressio
 \end{aligned}
 ```
 
+We can further simplify this expression by evaluating the position vectors $\mathbf{x}$ and $\mathbf{x}'$ in Cartesian $(x,y)$ space
+```math
+\begin{aligned}
+\vec{\mathbf{u}}(x,y) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{|\mathbf{x} - \mathbf{x}'|^2} \right) d^2 \mathbf{x}' \\
+\end{aligned}
+```
 
 
 ***
 
 <a name="footnote-1"></a> 
-[1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve
+[1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
