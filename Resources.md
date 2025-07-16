@@ -1,1 +1,2 @@
 * https://farside.ph.utexas.edu/teaching/336L/Fluidhtml/node68.html#s2d
+* https://www.researchgate.net/publication/299644832_The_Origin_of_Lift_Revisited_I_A_Complete_Physical_Theory
