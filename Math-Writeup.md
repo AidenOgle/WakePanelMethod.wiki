@@ -112,6 +112,8 @@ This solution for the stream function can then be used to evaluate the expressio
 
 
 
+***
+
 <a name="footnote-1"></a> 
 [1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve
 
