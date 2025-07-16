@@ -111,10 +111,10 @@ This solution for the stream function can then be used to evaluate the expressio
 ```
 
 
+
+<a name="footnote-1"></a> 
 [1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve
 
-### <a name="footnote-1"></a>Footnote 1
-This is the explanation of the footnote. [↩](#top)
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
 [Coloumb Gauge]: https://en.wikipedia.org/wiki/Gauge_fixing#Coulomb_gauge
