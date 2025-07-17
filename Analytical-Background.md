@@ -159,19 +159,18 @@ The 'strength' of a vortex filament is represented by its circulation $\Gamma$ a
 
 This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or 'vortex flux', with these terms also occasionally being used interchangeably with the closely related term $\gamma$, which can be defined as
 ```math
-\gamma = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
+\gamma(s) = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament. This will be useful in calculating the flow over a differential spanwise element of an infinite wing. The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments. By orienting the filaments in the spanwise direction orthogonal to the flow plane, they can be treated similar to point vortices and their strength found per unit length span
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments.
 
 <p align="center">
 <img height="300" alt="dealization-from-a-boundary-layer-to-a-vortex-sheet-to-a-bound-vortex" src="https://github.com/user-attachments/assets/21c6f594-c6e1-4cb0-b07d-80cece2cf611" />
 </p>
 
-This does have the consequence of causing the induced velocity field to be in terms of velocity per unit length span, as vortex strength is now tied directly to vortex filament length, and by extension, span length
 
 ```math
-\vec{\mathbf{u}}'(x,y) = \sum_k \frac{\gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+\vec{\mathbf{u}}'(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
 
 
