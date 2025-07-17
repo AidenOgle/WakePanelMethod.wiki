@@ -3,36 +3,43 @@
 ## General 3D Flow Scenario
 
 From the definition of vorticity
+
 ```math
 \vec{\boldsymbol{\omega}} \equiv \nabla \times \vec{\mathbf{u}}
 ```
 
 with the assumption of incompressibility (divergence free vector field)
+
 ```math
 \nabla \cdot \vec{\mathbf{u}} = 0
 ```
 
 Via [Helmholtz Decomposition] and the above assumption, the velocity field can be written as the curl of a [Vector Potential] $\vec{\mathbf{A}}$
+
 ```math
 \vec{\mathbf{u}} = \nabla \times \vec{\mathbf{A}}
 ```
 
 Substituted into the vorticity equation
+
 ```math
 \vec{\boldsymbol{\omega}} = \nabla \times (\nabla \times \vec{\mathbf{A}}) = \nabla (\nabla \cdot \vec{\mathbf{A}}) - \nabla^2 \vec{\mathbf{A}}
 ```
 
 By applying the [Coulomb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, the above equation simplifies to 
+
 ```math
 \nabla^2 \vec{\mathbf{A}} = -\vec{\boldsymbol{\omega}}
 ```
 
 This is of the form of [Poisson's Equation] which can then be solved for the vector potential $\vec{\mathbf{A}}$
+
 ```math
 \vec{\mathbf{A}}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} d^3 \mathbf{x}'
 ```
 
 Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $d^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
+
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}(\mathbf{x}) &= \nabla \times \vec{\mathbf{A}}(\mathbf{x}) \\
@@ -42,6 +49,7 @@ Here, $\mathbf{x}$ denotes the position vector of the field point where velocity
 ```
 
 Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') = 0$
+
 ```math
 \begin{aligned}
 \nabla \times \left( \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|} \right) 
@@ -53,6 +61,7 @@ Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the a
 ```
 
 This results in the final generalized equation for vortex induced velocity in 3D space
+
 ```math
 \vec{\mathbf{u}}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{|\mathbf{x}-\mathbf{x}'|^3} d^3 \mathbf{x}'
 ```
@@ -62,14 +71,14 @@ This results in the final generalized equation for vortex induced velocity in 3D
 
 ## 2D Flow Scenario
 For the 2D flow scenario, the fluid flow is only considered in the Cartesian plane $(x,y)$, with the velocity and vorticity fields resolving to the following forms
+
 ```math
 \vec{\mathbf{u}}(x,y) = \begin{bmatrix} u(x,y) \\ v(x,y) \\ 0 \end{bmatrix} \qquad
 \vec{\boldsymbol{\omega}} = \begin{bmatrix} 0 \\ 0 \\ \omega(x,y) \end{bmatrix}
 ```
 
-
-
 Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention <sup>[1](#footnote-1)</sup>
+
 ```math
 \vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
 u(x,y) = \frac{d\psi}{dy} \qquad
@@ -95,11 +104,13 @@ By evaluating the definition of vorticity using this formulation of the stream f
 ```
 
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
+
 ```math
 \psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| d^2 \mathbf{x}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
+
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(x,y) \times \hat{\mathbf{z}} \\
@@ -111,6 +122,7 @@ This solution for the stream function can then be used to evaluate the expressio
 ```
 
 We can further simplify this expression by evaluating the position vectors $\mathbf{x}$ and $\mathbf{x}'$ in Cartesian $(x,y)$ space
+
 ```math
 \vec{\mathbf{r}} = \mathbf{x} - \mathbf{x}' = \begin{bmatrix} x - x_k \\ y - y_k \\ 0 \end{bmatrix} , \qquad \frac{\mathbf{x} - \mathbf{x}'}{|\mathbf{x} - \mathbf{x}'|^2} = \frac{\vec{\mathbf{r}}}{|\mathbf{r}|^2} = \frac{\hat{\mathbf{r}}}{|\mathbf{r}|}
 ```
@@ -120,11 +132,13 @@ We can further simplify this expression by evaluating the position vectors $\mat
 ```
 
 The $\hat{\mathbf{z}} \times \hat{\mathbf{r}}$ term indicates that the induced velocity is directed tangentially to the radial distance to the vorticity source. This expression can be evaluated for Cartesian vectors
+
 ```math
 \vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} dx_k dy_k
 ```
 
 If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we can represent the vorticity field with the following expression which can then be integrated over
+
 ```math
 \omega(x_k,y_k) = \Gamma \delta(x_k - x_0) \delta(y_k - y_0)
 ```
@@ -133,11 +147,13 @@ If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we ca
 ```
 
 This yields the [Biot-Savart law] result for the velocity induced by a point vortex in 2D space
+
 ```math
 \vec{\mathbf{u}}(x,y) = \frac{\Gamma}{2 \pi r} \hat{\boldsymbol{\theta}}
 ```
 
 Furthermore, by using the linearity of the stream function, we can find the resultant induced velocity field created by the interaction of multiple point vortices by finding the algebraic sum of their stream functions and solving the resultant superposition. This resolves to the following expression taking the summation over all vortices $k$
+
 ```math
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\Gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
@@ -153,20 +169,23 @@ The fundamental principle of the panel method involves the discretization of the
 </p>
 
 The 'strength' of a vortex filament is represented by its circulation $\Gamma$ acting in the local axial direction of the filament
+
 ```math
 \Gamma = \oint_C \mathbf{u} ds = \iint_A \boldsymbol{\omega} \cdot \mathbf{n} dS
 ```
 
 This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or 'vortex flux', with these terms also occasionally being used interchangeably with the closely related term $\gamma$, which can be defined as
+
 ```math
 \gamma(s) = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. As above, we take the summation over all vortex-panel pairs $k$
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $|\Delta s|$<sup>[2](#footnote-2)</sup>, each with an associated bound vortex filament whose strength acts over the length of the panel. As above, we take the summation over all vortex-panel pairs $k$
 
 ```math
-\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k |\Delta s_k|}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
+
 
 The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments. The assumptions that allow for this abstraction form the basis for [thin airfoil theory]
 
@@ -181,6 +200,9 @@ The figure below shows different levels of how an airfoil can be abstracted into
 
 <a name="footnote-1"></a> 
 [1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
+
+<a name="footnote-2"></a>
+[2] The choice of magnitude is deliberate to emphasize that the arc length is unsigned and acts as an influence strength factor. The panel method typically applies the vortex sheet at the chord line, integrating from the leading to trailing edge. However, in setups where the panel coordinates are not monotonically increasing, this could potentially lead to confusion
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
