@@ -4,3 +4,4 @@
 * https://www.damtp.cam.ac.uk/user/hkm2/PDFs/Moffatt_2011_WorldScientific_Abitvdat_1.pdf
 * https://math.unm.edu/~nitsche/pubs/2006EMP.pdf
 * https://publications.lib.chalmers.se/records/fulltext/249148/local_249148.pdf
+* https://www.researchgate.net/publication/310462415_Unsteady_Aerodynamics_and_Vortex-sheet_Formation_of_A_Two-dimensional_Airfoil
