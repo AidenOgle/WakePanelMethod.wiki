@@ -160,7 +160,12 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament
+This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament. This will be useful in calculating the flow over a differential spanwise element of an infinite wing. The figure below shows a setup in which an airfoil is represented by bound vortex filaments applied to the camber line in the spanwise direction orthogonal to the flow plane
+
+<p align="center">
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyEObdGMtV6sbgLComlGaEL5AKoKbbF4MMPyvri6Rg45PiUVXg" alt="Bound Vortices" height="300"/>
+</p>
+
 
 ***
 
