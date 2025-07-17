@@ -162,14 +162,16 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament. This will be useful in calculating the flow over a differential spanwise element of an infinite wing. The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments. By orienting the filaments in the spanwise direction orthogonal to the flow plane, they can be treated similar to point vortices and their strength found per unit span length
+This $\gamma$ term functions as circulation per unit length, which allows us to represent the strength of a vortex formed by a differential element of a vortex filament. This will be useful in calculating the flow over a differential spanwise element of an infinite wing. The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments. By orienting the filaments in the spanwise direction orthogonal to the flow plane, they can be treated similar to point vortices and their strength found per unit length span
 
 <p align="center">
 <img height="300" alt="dealization-from-a-boundary-layer-to-a-vortex-sheet-to-a-bound-vortex" src="https://github.com/user-attachments/assets/21c6f594-c6e1-4cb0-b07d-80cece2cf611" />
 </p>
 
+This does have the consequence of causing the induced velocity field to be in terms of velocity per unit length span, as vortex strength is now tied directly to vortex filament length, and by extension, span length
+
 ```math
-\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+\vec{\mathbf{u}}'(x,y) = \sum_k \frac{\gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
 
 
