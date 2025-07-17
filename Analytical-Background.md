@@ -144,7 +144,7 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 
 
 
-# Resolving Vortex Filaments to 2D
+# Vortex Filaments and Discretization
 
 The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet] as shown below
 
