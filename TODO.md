@@ -12,7 +12,7 @@
   - [x] body
   - [x] vortexblob
   - [ ] plotting
-- [ ] update motion section as function and reqork how positioning is handled
+- [ ] update motion section as function and rework how positioning is handled
 - [x] Make sure kutta condition is being enforced correctly for closed bodies
 - [ ] bluff bodies handling, moveable wake separation point, Kutta Condition toggling
 - [ ] validate lift against tables
