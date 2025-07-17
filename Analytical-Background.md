@@ -142,6 +142,8 @@ Furthermore, by using the linearity of the stream function, we can find the resu
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\Gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
 
+
+
 # Resolving Vortex Filaments to 2D
 
 The fundamental principle of the panel method involves the discretization of the vorticity field surrounding a body into individual [Vortex Filaments], which can then be arranged into a [Vortex Sheet] as shown below
@@ -166,6 +168,9 @@ This $\gamma$ term functions as circulation per unit length, which allows us to 
 <img height="300" alt="dealization-from-a-boundary-layer-to-a-vortex-sheet-to-a-bound-vortex" src="https://github.com/user-attachments/assets/21c6f594-c6e1-4cb0-b07d-80cece2cf611" />
 </p>
 
+```math
+\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+```
 
 
 
