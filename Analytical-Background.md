@@ -180,7 +180,7 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma(s) = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $|\Delta s|$<sup>[2](#footnote-2)</sup>, each with an associated bound vortex filament whose strength acts over the length of the panel. As above, we take the summation over all vortex-panel pairs $k$
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. In 3D, this arc length is typically applied along the length of individual vortex filaments in the creation of a vortex sheet. However, we can slightly abuse the mathematical formulation and treat $ds$ instead as an effective radius/diameter that the vortex filament acts over. This will allow us to model a body as a series of discretized panels of length $|\Delta s|$<sup>[2](#footnote-2)</sup>, each with an associated bound vortex filament whose strength acts over the width of the panel. Conceptually, we treat each point vortex as a differential element of a vortex filament oriented orthogonal to the flow plane, and we integrate over their length of influence represented by panel width. As above, we can then find the total contribution from all panel-vortex pairs $k$ by taking the summation
 
 ```math
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k |\Delta s|_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
