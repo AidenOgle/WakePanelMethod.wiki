@@ -162,16 +162,18 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma(s) = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments.
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. 
+
+```math
+\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+```
+
+The figure below shows different levels of how an airfoil can be abstracted into the superposition of vortex filaments. The assumptions that allow for this abstraction form the basis for [thin airfoil theory]
 
 <p align="center">
 <img height="300" alt="dealization-from-a-boundary-layer-to-a-vortex-sheet-to-a-bound-vortex" src="https://github.com/user-attachments/assets/21c6f594-c6e1-4cb0-b07d-80cece2cf611" />
 </p>
 
-
-```math
-\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
-```
 
 
 
@@ -190,3 +192,4 @@ This $\gamma$ term functions as circulation per unit arc length, which allows us
 [Biot-Savart law]: https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law#Aerodynamics_applications
 [Vortex Filaments]: https://farside.ph.utexas.edu/teaching/336L/Fluidhtml/node61.html
 [Vortex Sheet]: https://en.wikipedia.org/wiki/Vortex_sheet
+[thin airfoil theory]: https://en.wikipedia.org/wiki/Airfoil#Thin_airfoil_theory
