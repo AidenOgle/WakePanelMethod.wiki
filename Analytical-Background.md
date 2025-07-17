@@ -170,7 +170,7 @@ This $\gamma$ term functions as circulation per unit arc length, which allows us
 
 
 ```math
-\vec{\mathbf{u}}'(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
+\vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
 
 
