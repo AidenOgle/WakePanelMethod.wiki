@@ -137,7 +137,7 @@ This yields the [Biot-Savart law] result for the velocity induced by a point vor
 \vec{\mathbf{u}}(x,y) = \frac{\Gamma}{2 \pi r} \hat{\boldsymbol{\theta}}
 ```
 
-Furthermore, by using the linearity of the stream function, we can find the resultant induced velocity field created by the interaction of multiple point vortices by finding the algebraic sum of their stream functions and solving the resultant superposition. This resolves to
+Furthermore, by using the linearity of the stream function, we can find the resultant induced velocity field created by the interaction of multiple point vortices by finding the algebraic sum of their stream functions and solving the resultant superposition. This resolves to the following expression taking the summation over all vortices $k$
 ```math
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\Gamma_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
 ```
@@ -162,7 +162,7 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma(s) = \frac{d\Gamma}{ds} = \lim_{dr \to 0} \omega \, dr
 ```
 
-This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. 
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. This will allow us to model a body as a series of discretized panels of length $\Delta s$, each with an associated bound vortex filament whose strength acts over the length of the panel. As above, we take the summation over all vortex-panel pairs $k$
 
 ```math
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \Delta s_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
