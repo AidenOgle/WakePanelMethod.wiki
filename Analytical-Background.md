@@ -74,7 +74,7 @@ For the 2D flow scenario, the fluid flow is only considered in the Cartesian pla
 
 ```math
 \vec{\mathbf{u}}(x,y) = \begin{bmatrix} u(x,y) \\ v(x,y) \\ 0 \end{bmatrix} \qquad
-\vec{\boldsymbol{\omega}} = \begin{bmatrix} 0 \\ 0 \\ \omega(x,y) \end{bmatrix}
+\vec{\boldsymbol{\omega}}(x,y) = \begin{bmatrix} 0 \\ 0 \\ \omega(x,y) \end{bmatrix}
 ```
 
 Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention <sup>[1](#footnote-1)</sup>
@@ -106,7 +106,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
 
 ```math
-\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln} \left| \mathbf{x} - \mathbf{x}' \right| \mathrm{d}^2 \mathbf{x}'
+\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln}\left| \mathbf{x} - \mathbf{x}' \right| \mathrm{d}^2 \mathbf{x}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
