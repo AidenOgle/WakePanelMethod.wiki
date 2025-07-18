@@ -128,13 +128,13 @@ We can further simplify this expression by evaluating the position vectors $\mat
 ```
 
 ```math
-\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{|\mathbf{r}|} \right) \mathrm{d}x_k \mathrm{d}y_k
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{|\mathbf{r}|} \right) \mathrm{d}\!x_k \mathrm{d}\!y_k
 ```
 
 The $\hat{\mathbf{z}} \times \hat{\mathbf{r}}$ term indicates that the induced velocity is directed tangentially to the radial distance to the vorticity source. This expression can be evaluated for Cartesian vectors
 
 ```math
-\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} \mathrm{d}x_k \mathrm{d}y_k
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} \mathrm{d}\!x_k \mathrm{d}\!y_k
 ```
 
 If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we can represent the vorticity field with the following expression which can then be integrated over
@@ -171,13 +171,13 @@ The fundamental principle of the panel method involves the discretization of the
 The 'strength' of a vortex filament is represented by its circulation $\Gamma$ acting in the local axial direction of the filament
 
 ```math
-\Gamma = \oint_C \mathbf{u} \mathrm{d}s = \iint_A \boldsymbol{\omega} \cdot \mathbf{n} \mathrm{d}S
+\Gamma = \oint_C \mathbf{u} \mathrm{d}\!s = \iint_A \boldsymbol{\omega} \cdot \mathbf{n} \mathrm{d}\!S
 ```
 
 This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or 'vortex flux', with these terms also occasionally being used interchangeably with the closely related term $\gamma$, which can be defined as
 
 ```math
-\gamma(s) = \frac{\mathrm{d}\Gamma}{\mathrm{d}s} = \lim_{\mathrm{d}r \to 0} \omega \, \mathrm{d}r
+\gamma(s) = \frac{\mathrm{d}\Gamma}{\mathrm{d}s} = \lim_{\mathrm{d}r \to 0} \omega \, \mathrm{d}\!r
 ```
 
 This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. In 3D, this arc length is typically applied along the length of individual vortex filaments in the creation of a vortex sheet. However, we can slightly abuse the mathematical formulation and treat $\mathrm{d}s$ instead as an effective radius/diameter that the vortex filament acts over. This will allow us to model a body as a series of discretized panels of length $|\Delta s|$<sup>[2](#footnote-2)</sup>, each with an associated bound vortex filament whose strength acts over the width of the panel. Conceptually, we treat each point vortex as a differential element of a vortex filament oriented orthogonal to the flow plane, and we integrate over their length of influence represented by panel width. As above, we can then find the total contribution from all panel-vortex pairs $k$ by taking the summation
