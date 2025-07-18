@@ -203,7 +203,7 @@ The figure below shows different levels of how an airfoil can be abstracted into
 [1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
 
 <a name="footnote-2"></a>
-[2] Position vectors are used here for notation compactness. It should be noted that the stream function is a scalar function
+[2] Position vectors are used here for concise notation. It should be noted that the stream function is a scalar function
 
 <a name="footnote-3"></a>
 [3] The choice of magnitude is deliberate to emphasize that the arc length is unsigned and acts as an influence strength factor. The panel method typically applies the vortex sheet at the chord line, integrating from the leading to trailing edge. However, in setups where the panel coordinates are not monotonically increasing, this could potentially lead to confusion
