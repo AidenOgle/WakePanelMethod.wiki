@@ -52,18 +52,18 @@ Because the curl is being taken w.r.t. $\vec{\mathbf{x}}$ and not $\vec{\mathbf{
 
 ```math
 \begin{aligned}
-\nabla \times \left( \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|} \right) 
-&= \frac{1}{\left| \mathbf{x}-\mathbf{x}' \right|} \cancelto{0}{\left( \nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \right)} + \nabla \left( \frac{1}{\left| \mathbf{x}-\mathbf{x}' \right|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\ 
-&= \nabla \left( \frac{1}{\left| \mathbf{x}-\mathbf{x}' \right|} \right) \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
-&= - \frac{(\mathbf{x}-\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|^3} \times \vec{\boldsymbol{\omega}}(\mathbf{x}') \\
-&= \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|^3}
+\nabla \times \left( \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) 
+&= \frac{1}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \cancelto{0}{\left( \nabla \times \vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \right)} + \nabla \left( \frac{1}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) \times \vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \\ 
+&= \nabla \left( \frac{1}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) \times \vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \\
+&= - \frac{(\vec{\mathbf{x}}-\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|^3} \times \vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \\
+&= \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \times (\vec{\mathbf{x}}-\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|^3}
 \end{aligned}
 ```
 
 This results in the final generalized equation for vortex induced velocity in 3D space
 
 ```math
-\vec{\mathbf{u}}(\mathbf{x}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}') \times (\mathbf{x}-\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|^3} \mathrm{d}^3 \mathbf{x}'
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \times (\vec{\mathbf{x}}-\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|^3} \mathrm{d}^3 \vec{\mathbf{x}}'
 ```
 
 
