@@ -42,13 +42,13 @@ Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where ve
 
 ```math
 \begin{aligned}
-\vec{\mathbf{u}}(\mathbf{x}) &= \nabla \times \vec{\mathbf{A}}(\mathbf{x}) \\
-&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|} \mathrm{d}^3 \mathbf{x}' \right) \\
-&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|} \right) \mathrm{d}^3 \mathbf{x}'
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \nabla \times \vec{\mathbf{A}}(\vec{\mathbf{x}}) \\
+&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \mathrm{d}^3 \vec{\mathbf{x}}' \right) \\
+&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) \mathrm{d}^3 \vec{\mathbf{x}}'
 \end{aligned}
 ```
 
-Because the curl is being taken w.r.t. $\mathbf{x}$ and not $\mathbf{x}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\boldsymbol{\omega}}(\mathbf{x}') = 0$
+Because the curl is being taken w.r.t. $\vec{\mathbf{x}}$ and not $\vec{\mathbf{x}}'$, the above equation can be simplified by the curl product rule where $\nabla \times \vec{\boldsymbol{\omega}}($ $\vec{\mathbf{x}}'$ $) = 0$
 
 ```math
 \begin{aligned}
