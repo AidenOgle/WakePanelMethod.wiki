@@ -124,7 +124,7 @@ This solution for the stream function can then be used to evaluate the expressio
 We can further simplify this expression by evaluating the position vectors $\vec{\mathbf{x}}$ and $\vec{\mathbf{x}}'$ in Cartesian $(x,y)$ space
 
 ```math
-\vec{\mathbf{r}} = \vec{\mathbf{x}} - \vec{\mathbf{x}}' = \begin{bmatrix} x - x_k \\ y - y_k \\ 0 \end{bmatrix} , \qquad \frac{\mathbf{x} - \mathbf{x}'}{\left| \mathbf{x} - \mathbf{x}' \right|^2} = \frac{\vec{\mathbf{r}}}{\left| \mathbf{r} \right|^2} = \frac{\hat{\mathbf{r}}}{\left| \mathbf{r} \right|}
+\vec{\mathbf{r}} = \vec{\mathbf{x}} - \vec{\mathbf{x}}' = \begin{bmatrix} x - x_k \\ y - y_k \\ 0 \end{bmatrix} , \qquad \frac{\vec{\mathbf{x}} - \vec{\mathbf{x}}'}{\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right|^2} = \frac{\vec{\mathbf{r}}}{\left| \mathbf{r} \right|^2} = \frac{\hat{\mathbf{r}}}{\left| \mathbf{r} \right|}
 ```
 
 ```math
