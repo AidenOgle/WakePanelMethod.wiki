@@ -113,8 +113,8 @@ This solution for the stream function can then be used to evaluate the expressio
 
 ```math
 \begin{aligned}
-\vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(x,y) \times \hat{\mathbf{z}} \\
-&= - \hat{\mathbf{z}} \times \nabla \psi(x,y) \\
+\vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(\mathbf{x}) \times \hat{\mathbf{z}} \\
+&= - \hat{\mathbf{z}} \times \nabla \psi(\mathbf{x}) \\
 &= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln} \left| \mathbf{x} - \mathbf{x}' \right| \mathrm{d}^2 \mathbf{x}' \right) \\
 &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla \, \mathrm{ln} \left| \mathbf{x} - \mathbf{x}' \right| \right) \mathrm{d}^2 \mathbf{x}' \\
 \vec{\mathbf{u}}(\mathbf{x}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{\left| \mathbf{x} - \mathbf{x}' \right|^2} \right) \mathrm{d}^2 \mathbf{x}' \\
