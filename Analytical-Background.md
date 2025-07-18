@@ -38,7 +38,7 @@ This is of the form of [Poisson's Equation] which can then be solved for the vec
 \vec{\mathbf{A}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \mathrm{d}^3 \vec{\mathbf{x}}'
 ```
 
-Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where velocity is being induced, whereas $\vec{\mathbf{x}}'$ denotes the position vector of the vortex of interest, with $\mathrm{d}^3 \vec{\mathbf{x}}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
+Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where velocity is being induced, whereas $\vec{\mathbf{x}}'$ denotes the position vector of the vortex of interest, with $\mathrm{d}^3$ $\vec{\mathbf{x}}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
 
 ```math
 \begin{aligned}
