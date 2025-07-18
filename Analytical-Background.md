@@ -106,25 +106,25 @@ By evaluating the definition of vorticity using this formulation of the stream f
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
 
 ```math
-\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln}\left| \mathbf{x} - \mathbf{x}' \right| \mathrm{d}^2 \mathbf{x}'
+\psi(\vec{\mathbf{x}}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln}\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \mathrm{d}^2 \vec{\mathbf{x}}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
 
 ```math
 \begin{aligned}
-\vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(\mathbf{x}) \times \hat{\mathbf{z}} \\
-&= - \hat{\mathbf{z}} \times \nabla \psi(\mathbf{x}) \\
-&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln} \left| \mathbf{x} - \mathbf{x}' \right| \mathrm{d}^2 \mathbf{x}' \right) \\
-&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla \, \mathrm{ln} \left| \mathbf{x} - \mathbf{x}' \right| \right) \mathrm{d}^2 \mathbf{x}' \\
-\vec{\mathbf{u}}(\mathbf{x}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{\left| \mathbf{x} - \mathbf{x}' \right|^2} \right) \mathrm{d}^2 \mathbf{x}' \\
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \nabla \psi(\vec{\mathbf{x}}) \times \hat{\mathbf{z}} \\
+&= - \hat{\mathbf{z}} \times \nabla \psi(\vec{\mathbf{x}}) \\
+&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \mathrm{d}^2 \vec{\mathbf{x}}' \right) \\
+&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \nabla \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \right) \mathrm{d}^2 \vec{\mathbf{x}}' \\
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \frac{\vec{\mathbf{x}} - \vec{\mathbf{x}}'}{\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right|^2} \right) \mathrm{d}^2 \vec{\mathbf{x}}' \\
 \end{aligned}
 ```
 
-We can further simplify this expression by evaluating the position vectors $\mathbf{x}$ and $\mathbf{x}'$ in Cartesian $(x,y)$ space
+We can further simplify this expression by evaluating the position vectors $\vec{\mathbf{x}}$ and $\vec{\mathbf{x}}'$ in Cartesian $(x,y)$ space
 
 ```math
-\vec{\mathbf{r}} = \mathbf{x} - \mathbf{x}' = \begin{bmatrix} x - x_k \\ y - y_k \\ 0 \end{bmatrix} , \qquad \frac{\mathbf{x} - \mathbf{x}'}{\left| \mathbf{x} - \mathbf{x}' \right|^2} = \frac{\vec{\mathbf{r}}}{\left| \mathbf{r} \right|^2} = \frac{\hat{\mathbf{r}}}{\left| \mathbf{r} \right|}
+\vec{\mathbf{r}} = \vec{\mathbf{x}} - \vec{\mathbf{x}}' = \begin{bmatrix} x - x_k \\ y - y_k \\ 0 \end{bmatrix} , \qquad \frac{\mathbf{x} - \mathbf{x}'}{\left| \mathbf{x} - \mathbf{x}' \right|^2} = \frac{\vec{\mathbf{r}}}{\left| \mathbf{r} \right|^2} = \frac{\hat{\mathbf{r}}}{\left| \mathbf{r} \right|}
 ```
 
 ```math
