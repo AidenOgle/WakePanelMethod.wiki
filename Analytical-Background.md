@@ -35,10 +35,10 @@ By applying the [Coulomb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, t
 This is of the form of [Poisson's Equation] which can then be solved for the vector potential $\vec{\mathbf{A}}$
 
 ```math
-\vec{\mathbf{A}}(\mathbf{x}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\mathbf{x}')}{\left| \mathbf{x}-\mathbf{x}' \right|} \mathrm{d}^3 \mathbf{x}'
+\vec{\mathbf{A}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \mathrm{d}^3 \vec{\mathbf{x}}'
 ```
 
-Here, $\mathbf{x}$ denotes the position vector of the field point where velocity is being induced, whereas $\mathbf{x}'$ denotes the position vector of the vortex of interest, with $\mathrm{d}^3 \mathbf{x}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
+Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where velocity is being induced, whereas $\vec{\mathbf{x}}'$ denotes the position vector of the vortex of interest, with $\mathrm{d}^3 \vec{\mathbf{x}}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
 
 ```math
 \begin{aligned}
@@ -192,7 +192,6 @@ The figure below shows different levels of how an airfoil can be abstracted into
 <p align="center">
 <img height="300" alt="dealization-from-a-boundary-layer-to-a-vortex-sheet-to-a-bound-vortex" src="https://github.com/user-attachments/assets/21c6f594-c6e1-4cb0-b07d-80cece2cf611" />
 </p>
-
 
 
 
