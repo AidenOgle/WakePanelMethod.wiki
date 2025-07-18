@@ -106,7 +106,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function
 
 ```math
-\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| \mathrm{d}^2 \mathbf{x}'
+\psi(\mathbf{x}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \, \mathrm{ln} |\mathbf{x} - \mathbf{x}'| \mathrm{d}^2 \mathbf{x}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
@@ -115,8 +115,8 @@ This solution for the stream function can then be used to evaluate the expressio
 \begin{aligned}
 \vec{\mathbf{u}}(\mathbf{x}) &= \nabla \psi(x,y) \times \hat{\mathbf{z}} \\
 &= - \hat{\mathbf{z}} \times \nabla \psi(x,y) \\
-&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') ln|\mathbf{x} - \mathbf{x}'| \mathrm{d}^2 \mathbf{x}' \right) \\
-&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla ln|\mathbf{x} - \mathbf{x}'| \right) \mathrm{d}^2 \mathbf{x}' \\
+&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \mathrm{ln} |\mathbf{x} - \mathbf{x}'| \mathrm{d}^2 \mathbf{x}' \right) \\
+&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \nabla \mathrm{ln} |\mathbf{x} - \mathbf{x}'| \right) \mathrm{d}^2 \mathbf{x}' \\
 \vec{\mathbf{u}}(\mathbf{x}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\mathbf{x}') \hat{\mathbf{z}} \times \left( \frac{\mathbf{x} - \mathbf{x}'}{|\mathbf{x} - \mathbf{x}'|^2} \right) \mathrm{d}^2 \mathbf{x}' \\
 \end{aligned}
 ```
