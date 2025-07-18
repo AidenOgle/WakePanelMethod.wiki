@@ -171,7 +171,7 @@ The fundamental principle of the panel method involves the discretization of the
 The 'strength' of a vortex filament is represented by its circulation $\Gamma$ acting in the local axial direction of the filament
 
 ```math
-\Gamma = \oint_C \mathbf{u} \mathrm{d}\!s = \iint_A \boldsymbol{\omega} \cdot \mathbf{n} \mathrm{d}\!S
+\Gamma = \oint_C \vec{\mathbf{u}} \mathrm{d}\!s = \iint_A \vec{\boldsymbol{\omega}} \cdot \hat{\mathbf{n}} \mathrm{d}\!S
 ```
 
 This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or 'vortex flux', with these terms also occasionally being used interchangeably with the closely related term $\gamma$, which can be defined as
