@@ -15,16 +15,16 @@ We start with the non-penetration boundary condition evaluated at the panel coll
 Where the total velocity field consists of the superposition of the freestream velocity and the respective induced velocity fields
 
 ```math
-\mathbf{u} = \mathbf{u}_{induced} + \mathbf{u}_{\infty} = \left( \mathbf{u}_{bound} + \mathbf{u}_{wake} \right) + \mathbf{u}_{\infty}
+\mathbf{u} = \mathbf{u}_{\mathrm{induced}} + \mathbf{u}_{\infty} = \left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty}
 ```
 
 We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[1]](#footnote-1)</sup> and the induced velocities can be formulated as the following
 
 ```math
 \begin{aligned}
-\mathbf{u}_{induced} &= \mathbf{u}_{bound} + \mathbf{u}_{wake} \\
-\mathbf{u}_{induced,i}&= \sum_{j=1}^N \Gamma_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \sum_{k=1}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \\
-&= \underbrace{\sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake}}_{\text{Strengths of Interest}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake}
+\mathbf{u}_{induced} &= \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \\
+\mathbf{u}_{induced,i}&= \sum_{j=1}^N \Gamma_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \sum_{k=1}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \\
+&= \underbrace{\sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}}}_{\text{Strengths of Interest}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}}
 \end{aligned}
 ```
 
@@ -38,8 +38,8 @@ Returning to our original boundary condition, we can now expand our terms
 
 ```math
 \begin{aligned}
-\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
-&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
+\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
 \end{aligned}
 ```
 
@@ -52,13 +52,13 @@ This gives us a linear equation at panel $i$ describing the non-penetration cond
 The vector $\mathbf{b}$ becomes
 
 ```math
-\mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
+\mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
 
 \mathbf{b} = \begin{bmatrix} \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{1k}^{wake} \cdot \hat{\mathbf{n}}_1 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{2k}^{wake} \cdot \hat{\mathbf{n}}_2 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
+-\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{1k}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_1 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
+-\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{2k}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_2 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
 \vdots \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{Nk}^{wake} \cdot \hat{\mathbf{n}}_N - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
+-\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{Nk}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_N - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
 \end{bmatrix}
 ```
 
@@ -68,7 +68,7 @@ The matrix $\mathbf{A}$ becomes
 \begin{aligned}
 \mathrm{for} & j=1,...,N \qquad
 \mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \equiv s_j a_{ij}^{\mathrm{panel}} \\
-\mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i \equiv a_i^{wake}
+\mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}}
 \end{aligned}
 ```
 
