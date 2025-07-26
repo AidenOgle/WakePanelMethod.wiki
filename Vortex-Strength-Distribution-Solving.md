@@ -81,6 +81,8 @@ s_1 a_{N1}^{\mathrm{panel}} & s_2 a_{N2}^{\mathrm{panel}}  & \cdots & s_N a_{NN}
 \end{bmatrix}
 ```
 
+# Closure Condition
+
 
 
 
