@@ -37,7 +37,10 @@ Where $s_j$ represents the length of panel $j$ and $\mathbf{v}_{ij}$ is of the f
 Returning to our original boundary condition, we can now expand our terms
 
 ```math
-\mathbf{u}_{n,i} = \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i = 0
+\begin{aligned}
+\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
+\end{aligned}
 ```
 
 ***
