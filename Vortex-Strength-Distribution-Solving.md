@@ -1,4 +1,7 @@
-For $N$ panels and for $M$ shed wake vortices, we start with the nonpenetration boundary condition
+Here we will examine how to solve the linear system of equations used in evaluating a constant strength vortex panel method, in which there are $N$ panels and $M$ shed wake vortices. For the constant strength configuration, each panel has a single vortex representing the vorticity over the panel. Other configurations are possible, and [this site] describes how a linear distribution configuration could be implemented.
+
+
+We start with the nonpenetration boundary condition
 
 ```math
 \vec{\mathbf{u}}_n = \vec{\mathbf{u}} \cdot \hat{\mathbf{n}}_i = 0 \qquad \mathrm{for} i = 1, ... N
@@ -24,4 +27,5 @@ We currently do not have the necessary information to find the induced velocity 
 [2] These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients. The notation convention of this document will use bold for all vector-valued terms but will reserve arrow notation for vectors with physical flow representations
 
 
+[this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
