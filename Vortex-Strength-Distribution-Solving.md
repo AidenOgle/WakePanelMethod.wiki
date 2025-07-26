@@ -52,7 +52,7 @@ This gives us a linear equation at panel $i$ describing the non-penetration cond
 The vector $\mathbf{b}$ becomes
 
 ```math
-\mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad
+\mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
 
 \mathbf{b} = \begin{bmatrix}
 -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{1k}^{wake} \cdot \hat{\mathbf{n}}_1 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
