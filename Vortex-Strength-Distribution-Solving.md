@@ -18,7 +18,7 @@ We currently do not have the necessary information to find the induced velocity 
 ***
 
 <a name="footnote-1"></a> 
-[1] 
+[1] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source
 
 
 
