@@ -23,8 +23,8 @@ We currently do not have the necessary information to find the induced velocity 
 ```math
 \begin{aligned}
 \mathbf{u}_{induced} &= \mathbf{u}_{bound} + \mathbf{u}_{wake} \\
-\mathbf{u}_{induced,i}&= \sum_{j=1}^N \Gamma_j \cdot \mathbf{v}_{ij}^{panel} + \sum_{k=1}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \\
-&= \underbrace{\sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake}}_{\text{Strengths of Interest}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake}
+\mathbf{u}_{induced,i}&= \sum_{j=1}^N \Gamma_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \sum_{k=1}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \\
+&= \underbrace{\sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake}}_{\text{Strengths of Interest}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake}
 \end{aligned}
 ```
 
@@ -38,8 +38,8 @@ Returning to our original boundary condition, we can now expand our terms
 
 ```math
 \begin{aligned}
-\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
-&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
+\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
 \end{aligned}
 ```
 
@@ -67,14 +67,14 @@ The matrix $\mathbf{A}$ becomes
 ```math
 \begin{aligned}
 \mathrm{for} & j=1,...,N \qquad
-\mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \equiv s_j a_{ij}^{panel} \\
+\mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \equiv s_j a_{ij}^{\mathrm{panel}} \\
 \mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i \equiv a_i^{wake}
 \end{aligned}
 ```
 
 ```math
 \mathbf{A} = \begin{bmatrix}
-\left( \mathbf{v}_{11}^{panel} \cdot \hat{\mathbf{n}}_1 \right) \cdot s_1 & \left( \mathbf{v}_{12}^{panel} \cdot \hat{\mathbf{n}}_1 \right) \cdot s_2
+
 
 \end{bmatrix}
 ```
