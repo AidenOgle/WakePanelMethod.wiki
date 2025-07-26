@@ -9,3 +9,9 @@ Where the total velocity field consists of the superposition of the freestream v
 ```math
 \vec{\mathbf{u}} = \vec{\mathbf{u}}_{induced} + \vec{\mathbf{u}}_{\infty} = \left( \vec{\mathbf{u}}_{bound} + \vec{\mathbf{u}}_{wake} \right) + \vec{\mathbf{u}}_{\infty}
 ```
+
+We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation]
+
+
+
+[Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
