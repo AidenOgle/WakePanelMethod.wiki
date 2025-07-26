@@ -22,8 +22,8 @@ We currently do not have the necessary information to find the induced velocity 
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}_{induced} &= \vec{\mathbf{u}}_{bound} + \vec{\mathbf{u}}_{wake} \\
-&= \sum_{j=1}^N \gamma_j \cdot \mathbf{v}_{ij}^{panel} + \sum_{k=1}^M \gamma_k \cdot \mathbf{v}_{ik}^{wake} \\
-&= \sum_{j=1}^N \gamma_j \cdot \mathbf{v}_{ij}^{panel} + \gamma_1 \cdot \mathbf{v}_{i1}^{wake} + \sum_{k=2}^M \gamma_k \cdot \mathbf{v}_{ik}^{wake}
+\vec{\mathbf{u}}_{i,induced}&= \sum_{j=1}^N \gamma_j \cdot \mathbf{v}_{ij}^{panel} + \sum_{k=1}^M \gamma_k \cdot \mathbf{v}_{ik}^{wake} \\
+&= \underbrace{\sum_{j=1}^N \gamma_j \cdot \mathbf{v}_{ij}^{panel} + \gamma_1 \cdot \mathbf{v}_{i1}^{wake}}_{\text{Strengths of Interest}} + \sum_{k=2}^M \gamma_k \cdot \mathbf{v}_{ik}^{wake}
 \end{aligned}
 ```
 
