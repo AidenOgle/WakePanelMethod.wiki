@@ -14,4 +14,12 @@ We currently do not have the necessary information to find the induced velocity 
 
 
 
+
+***
+
+<a name="footnote-1"></a> 
+[1] 
+
+
+
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
