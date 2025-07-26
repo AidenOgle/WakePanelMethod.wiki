@@ -10,7 +10,7 @@ Where the total velocity field consists of the superposition of the freestream v
 \vec{\mathbf{u}} = \vec{\mathbf{u}}_{induced} + \vec{\mathbf{u}}_{\infty} = \left( \vec{\mathbf{u}}_{bound} + \vec{\mathbf{u}}_{wake} \right) + \vec{\mathbf{u}}_{\infty}
 ```
 
-We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation]
+We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{c}$, and the induced velocities can be formulated as
 
 
 
