@@ -31,7 +31,7 @@ We currently do not have the necessary information to find the induced velocity 
 Where $s_j$ represents the length of panel $j$ and $\mathbf{v}_{ij}$ is of the form
 
 ```math
-
+\mathbf{v}_{ij} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
 ```
 
 
