@@ -1,6 +1,10 @@
+# Background and Configuration
+
 Here we will examine how to solve the linear system of equations used in evaluating a constant strength vortex panel method, in which there are $N$ panels and $M$ shed wake vortices. For the constant strength configuration, each panel has a single vortex representing the vorticity over the panel. Other configurations are possible, and [this site] describes how a linear distribution configuration could be implemented.
 
 For our configuration, we want to find the strengths of all vortices at each timestep in the unsteady system and use them to calculate the resultant total velocity field. Absent viscous effects, shed wake vortices will maintain a constant strength, meaning the only vortex strengths we need to solve for are the bound vortices and the single newly shed wake vortex. This results in a system of $N+1$ equations for us to solve
+
+# Setup
 
 We start with the non-penetration boundary condition
 
