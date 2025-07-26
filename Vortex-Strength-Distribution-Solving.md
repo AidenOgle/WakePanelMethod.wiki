@@ -9,7 +9,7 @@ For our configuration, we want to find the strengths of all vortices at each tim
 We start with the non-penetration boundary condition
 
 ```math
-\vec{\mathbf{u}}_n = \vec{\mathbf{u}} \cdot \hat{\mathbf{n}}_i = 0 \qquad \mathrm{for} i = 1, ... N
+\mathbf{u}_n = \mathbf{u} \cdot \hat{\mathbf{n}} = 0 = \begin{bmatrix} \mathbf{u}_1 \\ \vdots \\ \mathbf{u}_N \end{bmatrix}
 ```
 
 Where the total velocity field consists of the superposition of the freestream velocity and the respective induced velocity fields
@@ -35,10 +35,6 @@ Where $s_j$ represents the length of panel $j$ and $\mathbf{v}_{ij}$ is of the f
 ```
 
 Returning to our original boundary condition, we can now expand our terms
-
-```math
-\vec{\mathbf{u}}_n = \vec{\mathbf{u}} \cdot \hat{\mathbf{n}}_i = 0
-```
 
 
 
