@@ -74,8 +74,10 @@ The matrix $\mathbf{A}$ becomes
 
 ```math
 \mathbf{A} = \begin{bmatrix}
-
-
+s_1 a_{11}^{\mathrm{panel}} & s_2 a_{12}^{\mathrm{panel}}  & \cdots & s_N a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
+s_1 a_{21}^{\mathrm{panel}} & s_2 a_{12}^{\mathrm{panel}}  & \cdots & s_N a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+\vdots & \vdots & \ddots & \vdots & \vdots \\
+s_1 a_{N1}^{\mathrm{panel}} & s_2 a_{N2}^{\mathrm{panel}}  & \cdots & s_N a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
 \end{bmatrix}
 ```
 
