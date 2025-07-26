@@ -43,7 +43,16 @@ Returning to our original boundary condition, we can now expand our terms
 \end{aligned}
 ```
 
-This gives us a single linear equation for non-penetration at panel $i$
+This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define the vector $\mathbf{x}$ that we want to solve for as the following
+
+```math
+\mathbf{x} = \begin{bmatrix} \gamma_1 \\ \gamma_2 \\ \vdots \\ \gamma_N \\ \Gamma_1 \end{bmatrix}
+```
+
+
+
+
+
 
 ***
 
