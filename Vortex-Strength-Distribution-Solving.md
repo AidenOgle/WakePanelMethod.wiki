@@ -67,10 +67,18 @@ The matrix $\mathbf{A}$ becomes
 ```math
 \begin{aligned}
 \mathrm{for} & j=1,...,N \qquad
-\mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \\
-\mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i
+\mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \equiv s_j a_{ij}^{panel} \\
+\mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i \equiv a_i^{wake}
 \end{aligned}
 ```
+
+```math
+\mathbf{A} = \begin{bmatrix}
+\left( \mathbf{v}_{11}^{panel} \cdot \hat{\mathbf{n}}_1 \right) \cdot s_1 & \left( \mathbf{v}_{12}^{panel} \cdot \hat{\mathbf{n}}_1 \right) \cdot s_2
+
+\end{bmatrix}
+```
+
 
 
 ***
