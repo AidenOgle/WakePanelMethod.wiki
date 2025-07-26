@@ -34,6 +34,13 @@ Where $s_j$ represents the length of panel $j$ and $\mathbf{v}_{ij}$ is of the f
 \mathbf{v}_{ij} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
 ```
 
+Returning to our original boundary condition, we can now expand our terms
+
+```math
+\vec{\mathbf{u}}_n = \vec{\mathbf{u}} \cdot \hat{\mathbf{n}}_i = 0
+```
+
+
 
 ***
 
