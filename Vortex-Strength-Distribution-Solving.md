@@ -62,7 +62,15 @@ The vector $\mathbf{b}$ becomes
 \end{bmatrix}
 ```
 
+The matrix $\mathbf{A}$ becomes
 
+```math
+\begin{aligned}
+\mathrm{for} & j=1,...,N \qquad
+\mathbf{A}_{ij} = s_j \cdot \left( \mathbf{v}_{ij}^{panel} \cdot \hat{\mathbf{n}}_i \right) \\
+\mathrm{for} & j=N+1 \qquad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{wake} \cdot \hat{\mathbf{n}}_i
+\end{aligned}
+```
 
 
 ***
