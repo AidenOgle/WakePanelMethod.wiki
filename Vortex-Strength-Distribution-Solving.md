@@ -1,4 +1,4 @@
-For $N$ panels, collocation points, and bound vortices, and for $M$ shed wake vortices, we start with the nonpenetration boundary condition
+For $N$ panels and for $M$ shed wake vortices, we start with the nonpenetration boundary condition
 
 ```math
 \vec{\mathbf{u}}_n = \vec{\mathbf{u}} \cdot \hat{\mathbf{n}}_i = 0 \qquad \mathrm{for} i = 1, ... N
