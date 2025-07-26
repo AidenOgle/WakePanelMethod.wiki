@@ -26,3 +26,4 @@
 - [ ] (potentially) toggles for lift models and assumptions
 - [ ] Verify if vortexdecay breaks the weak kutta condition, and if so, find a solution
   - [ ] Apply strong kutta condition ($\Gamma = 0$ for TE vortex)
+- [ ] change induced_vel_coeff to be precomputed
