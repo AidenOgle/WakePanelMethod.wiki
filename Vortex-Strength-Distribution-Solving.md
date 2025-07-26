@@ -18,7 +18,7 @@ Where the total velocity field consists of the superposition of the freestream v
 \mathbf{u} = \mathbf{u}_{induced} + \mathbf{u}_{\infty} = \left( \mathbf{u}_{bound} + \mathbf{u}_{wake} \right) + \mathbf{u}_{\infty}
 ```
 
-We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[1]](#footnote-1)</sup><sup>[[2]](#footnote-2)</sup> and the induced velocities can be formulated as the following
+We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[1]](#footnote-1)</sup> and the induced velocities can be formulated as the following
 
 ```math
 \begin{aligned}
@@ -54,7 +54,7 @@ The vector $\mathbf{b}$ becomes
 ```math
 \mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{wake} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
 
-\mathbf{b} = \begin{bmatrix}
+\mathbf{b} = \begin{bmatrix} \\
 -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{1k}^{wake} \cdot \hat{\mathbf{n}}_1 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
 -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{2k}^{wake} \cdot \hat{\mathbf{n}}_2 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
 \vdots \\
@@ -68,10 +68,7 @@ The vector $\mathbf{b}$ becomes
 ***
 
 <a name="footnote-1"></a> 
-[1] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$
-
-<a name="footnote-2"></a> 
-[2] These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
+[1] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
 
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
