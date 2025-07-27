@@ -2,7 +2,7 @@
 
 Here we will examine how to solve the linear system of equations used in evaluating a constant strength vortex panel method, in which there are $N$ panels and $M$ shed wake vortices. For the constant strength configuration, each panel has a single vortex representing the vorticity over the panel. Other configurations are possible, and [this site] describes how a linear distribution configuration could be implemented.
 
-For our configuration, we want to find the strengths of all vortices at each timestep in the unsteady system and use them to calculate the resultant total velocity field. Absent viscous effects, shed wake vortices will maintain a constant strength, meaning the only vortex strengths we need to solve for are the bound vortices and the single newly shed wake vortex. This results in a system of $N+1$ equations for us to solve.
+For our configuration, we want to find the strengths of all vortices at each timestep in the unsteady system and use them to calculate the resultant total velocity field. Absent viscous effects, shed wake vortices will maintain a constant strength,<sup>[[1]](#footnote-1)</sup> meaning the only vortex strengths we need to solve for are the bound vortices and the single newly shed wake vortex. This results in a system of $N+1$ equations for us to solve.
 
 # Setup
 
@@ -18,7 +18,7 @@ Where the total velocity field consists of the superposition of the freestream v
 \mathbf{u} = \mathbf{u}_{\mathrm{induced}} + \mathbf{u}_{\infty} = \left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty}
 ```
 
-We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[1]](#footnote-1)</sup> and the induced velocities can be formulated as the following
+We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[2]](#footnote-2)</sup> and the induced velocities can be formulated as the following
 
 ```math
 \begin{aligned}
@@ -90,8 +90,11 @@ s_1 a_{N1}^{\mathrm{panel}} & s_2 a_{N2}^{\mathrm{panel}}  & \cdots & s_N a_{NN}
 
 ***
 
-<a name="footnote-1"></a> 
-[1] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
+<a name="footnote-2"></a> 
+[1] It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
+
+<a name="footnote-2"></a> 
+[2] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
 
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
