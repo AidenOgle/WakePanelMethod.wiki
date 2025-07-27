@@ -111,7 +111,6 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 
 
 
-
 # Closure Conditions
 
 Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and how strongly we can assume the flow to be steady
