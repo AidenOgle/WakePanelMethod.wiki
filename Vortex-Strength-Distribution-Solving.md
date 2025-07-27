@@ -38,19 +38,22 @@ Returning to our original boundary condition, we can now expand our terms
 
 ```math
 \begin{aligned}
-\mathbf{u}_{n,i} = 0 &= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+\mathbf{u}_{n,i} = 0 &= \left (\left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty} \right) \cdot\hat{\mathbf{n}}_i \\
+
+&= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+
 &= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
 \end{aligned}
 ```
 
-This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define the vector $\mathbf{x}$ that we want to solve for as the following
+This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for
 
 ```math
 \mathbf{x} = \begin{bmatrix} s_1 \gamma_1 \\ s_2 \gamma_2 \\ \vdots \\ s_N \gamma_N \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix} 
 = \begin{bmatrix} \Gamma_1^{\mathrm{panel}} \\ \Gamma_2^{\mathrm{panel}} \\ \vdots \\ \Gamma_N^{\mathrm{panel}} \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix}
 ```
 
-The vector $\mathbf{b}$ becomes
+The term $\mathbf{b}$ becomes the following vector of size $N\times1$
 
 ```math
 \mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
@@ -63,7 +66,7 @@ The vector $\mathbf{b}$ becomes
 \end{bmatrix}
 ```
 
-The matrix $\mathbf{A}$ becomes
+The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 
 ```math
 \begin{aligned}
