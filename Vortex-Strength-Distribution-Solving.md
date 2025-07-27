@@ -117,7 +117,17 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 
 ## Kelvin's Circulation Theorem
 
+### Local Conservation
 
+```math
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma_1^{\mathrm{wake}} = 0
+```
+
+### Global Conservation
+
+```math
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma_1^{\mathrm{wake}} = -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+```
 
 
 ***
