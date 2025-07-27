@@ -90,7 +90,7 @@ s_1 a_{N1}^{\mathrm{panel}} & s_2 a_{N2}^{\mathrm{panel}}  & \cdots & s_N a_{NN}
 
 ***
 
-<a name="footnote-2"></a> 
+<a name="footnote-1"></a> 
 [1] It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
 
 <a name="footnote-2"></a> 
