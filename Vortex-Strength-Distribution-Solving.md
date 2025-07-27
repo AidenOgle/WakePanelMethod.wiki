@@ -49,7 +49,13 @@ Returning to our original boundary condition, we can now expand our terms
 This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for
 
 ```math
-\mathbf{x} = \begin{bmatrix} \Gamma_1^{\mathrm{panel}} \\ \Gamma_2^{\mathrm{panel}} \\ \vdots \\ \Gamma_N^{\mathrm{panel}} \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix}
+\mathbf{x} = \left[ \begin{array} 
+\Gamma_1^{\mathrm{panel}} \\
+\Gamma_2^{\mathrm{panel}} \\ 
+\vdots \\ 
+\Gamma_N^{\mathrm{panel}} \\
+\Gamma_1^{\mathrm{wake}} 
+\end{array} \right]
 ```
 
 The term $\mathbf{b}$ becomes the following vector of size $N\times1$
