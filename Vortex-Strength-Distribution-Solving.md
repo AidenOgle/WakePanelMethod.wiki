@@ -105,8 +105,17 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 
 # Closure Conditions
 
-Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations.
+Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and how strongly we can assume the flow to be steady
 
+## Kutta Condition
+
+The [Kutta condition] is the classical closure condition for thin bodies in steady flow in which circulation around the airfoil is prescribed such that a stagnation point exists at the trailing edge, resulting in both upper and lower flows leaving the trailing edge smoothly.
+
+### Single-Surface Configuration
+
+### Upper and Lower Surface Configuration
+
+## Kelvin's Circulation Theorem
 
 
 
@@ -122,3 +131,4 @@ Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, 
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
+[Kutta condition]: https://en.wikipedia.org/wiki/Kutta_condition
