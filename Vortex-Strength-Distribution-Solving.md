@@ -46,7 +46,8 @@ Returning to our original boundary condition, we can now expand our terms
 This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define the vector $\mathbf{x}$ that we want to solve for as the following
 
 ```math
-\mathbf{x} = \begin{bmatrix} \gamma_1 \\ \gamma_2 \\ \vdots \\ \gamma_N \\ \Gamma_1 \end{bmatrix}
+\mathbf{x} = \begin{bmatrix} s_1 \gamma_1 \\ s_2 \gamma_2 \\ \vdots \\ s_N \gamma_N \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix} 
+= \begin{bmatrix} \Gamma_1^{\mathrm{panel}} \\ \Gamma_2^{\mathrm{panel}} \\ \vdots \\ \Gamma_N^{\mathrm{panel}} \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix}
 ```
 
 The vector $\mathbf{b}$ becomes
@@ -67,17 +68,17 @@ The matrix $\mathbf{A}$ becomes
 ```math
 \begin{aligned}
 \mathrm{for} & j=1,...,N \qquad
-\mathbf{A}_{ij} = \left( \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \right) \cdot s_j \equiv s_j a_{ij}^{\mathrm{panel}} 
+\mathbf{A}_{ij} = \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \equiv a_{ij}^{\mathrm{panel}} 
 \\
 \mathrm{for} & j=N+1 \qquad \quad \mathbf{A}_{i,N+1} = \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}}
 \end{aligned} 
 
 \qquad 
 \mathbf{A} = \begin{bmatrix}
-s_1 a_{11}^{\mathrm{panel}} & s_2 a_{12}^{\mathrm{panel}}  & \cdots & s_N a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-s_1 a_{21}^{\mathrm{panel}} & s_2 a_{12}^{\mathrm{panel}}  & \cdots & s_N a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
+a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
-s_1 a_{N1}^{\mathrm{panel}} & s_2 a_{N2}^{\mathrm{panel}}  & \cdots & s_N a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
+a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
 \end{bmatrix}
 ```
 
