@@ -49,20 +49,19 @@ Returning to our original boundary condition, we can now expand our terms
 This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for
 
 ```math
-\mathbf{x} = \begin{bmatrix} s_1 \gamma_1 \\ s_2 \gamma_2 \\ \vdots \\ s_N \gamma_N \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix} 
-= \begin{bmatrix} \Gamma_1^{\mathrm{panel}} \\ \Gamma_2^{\mathrm{panel}} \\ \vdots \\ \Gamma_N^{\mathrm{panel}} \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix}
+\mathbf{x} = \begin{bmatrix} \Gamma_1^{\mathrm{panel}} \\ \Gamma_2^{\mathrm{panel}} \\ \vdots \\ \Gamma_N^{\mathrm{panel}} \\ \Gamma_1^{\mathrm{wake}} \end{bmatrix}
 ```
 
 The term $\mathbf{b}$ becomes the following vector of size $N\times1$
 
 ```math
-\mathbf{b}_i = -\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
+\mathbf{b}_i = -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
 
 \mathbf{b} = \begin{bmatrix} \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{1k}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_1 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{2k}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_2 - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
+-\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{1k} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
+-\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{2k} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
 \vdots \\
--\sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{Nk}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_N - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
+-\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{Nk} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
 \end{bmatrix}
 ```
 
