@@ -126,7 +126,7 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 
 # Closure Conditions
 
-Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and how strongly we can assume the flow to be steady
+Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and the assumptions being made about the flow and body motion.
 
 ## Kutta Condition
 
@@ -172,7 +172,6 @@ b_2 \\
 b_N \\ \hline
 0
 \end{array} \right]
-
 ```
 
 
@@ -180,6 +179,36 @@ b_N \\ \hline
 
 ```math
 \sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma_1^{\mathrm{wake}} = -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+```
+
+<br/>
+
+```math
+\left[ \begin{array}{cccc|c}
+a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
+a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+\vdots & \vdots & \ddots & \vdots & \vdots \\
+a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
+1  &  1  &  \cdots  &  1  &  1
+\end{array} \right]
+
+\left[ \begin{array} 
+\Gamma_1^{\mathrm{panel}} \\
+\Gamma_2^{\mathrm{panel}} \\ 
+\vdots \\ 
+\Gamma_N^{\mathrm{panel}} \\
+\Gamma_1^{\mathrm{wake}} 
+\end{array} \right]
+
+=
+
+\left[ \begin{array} \\
+b_1 \\
+b_2 \\
+\vdots \\
+b_N \\ \hline
+-\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+\end{array} \right]
 ```
 
 
