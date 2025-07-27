@@ -81,8 +81,9 @@ The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 <br/>
 
 ```math
-\mathbf{A} = 
-\begin{bmatrix}
+\mathbf{A} =
+\left[ 
+\begin{array}{cccc|c}
 \left( \mathbf{v}_{11} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{12} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{1N} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{11} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{wake}}  
 \\
 \left( \mathbf{v}_{21} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{22} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{2N} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{21} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{wake}}
@@ -90,7 +91,8 @@ The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 \vdots  &  \vdots  &  \ddots  &  \vdots  &  \vdots 
 \\
 \left( \mathbf{v}_{N1} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N2} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{NN} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N1} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{wake}}
-\end{bmatrix}
+\end{array}
+\right]
 ```
 
 <br/>
