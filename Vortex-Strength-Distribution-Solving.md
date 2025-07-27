@@ -78,10 +78,10 @@ The matrix $\mathbf{A}$ becomes
 ```math
 \mathbf{A} = 
 \begin{bmatrix}
-\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \\
-\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \\
+\mathbf{v}_{11}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_1 & \mathbf{v}_{12}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_1  & \cdots & \mathbf{v}_{1N}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_1 & \mathbf{v}_{11}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_1 \\
+\mathbf{v}_{21}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_2 & \mathbf{v}_{22}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_2  & \cdots & \mathbf{v}_{2N}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_2 & \mathbf{v}_{21}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_2 \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
-\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i 
+\mathbf{v}_{N1}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N & \mathbf{v}_{N2}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N  & \cdots & \mathbf{v}_{NN}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N & \mathbf{v}_{N1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_N 
 \end{bmatrix}
 ```
 
