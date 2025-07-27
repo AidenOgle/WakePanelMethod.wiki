@@ -40,9 +40,9 @@ Returning to our original boundary condition, we can now expand our terms
 \begin{aligned}
 \mathbf{u}_{n,i} = 0 &= \left (\left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty} \right) \cdot\hat{\mathbf{n}}_i \\
 
-&= \left( \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+&= \left( \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \right) _{\mathrm{wake}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
 
-&= \sum_{j=1}^N \gamma_j s_j \cdot \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i + \Gamma_1 \cdot \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \sum_{k=2}^M \Gamma_k \cdot \mathbf{v}_{ik}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
+&= \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
 \end{aligned}
 ```
 
