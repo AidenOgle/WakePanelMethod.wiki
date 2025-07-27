@@ -70,10 +70,12 @@ The matrix $\mathbf{A}$ becomes
 \mathrm{for} j=1,...,N \qquad \, \,
 \mathbf{A}_{ij} &= \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \equiv a_{ij}^{\mathrm{panel}} 
 \\
-\mathrm{for} j=N+1 \qquad \mathbf{A}_{i,N+1} &= \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}} \\
+\mathrm{for} j=N+1 \qquad \mathbf{A}_{i,N+1} &= \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}}
 \end{aligned} 
 
 ```
+
+<br/>
 
 ```math
 \mathbf{A} = 
@@ -84,6 +86,8 @@ The matrix $\mathbf{A}$ becomes
 \mathbf{v}_{N1}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N & \mathbf{v}_{N2}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N  & \cdots & \mathbf{v}_{NN}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_N & \mathbf{v}_{N1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_N 
 \end{bmatrix}
 ```
+
+<br/>
 
 ```math
 \mathbf{A} =
