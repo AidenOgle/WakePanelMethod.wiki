@@ -63,12 +63,12 @@ The term $\mathbf{b}$ becomes the following vector of size $N\times1$
 ```math
 \mathbf{b}_i = -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i \qquad \qquad
 
-\mathbf{b} = \begin{bmatrix} \\
+\mathbf{b} = \left[ \begin{array} \\
 -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{1k} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_1 \\
 -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{2k} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_2 \\
 \vdots \\
 -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{Nk} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
-\end{bmatrix}
+\end{array} \right]
 ```
 
 The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
