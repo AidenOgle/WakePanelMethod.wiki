@@ -70,24 +70,31 @@ The matrix $\mathbf{A}$ becomes
 \mathrm{for} j=1,...,N \qquad \, \,
 \mathbf{A}_{ij} &= \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i \equiv a_{ij}^{\mathrm{panel}} 
 \\
-\mathrm{for} j=N+1 \qquad \mathbf{A}_{i,N+1} &= \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}}
+\mathrm{for} j=N+1 \qquad \mathbf{A}_{i,N+1} &= \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \equiv a_i^{\mathrm{wake}} \\
 \end{aligned} 
 
-\qquad 
-\mathbf{A} = \begin{bmatrix}
-a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
-\vdots & \vdots & \ddots & \vdots & \vdots \\
-a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
-\end{bmatrix}
+```
 
-= \begin{bmatrix}
+```math
+\mathbf{A} = 
+\begin{bmatrix}
+\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \\
+\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i \\
+\vdots & \vdots & \ddots & \vdots & \vdots \\
+\mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i  & \cdots & \mathbf{v}_{ij}^{\mathrm{panel}} \cdot \hat{\mathbf{n}}_i & \mathbf{v}_{i1}^{\mathrm{wake}} \cdot \hat{\mathbf{n}}_i 
+\end{bmatrix}
+```
+
+```math
+\mathbf{A} =
+\begin{bmatrix}
 a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
 a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
 a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
 \end{bmatrix}
 ```
+
 
 # Closure Condition
 
