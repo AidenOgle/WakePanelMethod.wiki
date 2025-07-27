@@ -147,6 +147,7 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 <br/>
 
 ```math
+\begin{array}{cccc}
 \left[ \begin{array}{cccc|c}
 a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
 a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
@@ -154,6 +155,8 @@ a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{pa
 a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
 1  &  1  &  \cdots  &  1  &  1
 \end{array} \right]
+
+&
 
 \left[ \begin{array} 
 \Gamma_1^{\mathrm{panel}} \\
@@ -163,7 +166,9 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 \Gamma_1^{\mathrm{wake}} 
 \end{array} \right]
 
+&
 =
+&
 
 \left[ \begin{array} \\
 b_1 \\
@@ -172,6 +177,7 @@ b_2 \\
 b_N \\ \hline
 0
 \end{array} \right]
+\end{array}
 ```
 
 
@@ -184,6 +190,7 @@ b_N \\ \hline
 <br/>
 
 ```math
+\begin{array}{cccc}
 \left[ \begin{array}{cccc|c}
 a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
 a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
@@ -191,6 +198,8 @@ a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{pa
 a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
 1  &  1  &  \cdots  &  1  &  1
 \end{array} \right]
+
+&
 
 \left[ \begin{array} 
 \Gamma_1^{\mathrm{panel}} \\
@@ -200,7 +209,9 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 \Gamma_1^{\mathrm{wake}} 
 \end{array} \right]
 
+&
 =
+&
 
 \left[ \begin{array} \\
 b_1 \\
@@ -209,6 +220,7 @@ b_2 \\
 b_N \\ \hline
 -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
 \end{array} \right]
+\end{array}
 ```
 
 
