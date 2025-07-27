@@ -69,6 +69,13 @@ The term $\mathbf{b}$ becomes the following vector of size $N\times1$
 \vdots \\
 -\sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{Nk} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{wake}} - \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_N
 \end{array} \right]
+
+= \left[ \begin{array} \\
+b_1 \\
+b_2 \\
+\vdots \\
+b_N
+\end{array} \right]
 ```
 
 The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
