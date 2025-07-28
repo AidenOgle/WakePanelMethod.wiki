@@ -184,6 +184,46 @@ b_N \\ \hline
 \Gamma_{\mathrm{TE}}^{\mathrm{upper}} + \Gamma_{\mathrm{TE}}^{\mathrm{lower}} = 0
 ```
 
+<br/>
+
+```math
+\begin{array}{cccc}
+\left[ \begin{array}{ccccc|c}
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{wake}} 
+\\
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{wake}} 
+\\
+\vdots & \vdots & \ddots & \vdots & \vdots & vdots
+\\
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{wake}} 
+\\ \hline
+1  &  0  &  \cdots  & 0 & 1  &  0
+\end{array} \right]
+
+&
+
+\left[ \begin{array} 
+\Gamma_1^{\mathrm{panel}} \\
+\Gamma_2^{\mathrm{panel}} \\ 
+\vdots \\ 
+\Gamma_N^{\mathrm{panel}} \\
+\Gamma_1^{\mathrm{wake}} 
+\end{array} \right]
+
+&
+=
+&
+
+\left[ \begin{array} \\
+b_1 \\
+b_2 \\
+\vdots \\
+b_N \\ \hline
+0
+\end{array} \right]
+\end{array}
+```
+
 
 ## Kelvin's Circulation Theorem
 
