@@ -24,11 +24,13 @@ We currently do not have the necessary information to find the induced velocity 
 \begin{aligned}
 \mathbf{u}_{induced} &= \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \\
 \mathbf{u}_{induced,i}&= \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \sum_{k=1}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}} \\
-&= \underbrace{\sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \right) _{\mathrm{wake}} }_{\text{Strengths of Interest}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}}
+&= \underbrace{\sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \right) _{\mathrm{wake}} }_{\text{Strengths of Interest}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}} \\
+&= \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma \cdot \mathbf{v}_{i} \right) _{\mathrm{shed}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}}
 \end{aligned}
 ```
 
-Where $\mathbf{v}_{ij}$ is of the form
+
+The contribution from the newly shed wake vortex is isolated from the rest of the wake vortices to allow us to solve for its strength along with the bound vortices. In inviscid flow, the strength of shed vortices remains constant, so we only need to solve for their strength during creation. Influence coefficients $\mathbf{v}_{ij}$ are of the form
 
 ```math
 \mathbf{v}_{ij} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
