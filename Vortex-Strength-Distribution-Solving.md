@@ -137,7 +137,7 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 ### Single-Surface Configuration
 
 ```math
-\Gamma_{\mathrm{TE}} + \Gamma_{\mathrm{shed}} = 0
+\Gamma^{\mathrm{TE}} + \Gamma^{\mathrm{shed}} = 0
 ```
 
 <br/>
@@ -183,7 +183,7 @@ b_N \\ \hline
 ### Upper and Lower Surface Configuration
 
 ```math
-\Gamma_{\mathrm{TE}}^{\mathrm{upper}} + \Gamma_{\mathrm{TE}}^{\mathrm{lower}} = 0
+\Gamma^{\mathrm{TE}}_{\mathrm{upper}} + \Gamma^{\mathrm{TE}}_{\mathrm{lower}} = 0
 ```
 
 <br/>
@@ -279,7 +279,7 @@ b_N \\ \hline
 ### Global Conservation
 
 ```math
-\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} + \sum_{k=2}^M \Gamma_k^{\mathrm{wake}} = 0
 ```
 
 <br/>
