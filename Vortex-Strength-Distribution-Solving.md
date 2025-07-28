@@ -42,21 +42,21 @@ Returning to our original boundary condition, we can now expand our terms
 \begin{aligned}
 \mathbf{u}_{n,i} = 0 &= \left (\left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty} \right) \cdot\hat{\mathbf{n}}_i \\
 
-&= \left( \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \right) _{\mathrm{wake}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
+&= \left( \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \right) _{\mathrm{panel}} + \left( \Gamma \cdot \mathbf{v}_{i} \right) _{\mathrm{shed}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \right) \cdot \hat{\mathbf{n}}_i \\
 
-&= \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{panel}} + \left( \Gamma_1 \cdot \mathbf{v}_{i1} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
+&= \sum_{j=1}^N \left( \Gamma_j \cdot \mathbf{v}_{ij} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{panel}} + \left( \Gamma \cdot \mathbf{v}_{i} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{shed}} + \sum_{k=2}^M \left( \Gamma_k \cdot \mathbf{v}_{ik} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} + \mathbf{u}_{\infty} \cdot \hat{\mathbf{n}}_i
 \end{aligned}
 ```
 
 This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} + \mathbf{b} = 0$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for
 
 ```math
-\mathbf{x} = \left[ \begin{array} 
+\mathbf{x} = \left[ \begin{array} \\
 \Gamma_1^{\mathrm{panel}} \\
 \Gamma_2^{\mathrm{panel}} \\ 
 \vdots \\ 
 \Gamma_N^{\mathrm{panel}} \\
-\Gamma_1^{\mathrm{wake}} 
+\Gamma^{\mathrm{shed}} 
 \end{array} \right]
 ```
 
@@ -88,7 +88,7 @@ The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 \mathbf{A}_{ij} &= \left( \mathbf{v}_{ij} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{panel}} \equiv a_{ij}^{\mathrm{panel}} 
 \\
 \mathrm{for} j=N+1 \qquad 
-\mathbf{A}_{i,N+1} &=  \left( \mathbf{v}_{i1} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{wake}} \equiv a_i^{\mathrm{wake}}
+\mathbf{A}_{i,N+1} &=  \left( \mathbf{v}_{i} \cdot \hat{\mathbf{n}}_i \right) _{\mathrm{shed}} \equiv a_i^{\mathrm{shed}}
 \end{aligned} 
 
 ```
@@ -99,13 +99,13 @@ The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 \mathbf{A} =
 \left[ 
 \begin{array}{cccc|c}
-\left( \mathbf{v}_{11} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{12} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{1N} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{11} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{wake}}  
+\left( \mathbf{v}_{11} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{12} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{1N} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{1} \cdot \hat{\mathbf{n}}_1 \right) _{\mathrm{shed}}  
 \\
-\left( \mathbf{v}_{21} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{22} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{2N} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{21} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{wake}}
+\left( \mathbf{v}_{21} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{22} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{2N} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{2} \cdot \hat{\mathbf{n}}_2 \right) _{\mathrm{shed}}
 \\
 \vdots  &  \vdots  &  \ddots  &  \vdots  &  \vdots 
 \\
-\left( \mathbf{v}_{N1} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N2} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{NN} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N1} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{wake}}
+\left( \mathbf{v}_{N1} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N2} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  & \cdots  &  \left( \mathbf{v}_{NN} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{panel}}  &  \left( \mathbf{v}_{N} \cdot \hat{\mathbf{n}}_N \right) _{\mathrm{shed}}
 \end{array}
 \right]
 ```
@@ -116,10 +116,10 @@ The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 \mathbf{A} =
 \left[
 \begin{array}{cccc|c}
-a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{shed}} \\
+a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{shed}} \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
-a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} 
+a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{shed}} 
 \end{array}
 \right]
 ```
@@ -145,25 +145,25 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 ```math
 \begin{array}{cccc}
 \left[ \begin{array}{ccccc|c}
-a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{wake}} 
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
 \\
-a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{wake}} 
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
 \\
 \vdots & \vdots & \ddots & \vdots & \vdots & vdots
 \\
-a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{wake}} 
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
 \\ \hline
 0  &  0  &  \cdots  & 0 & 1  &  1
 \end{array} \right]
 
 &
 
-\left[ \begin{array} 
+\left[ \begin{array} \\
 \Gamma_1^{\mathrm{panel}} \\
 \Gamma_2^{\mathrm{panel}} \\ 
 \vdots \\ 
 \Gamma_N^{\mathrm{panel}} \\
-\Gamma_1^{\mathrm{wake}} 
+\Gamma^{\mathrm{shed}} 
 \end{array} \right]
 
 &
@@ -191,25 +191,25 @@ b_N \\ \hline
 ```math
 \begin{array}{cccc}
 \left[ \begin{array}{ccccc|c}
-a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{wake}} 
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
 \\
-a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{wake}} 
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
 \\
 \vdots & \vdots & \ddots & \vdots & \vdots & vdots
 \\
-a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{wake}} 
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
 \\ \hline
 1  &  0  &  \cdots  & 0 & 1  &  0
 \end{array} \right]
 
 &
 
-\left[ \begin{array} 
+\left[ \begin{array} \\
 \Gamma_1^{\mathrm{panel}} \\
 \Gamma_2^{\mathrm{panel}} \\ 
 \vdots \\ 
 \Gamma_N^{\mathrm{panel}} \\
-\Gamma_1^{\mathrm{wake}} 
+\Gamma^{\mathrm{shed}} 
 \end{array} \right]
 
 &
@@ -232,29 +232,33 @@ b_N \\ \hline
 ### Local Conservation
 
 ```math
-\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma_1^{\mathrm{wake}} = 0
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = 0
 ```
 
 <br/>
 
 ```math
 \begin{array}{cccc}
-\left[ \begin{array}{cccc|c}
-a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{22}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
-\vdots & \vdots & \ddots & \vdots & \vdots \\
-a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
+\left[ \begin{array}{cccc|c} \\
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
+\\
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
+\\
+\vdots & \vdots & \ddots & \vdots & \vdots 
+\\
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
+\\ \hline
 1  &  1  &  \cdots  &  1  &  1
 \end{array} \right]
 
 &
 
-\left[ \begin{array} 
+\left[ \begin{array} \\
 \Gamma_1^{\mathrm{panel}} \\
 \Gamma_2^{\mathrm{panel}} \\ 
 \vdots \\ 
 \Gamma_N^{\mathrm{panel}} \\
-\Gamma_1^{\mathrm{wake}} 
+\Gamma^{\mathrm{shed}} 
 \end{array} \right]
 
 &
@@ -275,7 +279,7 @@ b_N \\ \hline
 ### Global Conservation
 
 ```math
-\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma_1^{\mathrm{wake}} = -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
 ```
 
 <br/>
@@ -283,21 +287,25 @@ b_N \\ \hline
 ```math
 \begin{array}{cccc}
 \left[ \begin{array}{cccc|c}
-a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{22}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
-\vdots & \vdots & \ddots & \vdots & \vdots \\
-a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
+\\
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
+\\
+\vdots & \vdots & \ddots & \vdots & \vdots 
+\\
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
+\\ \hline
 1  &  1  &  \cdots  &  1  &  1
 \end{array} \right]
 
 &
 
-\left[ \begin{array} 
+\left[ \begin{array} \\
 \Gamma_1^{\mathrm{panel}} \\
 \Gamma_2^{\mathrm{panel}} \\ 
 \vdots \\ 
 \Gamma_N^{\mathrm{panel}} \\
-\Gamma_1^{\mathrm{wake}} 
+\Gamma^{\mathrm{shed}} 
 \end{array} \right]
 
 &
