@@ -142,12 +142,16 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 
 ```math
 \begin{array}{cccc}
-\left[ \begin{array}{cccc|c}
-a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
-\vdots & \vdots & \ddots & \vdots & \vdots \\
-a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
-0  &  0  &  \cdots  &  1  &  1
+\left[ \begin{array}{ccccc|c}
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\mathrm{panel}}  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{wake}} 
+\\
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{wake}} 
+\\
+\vdots & \vdots & \ddots & \vdots & \vdots & vdots
+\\
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{wake}} 
+\\ \hline
+0  &  0  &  \cdots  & 0 & 1  &  1
 \end{array} \right]
 
 &
