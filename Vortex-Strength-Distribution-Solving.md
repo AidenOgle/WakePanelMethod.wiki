@@ -199,7 +199,7 @@ b_N \\ \hline
 \begin{array}{cccc}
 \left[ \begin{array}{cccc|c}
 a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+a_{21}^{\mathrm{panel}} & a_{22}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
 a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
 1  &  1  &  \cdots  &  1  &  1
@@ -242,7 +242,7 @@ b_N \\ \hline
 \begin{array}{cccc}
 \left[ \begin{array}{cccc|c}
 a_{11}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{1N}^{\mathrm{panel}} & a_1^{\mathrm{wake}} \\
-a_{21}^{\mathrm{panel}} & a_{12}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
+a_{21}^{\mathrm{panel}} & a_{22}^{\mathrm{panel}}  & \cdots & a_{2N}^{\mathrm{panel}} & a_2^{\mathrm{wake}} \\
 \vdots & \vdots & \ddots & \vdots & \vdots \\
 a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{panel}} & a_N^{\mathrm{wake}} \\ \hline
 1  &  1  &  \cdots  &  1  &  1
