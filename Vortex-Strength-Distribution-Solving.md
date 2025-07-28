@@ -134,7 +134,16 @@ The [Kutta condition] is the classical closure condition for thin bodies in stea
 
 ### Single-Surface Configuration
 
+```math
+\Gamma_{\mathrm{TE}} + \Gamma_{\mathrm{shed}} = 0
+```
+
 ### Upper and Lower Surface Configuration
+
+```math
+\Gamma_{\mathrm{TE}}^{\mathrm{upper}} + \Gamma_{\mathrm{TE}}^{\mathrm{lower}} = 0
+```
+
 
 ## Kelvin's Circulation Theorem
 
