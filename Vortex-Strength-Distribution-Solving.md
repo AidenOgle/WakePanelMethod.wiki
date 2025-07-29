@@ -321,7 +321,7 @@ b_N \\ \hline
 
 <br/>
 
-It should be noted that this condition uses the geometric representation of the trailing edge to justify the use of the steady Kutta condition in unsteady conditions, which may not necessarily be valid. Additionally, this condition weakens the relationship between the trailing edge and the shed wake vortex, instead relying on nonpenetration equations to find the strength of the shed vortex.
+It should be noted that this condition uses the geometric representation of the trailing edge to justify the use of the steady Kutta condition in unsteady conditions, which may not necessarily be valid. Additionally, this condition conceptually weakens the relationship between the trailing edge and the shed wake vortex, instead relying on nonpenetration equations to find the strength of the shed vortex.
 
 
 
