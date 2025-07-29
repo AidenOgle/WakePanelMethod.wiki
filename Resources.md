@@ -6,3 +6,4 @@
 * https://publications.lib.chalmers.se/records/fulltext/249148/local_249148.pdf
 * https://www.researchgate.net/publication/310462415_Unsteady_Aerodynamics_and_Vortex-sheet_Formation_of_A_Two-dimensional_Airfoil
 * https://open.oregonstate.education/intermediate-fluid-mechanics/chapter/the-panel-method-an-introduction/
+* https://en.wikipedia.org/wiki/Lift_(force)#Quantifying_lift
