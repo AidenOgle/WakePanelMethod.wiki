@@ -333,6 +333,15 @@ It should be noted that this condition uses the geometric representation of the 
 
 ## Kelvin's Circulation Theorem
 
+Whereas the Kutta condition uses a prescribed form of conservation fixed at the trailing edge, it is possible to apply a more generalized form of conservation to the entire body to allow for more natural development of flow within the system. [Kelvin's circulation theorem] states: 
+
+>"In an inviscid, barotropic flow with conservative body forces, the circulation around a closed curve moving with the fluid remains constant with time."
+
+Stated mathematically:
+
+```math
+\frac{\mathrm{D}\Gamma}{\mathrm{D}t} = 0 \, , \qquad \Gamma(t) = \oint_C \mathbf{u} \cdot \mathrm{d} \mathbf{s}
+```
 
 ### Global Conservation
 
@@ -446,3 +455,4 @@ b_N \\ \hline
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
 [Kutta condition]: https://en.wikipedia.org/wiki/Kutta_condition
 [starting vortex]: https://en.wikipedia.org/wiki/Starting_vortex
+[Kelvin's circulation theorem]: https://en.wikipedia.org/wiki/Kelvin%27s_circulation_theorem
