@@ -2,7 +2,7 @@
 
 Here we will examine how to solve the linear system of equations used in evaluating a constant strength vortex panel method, in which there are $N$ panels and $M$ shed wake vortices. For the constant strength configuration, each panel has a single vortex representing the vorticity over the panel. Other configurations are possible, and [this site] describes how a linear distribution configuration could be implemented.
 
-For our configuration, we want to find the strengths of all vortices at each timestep in the unsteady system and use them to calculate the resultant total velocity field. Absent viscous effects, shed wake vortices will maintain a constant strength,<sup><a href="#footnote-1">[1]</a></sup><div id="return-1"></div> meaning the only vortex strengths we need to solve for are the bound vortices and the single newly shed wake vortex. This results in a system of $N+1$ equations for us to solve.
+For our configuration, we want to find the strengths of all vortices at each timestep in the unsteady system and use them to calculate the resultant total velocity field. Absent viscous effects, shed wake vortices will maintain a constant strength,<sup><a id="return-1" href="#footnote-1">[1]</a></sup> meaning the only vortex strengths we need to solve for are the bound vortices and the single newly shed wake vortex. This results in a system of $N+1$ equations for us to solve.
 
 # Setup
 
@@ -441,7 +441,8 @@ b_N \\ \hline
 
 <a id="footnote-1">
 <a href="#return-1">[1]</a> It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
-</a> 
+</a>
+<br/> 
 
 <a name="footnote-2"></a> 
 [2] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
