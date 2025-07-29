@@ -439,7 +439,7 @@ b_N \\ \hline
 
 ***
 
-<a id=#footnote-1></a> 
+<div id=#footnote-1></div> 
 <a href="return-1">[1]</a> It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
 
 <a name="footnote-2"></a> 
