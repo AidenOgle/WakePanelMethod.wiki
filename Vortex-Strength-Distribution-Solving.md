@@ -160,7 +160,7 @@ This configuration describes a setup in which the thin body is discretized as a 
 <img height="200" alt="Single Surface Body Configuration" src="https://open.oregonstate.education/app/uploads/sites/64/2021/07/6.6.png" />
 </p>
 
-This results in the trailing edge of the airfoil being represented by a single panel and its associated circulation, which allows us to directly apply the unsteady Kutta condition described above in which the transient trailing edge circulation is balanced by the shedding of a wake vortex of opposite strength. This enforces conservation locally between the trailing edge and the shed vortex.
+This results in the trailing edge of the airfoil being represented by a single panel and its associated circulation<sup>[[4]](#footnote-4)</sup>, which allows us to directly apply the unsteady Kutta condition described above in which the transient trailing edge circulation is balanced by the shedding of a wake vortex of opposite strength. This enforces conservation locally between the trailing edge and the shed vortex.
 
 ```math
 \Gamma^{\mathrm{TE}} + \Gamma^{\mathrm{shed}} = 0
@@ -431,6 +431,9 @@ b_N \\ \hline
 
 <a name="footnote-3"></a>
 [3] In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior in this context, not just from accelerating from rest, but the term 'shed wake vortex' is used here to emphasize the flexibility of its behavior and differentiate it from the typical meaning regarding startup flow
+
+<a name="footnote-4"></a>
+[4] For single surface configurations, the body is defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This is a typical convention but not necessarily universal
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
