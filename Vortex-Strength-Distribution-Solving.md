@@ -152,7 +152,7 @@ It is important to note that the Kutta condition only strictly applies for stead
 
 
 
-### Single-Surface Configuration
+### Single Surface Configuration
 
 This configuration describes a setup in which the thin body is discretized as a single surface, typically as a flat plate or cambered surface, in which each panel corresponds to both the upper and lower surfaces of the airfoil.
 
@@ -215,7 +215,7 @@ b_N \\ \hline
 
 ### Dual Surface Configuration
 
-This configuration describes a setup where, unlike the single surface configuration, the thickness profile of the body is not abstracted. This is achieved by discretizing the airfoil along its surface profile instead of its camber or chord line, resulting in a configuration in which the upper and lower surfaces do not share panels. This causes the trailing edge to be represented by the intersection of two panels over which the Kutta condition will be applied.
+This configuration describes a setup where, unlike the single surface configuration, the thickness profile of the body is not abstracted. This is achieved by discretizing the airfoil along its surface profile instead of its camber or chord lines, resulting in a configuration in which the upper and lower surfaces have separate panels. Consequently, the trailing edge geometry is consists of the intersection of two panels, the upper surface TE and lower surface TE, over which the Kutta condition can be applied.
 
 <p align="center">
 <img height="200" alt="Upper and Lower Surface Body Configuration" src="https://www.engapplets.vt.edu/fluids/vpm/fig1.gif" />
@@ -224,11 +224,15 @@ This configuration describes a setup where, unlike the single surface configurat
 
 #### Unsteady Condition
 
+The Kutta condition can be applied in the same method as for the single surface configuration in which the transient change in trailing edge circulation is balanced by the shedding of the wake vortex. Unlike the single surface configuration, the trailing edge circulation consists of independent upper and lower values, which provides geometric insight to the transient location of the stagnation point based on the relative strengths of the upper and lower TE vortices. In contrast, the geometric abstraction of the single surface configuration results in the strength of the single trailing edge vortex to be less directly physically meaningful.
+
 ```math
-\Gamma^{\mathrm{TE}}_{\mathrm{upper}} + \Gamma^{\mathrm{TE}}_{\mathrm{lower}} + \Gamma^{\mathrm{shed}} = 0
+\left( \Gamma^{\mathrm{TE}}_{\mathrm{upper}} + \Gamma^{\mathrm{TE}}_{\mathrm{lower}} \right) + \Gamma^{\mathrm{shed}} = 0
 ```
 
 <br/>
+
+This closure condition can then be applied to the system of equations as shown below.
 
 ```math
 \begin{array}{cccc}
@@ -268,6 +272,7 @@ b_N \\ \hline
 \end{array}
 ```
 
+<br/>
 
 #### Quasisteady Condition
 
