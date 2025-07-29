@@ -338,7 +338,7 @@ b_N \\ \hline
 [2] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
 
 <a name="footnote-3"></a>
-[3] In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior, not just accelerating from rest 
+[3] In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior in this context, not just from accelerating from rest, but the term 'shed wake vortex' is used here to emphasize the flexibility of its behavior and differentiate it from the typical meaning regarding startup flow
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
