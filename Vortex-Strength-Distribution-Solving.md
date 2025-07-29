@@ -6,19 +6,23 @@ For our configuration, we want to find the strengths of all vortices at each tim
 
 # Setup
 
-We start with the non-penetration boundary condition evaluated at the panel collocation points
+We start with the non-penetration boundary condition evaluated at the panel collocation points.
 
 ```math
 \mathbf{u}_{n,i} = 0 = \mathbf{u}_i \cdot \hat{\mathbf{n}}_i \qquad \mathrm{for} i = 1, ..., N
 ```
 
-Where the total velocity field consists of the superposition of the freestream velocity and the respective induced velocity fields
+<br/>
+
+Where the total velocity field consists of the superposition of the freestream velocity and the respective induced velocity fields.
 
 ```math
 \mathbf{u} = \mathbf{u}_{\mathrm{induced}} + \mathbf{u}_{\infty} = \left( \mathbf{u}_{\mathrm{bound}} + \mathbf{u}_{\mathrm{wake}} \right) + \mathbf{u}_{\infty}
 ```
 
-We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[2]](#footnote-2)</sup> and the induced velocities can be formulated as the following
+<br/>
+
+We currently do not have the necessary information to find the induced velocity fields, as this is ultimately what we are solving for using the panel method. From the [Vortex Biot Savart equation], we know that the induced velocity fields are functions of both vortex strength $\gamma$ and a geometric term relating the influence distance of each vortex. We can represent this geometric term as 'influence coefficients' $\mathbf{v}_{ij}$,<sup>[[2]](#footnote-2)</sup> and the induced velocities can be formulated as the following.
 
 ```math
 \begin{aligned}
@@ -29,6 +33,7 @@ We currently do not have the necessary information to find the induced velocity 
 \end{aligned}
 ```
 
+<br/>
 
 The contribution from the newly shed wake vortex is isolated from the rest of the wake vortices to allow us to solve for its strength along with the bound vortices. In inviscid flow, the strength of shed vortices remains constant, so we only need to solve for their strength during creation. Influence coefficients $\mathbf{v}_{ij}$ are of the form
 
@@ -36,7 +41,9 @@ The contribution from the newly shed wake vortex is isolated from the rest of th
 \mathbf{v}_{ij} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
 ```
 
-Returning to our original boundary condition, we can now expand our terms
+<br/>
+
+Returning to our original boundary condition, we can now expand our terms.
 
 ```math
 \begin{aligned}
@@ -48,7 +55,9 @@ Returning to our original boundary condition, we can now expand our terms
 \end{aligned}
 ```
 
-This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} = \mathbf{b}$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for
+<br/>
+
+This gives us a linear equation at panel $i$ describing the non-penetration condition. This results in a system of $N$ equations which can then be solved as a system of linear equations of the form $\mathbf{A} \mathbf{x} = \mathbf{b}$ where we define $\mathbf{x}$ as the following vector of size $(N+1)\times1$ that we want to solve for.
 
 ```math
 \mathbf{x} = \left[ \begin{array} \\
@@ -59,6 +68,8 @@ This gives us a linear equation at panel $i$ describing the non-penetration cond
 \Gamma^{\mathrm{shed}} 
 \end{array} \right]
 ```
+
+<br/>
 
 The term $\mathbf{b}$ becomes the following vector of size $N\times1$
 
@@ -79,6 +90,8 @@ b_2 \\
 b_N
 \end{array} \right]
 ```
+
+<br/>
 
 The term $\mathbf{A}$ becomes the following matrix of size $N\times(N+1)$
 
@@ -124,6 +137,7 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 \right]
 ```
 
+<br/>
 
 
 # Closure Conditions
@@ -138,16 +152,23 @@ It is important to note that the Kutta condition only strictly applies for stead
 
 
 
-
 ### Single-Surface Configuration
 
-This configuration describes a setup in which the thin body is discretized as a single surface, typically as a flat plate or cambered surface, in which the trailing edge corresponds to a single panel representing both upper and lower surfaces as seen in the figure below
+This configuration describes a setup in which the thin body is discretized as a single surface, typically as a flat plate or cambered surface, in which each panel corresponds to both the upper and lower surfaces of the airfoil.
 
-![Single Surface Body Configuration](https://open.oregonstate.education/app/uploads/sites/64/2021/07/6.6.png)
+<p align="center">
+<img height="200" alt="Single Surface Body Configuration" src="https://open.oregonstate.education/app/uploads/sites/64/2021/07/6.6.png" />
+</p>
+
+This results in the trailing edge of the airfoil being represented by a single panel and its associated circulation, which allows us to directly apply the unsteady Kutta condition described above in which the transient trailing edge circulation is balanced by the shedding of a wake vortex of opposite strength. This enforces conservation locally between the trailing edge and the shed vortex.
 
 ```math
 \Gamma^{\mathrm{TE}} + \Gamma^{\mathrm{shed}} = 0
 ```
+
+<br/>
+
+This closure condition can then be applied to the system of equations as shown below.
 
 <br/>
 
@@ -188,6 +209,8 @@ b_N \\ \hline
 \end{array} \right]
 \end{array}
 ```
+
+<br/>
 
 ### Upper and Lower Surface Configuration
 
