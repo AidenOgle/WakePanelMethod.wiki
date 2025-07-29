@@ -212,7 +212,14 @@ b_N \\ \hline
 
 <br/>
 
+
 ### Upper and Lower Surface Configuration
+
+
+<p align="center">
+<img height="200" alt="Upper and Lower Surface Body Configuration" src="https://www.engapplets.vt.edu/fluids/vpm/fig1.gif" />
+</p>
+
 
 ```math
 \Gamma^{\mathrm{TE}}_{\mathrm{upper}} + \Gamma^{\mathrm{TE}}_{\mathrm{lower}} = 0
