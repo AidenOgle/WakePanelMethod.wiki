@@ -215,7 +215,7 @@ b_N \\ \hline
 
 ### Dual Surface Configuration
 
-This configuration describes a setup where, unlike the single surface configuration, the thickness profile of the body is not abstracted. This is achieved by discretizing the airfoil along its surface profile instead of its camber or chord lines, resulting in a configuration in which the upper and lower surfaces have separate panels. Consequently, the trailing edge geometry is consists of the intersection of two panels, the upper surface TE and lower surface TE, over which the Kutta condition can be applied.
+This configuration describes a setup where, unlike the single surface configuration, the thickness profile of the body is not abstracted. This is achieved by discretizing the airfoil along its surface profile instead of its camber or chord lines, resulting in a configuration in which the upper and lower surfaces have separate panels<sup><a id="return-4" href="#footnote-4">[4]</a></sup>. Consequently, the trailing edge geometry is consists of the intersection of two panels, the upper surface TE and lower surface TE, over which the Kutta condition can be applied.
 
 <p align="center">
 <img height="200" alt="Upper and Lower Surface Body Configuration" src="https://www.engapplets.vt.edu/fluids/vpm/fig1.gif" />
