@@ -333,52 +333,6 @@ It should be noted that this condition uses the geometric representation of the 
 
 ## Kelvin's Circulation Theorem
 
-### Local Conservation
-
-```math
-\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = 0
-```
-
-<br/>
-
-```math
-\begin{array}{cccc}
-\left[ \begin{array}{cccc|c} \\
-a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
-\\
-a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
-\\
-\vdots & \vdots & \ddots & \vdots & \vdots 
-\\
-a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
-\\ \hline
-1  &  1  &  \cdots  &  1  &  1
-\end{array} \right]
-
-&
-
-\left[ \begin{array} \\
-\Gamma_1^{\mathrm{panel}} \\
-\Gamma_2^{\mathrm{panel}} \\ 
-\vdots \\ 
-\Gamma_N^{\mathrm{panel}} \\
-\Gamma^{\mathrm{shed}} 
-\end{array} \right]
-
-&
-=
-&
-
-\left[ \begin{array} \\
-b_1 \\
-b_2 \\
-\vdots \\
-b_N \\ \hline
-0
-\end{array} \right]
-\end{array}
-```
-
 
 ### Global Conservation
 
@@ -422,6 +376,53 @@ b_2 \\
 \vdots \\
 b_N \\ \hline
 -\sum_{k=2}^M \Gamma_k^{\mathrm{wake}}
+\end{array} \right]
+\end{array}
+```
+ <br/>
+
+### Local Conservation
+
+```math
+\sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = 0
+```
+
+<br/>
+
+```math
+\begin{array}{cccc}
+\left[ \begin{array}{cccc|c} \\
+a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1N}^{\mathrm{panel}}  &  a_1^{\mathrm{shed}} 
+\\
+a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
+\\
+\vdots & \vdots & \ddots & \vdots & \vdots 
+\\
+a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
+\\ \hline
+1  &  1  &  \cdots  &  1  &  1
+\end{array} \right]
+
+&
+
+\left[ \begin{array} \\
+\Gamma_1^{\mathrm{panel}} \\
+\Gamma_2^{\mathrm{panel}} \\ 
+\vdots \\ 
+\Gamma_N^{\mathrm{panel}} \\
+\Gamma^{\mathrm{shed}} 
+\end{array} \right]
+
+&
+=
+&
+
+\left[ \begin{array} \\
+b_1 \\
+b_2 \\
+\vdots \\
+b_N \\ \hline
+0
 \end{array} \right]
 \end{array}
 ```
