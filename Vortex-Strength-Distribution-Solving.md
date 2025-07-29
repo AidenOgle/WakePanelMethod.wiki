@@ -128,13 +128,16 @@ a_{N1}^{\mathrm{panel}} & a_{N2}^{\mathrm{panel}}  & \cdots & a_{NN}^{\mathrm{pa
 
 # Closure Conditions
 
-Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and the assumptions being made regarding the flow and body motion. The closure conditions for this problem take the form of equations for the conservation of circulation, the difference between them being the region over which conservation is enforced.
+Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, meaning we have to introduce an additional closure condition to solve our system of equations. The specific condition we choose to apply will depend on the geometric setup of our body and the assumptions being made regarding the flow and body motion. The closure conditions for this problem take the form of equations for the conservation of circulation, the difference between them being the region over which conservation is applied.
 
 ## Kutta Condition
 
 The [Kutta condition] is a classical steady-state condition for flow around thin bodies that is integral to thin airfoil theory and lifting bodies in general. The condition states that circulation around a body with a sharp trailing edge will resolve such that flow will leave the trailing edge smoothly, resulting in a stagnation point being fixed at the trailing edge. In our model, this means that circulation is conserved locally at the trailing edge.
 
-It is important to note that the Kutta condition only strictly applies for steady flow; changes in flow behavior will correspond to transient changes in the location of the rear stagnation point as well as local circulation at the trailing edge.<sup>[[3]](#footnote-3)</sup>
+It is important to note that the Kutta condition only strictly applies for steady flow. Under steady-state conditions, there is no circulation at the trailing edge, resulting in no wake vortices being shed. However, behavior that causes unsteady flow conditions, such as pitching or acceleration, will result in transient changes in local circulation at the trailing edge, which if unaccounted for would cause the rear stagnation point to decouple from the trailing edge. The Kutta condition is preserved by balancing these transient changes in circulation by means of a [starting vortex]<sup>[[3]](#footnote-3)</sup>, which locally conserves circulation and ensures a flow profile that maintains the location of the rear stagnation point.
+
+
+
 
 
 ### Single-Surface Configuration
@@ -334,10 +337,10 @@ b_N \\ \hline
 <a name="footnote-2"></a> 
 [2] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
 
-<a name="footnote-3"></a> 
-[3] The development of the Kutta condition actually depends on this behavior, with the unsteady startup flow profile over an airfoil resolving to the steady flow profile required by the Kutta condtion by means of a [starting vortex]
+<a name="footnote-3"></a>
+[3] In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior, not just accelerating from rest 
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
 [Kutta condition]: https://en.wikipedia.org/wiki/Kutta_condition
-[starting vortex]: [2]
+[starting vortex]: https://en.wikipedia.org/wiki/Starting_vortex
