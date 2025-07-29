@@ -79,7 +79,7 @@ For the 2D flow scenario, the fluid flow is only considered in the Cartesian pla
 \vec{\boldsymbol{\omega}}(x,y) = \begin{bmatrix} 0 \\ 0 \\ \omega(x,y) \end{bmatrix}
 ```
 
-Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention <sup>[[1]](#footnote-1)</sup>
+Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to the scalar [stream function] $\psi$ oriented orthogonal to the flow plane with the following sign convention <sup><a id="return-1" href="#footnote-1">[1]</a></sup>
 
 ```math
 \vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
@@ -105,7 +105,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 \end{aligned}
 ```
 
-Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function <sup>[[2]](#footnote-2)</sup>
+Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function <sup><a id="return-2" href="#footnote-2">[2]</a></sup>
 
 ```math
 \psi(\vec{\mathbf{x}}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln}\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \mathrm{d}^2 \vec{\mathbf{x}}'
@@ -182,7 +182,7 @@ This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or
 \gamma(s) = \frac{\mathrm{d}\Gamma}{\mathrm{d}s} = \lim_{\mathrm{d}r \to 0} \omega \, \mathrm{d}\!r
 ```
 
-This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. In 3D, this arc length is typically applied along the length of individual vortex filaments in the creation of a vortex sheet. However, we can slightly abuse the mathematical formulation and treat d$`s`$ instead as an effective radius/diameter that the vortex filament acts over. This will allow us to model a body as a series of discretized panels of length $\left| \Delta s \right|$<sup>[[3]](#footnote-3)</sup>, each with an associated bound vortex filament whose strength acts over the width of the panel. Conceptually, we treat each point vortex as a differential element of a vortex filament oriented orthogonal to the flow plane, and we integrate over their length of influence represented by panel width. As above, we can then find the total contribution from all panel-vortex pairs $k$ by taking the summation
+This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. In 3D, this arc length is typically applied along the length of individual vortex filaments in the creation of a vortex sheet. However, we can slightly abuse the mathematical formulation and treat d$`s`$ instead as an effective radius/diameter that the vortex filament acts over. This will allow us to model a body as a series of discretized panels of length $\left| \Delta s \right|$<sup><a id="return-3" href="#footnote-3">[3]</a></sup>, each with an associated bound vortex filament whose strength acts over the width of the panel. Conceptually, we treat each point vortex as a differential element of a vortex filament oriented orthogonal to the flow plane, and we integrate over their length of influence represented by panel width. As above, we can then find the total contribution from all panel-vortex pairs $k$ by taking the summation
 
 ```math
 \vec{\mathbf{u}}(x,y) = \sum_k \frac{\gamma_k \left| \Delta s \right|_k}{2 \pi} \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix}
@@ -198,15 +198,23 @@ The figure below shows different levels of how an airfoil can be abstracted into
 
 
 ***
+<a id="footnote-1"></a> 
+<a href="#return-1">[1]</a>
+This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
+</a>
+<br/>
 
-<a name="footnote-1"></a> 
-[1] This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
+<a id="footnote-2"></a> 
+<a href="#return-2">[2]</a>
+Position vectors are used here for concise notation. It should be noted that the stream function is a scalar function
+</a>
+<br/>
 
-<a name="footnote-2"></a>
-[2] Position vectors are used here for concise notation. It should be noted that the stream function is a scalar function
-
-<a name="footnote-3"></a>
-[3] The choice of magnitude is deliberate to emphasize that the arc length is unsigned and acts as an influence strength factor. The panel method typically applies the vortex sheet at the chord line, integrating from the leading to trailing edge. However, in setups where the panel coordinates are not monotonically increasing, this could potentially lead to confusion
+<a id="footnote-3"></a> 
+<a href="#return-3">[3]</a>
+The choice of magnitude is deliberate to emphasize that the arc length is unsigned and acts as an influence strength factor. The panel method typically applies the vortex sheet at the chord line, integrating from the leading to trailing edge. However, in setups where the panel coordinates are not monotonically increasing, this could potentially lead to confusion
+</a>
+<br/>
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
