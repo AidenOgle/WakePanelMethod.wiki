@@ -439,9 +439,9 @@ b_N \\ \hline
 
 ***
 
-<p id="footnote-1">
+<a id="footnote-1">
 <a href="#return-1">[1]</a> It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
-</p> 
+</a> 
 
 <a name="footnote-2"></a> 
 [2] This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
