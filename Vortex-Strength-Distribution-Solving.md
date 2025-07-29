@@ -343,6 +343,10 @@ Stated mathematically:
 \frac{\mathrm{D}\Gamma}{\mathrm{D}t} = 0 \, , \qquad \Gamma(t) = \oint_C \mathbf{u} \cdot \mathrm{d} \mathbf{s}
 ```
 
+<br/>
+
+The conservation of circulation (and vorticity by extension) within the larger system is [critical to understanding] how unsteady behavior allows us to represent flow over a body as a superposition of bound vorticity.
+
 ### Global Conservation
 
 ```math
@@ -468,3 +472,4 @@ For single surface configurations, the body is typically defined from LE to TE, 
 [Kutta condition]: https://en.wikipedia.org/wiki/Kutta_condition
 [starting vortex]: https://en.wikipedia.org/wiki/Starting_vortex
 [Kelvin's circulation theorem]: https://en.wikipedia.org/wiki/Kelvin%27s_circulation_theorem
+[critical to understanding]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/shed-vorticity/
