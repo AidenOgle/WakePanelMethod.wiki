@@ -27,3 +27,8 @@
 - [ ] Verify if vortexdecay breaks the weak kutta condition, and if so, find a solution
   - [ ] Apply strong kutta condition ($\Gamma = 0$ for TE vortex)
 - [ ] change induced_vel_coeff to be precomputed
+- [ ] change how shed wake position is handled
+  - [ ] fix initial position to trailing edge
+  - [ ] allow for roaming shed location based off of sign change of circulation (rear stagnation point)
+  - [ ] position averaging between panels (potentially weighted based on circulation strength)
+
