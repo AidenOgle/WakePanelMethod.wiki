@@ -399,7 +399,7 @@ b_N \\ \hline
 
  <br/>
 
-This condition is particularly flexible because it accurately represents the relationship between body and wake vortices without direcly enforcing trailing edge behavior. Unlike the Kutta condition, the location of the stagnation point is not prescribed and no direct assumptions are made about the flow profile, thus allowing the flow to develop naturally. Ideally, this results in the flow developing to match the Kutta condition as steady state is approached, but this is not garunteed.
+This condition is particularly flexible because it accurately represents the relationship between body and wake vortices without direcly enforcing trailing edge behavior. Unlike the Kutta condition, the location of the stagnation point is not prescribed and there are no direct assumptions about the flow profile, which allows the flow to develop naturally from first principles. Ideally, this results in the flow developing to match the Kutta condition as steady state is approached, but this may not always be the case.
 
 
 ### Local Conservation
