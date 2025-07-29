@@ -459,7 +459,7 @@ In our scenario it is described as a 'shed wake vortex' for clarity. The term 's
 
 <a id="footnote-4"></a> 
 <a href="#return-4">[4]</a>
-For single surface configurations, the body is defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This is a typical convention but not necessarily universal
+For single surface configurations, the body is typically defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is typically defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This convention is relatively common for how airfoils are defined, especially for panel methods, but is not universal
 </a>
 <br/>
 
