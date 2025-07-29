@@ -404,8 +404,8 @@ This condition is particularly flexible because it accurately represents the rel
 # Solving
 
 With the inclusion of a closure condition, we now have a complete system of linear equations consisting of $N$ non-penetration boundary conditions and one conservation equation that can be used to solve for $N+1$ unknown vortex strengths. This results in $\mathbf{A}$ being a $(N+1)\times(N+1)$ matrix and $\mathbf{x}$ and $\mathbf{b}$ being $(N+1)\times 1$ column vectors. All quantites are scalar-valued and the solution can be found using your linear algebra solver of choice.
-
-
+<br/>
+<br/>
 
 ***
 
