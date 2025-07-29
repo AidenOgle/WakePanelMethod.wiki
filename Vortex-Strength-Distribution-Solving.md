@@ -148,7 +148,7 @@ Currently, we have $N$ equations and $N+1$ unknowns to solve for in our system, 
 
 The [Kutta condition] is a classical steady-state condition for flow around thin bodies that is integral to thin airfoil theory and lifting bodies in general. The condition states that circulation around a body with a sharp trailing edge will resolve such that flow will leave the trailing edge smoothly, resulting in a stagnation point being fixed at the trailing edge. In our model, this means that circulation is conserved locally at the trailing edge.
 
-It is important to note that the Kutta condition only strictly applies for steady flow. Under steady-state conditions, there is no circulation at the trailing edge, resulting in no wake vortices being shed. However, behavior that causes unsteady flow conditions, such as pitching or acceleration, will result in transient changes in local circulation at the trailing edge, which if unaccounted for would cause the rear stagnation point to decouple from the trailing edge. The Kutta condition is preserved by balancing these transient changes in circulation by means of a [starting vortex]<sup>[[3]](#footnote-3)</sup>, which locally conserves circulation and ensures a flow profile that maintains the location of the rear stagnation point.
+It is important to note that the Kutta condition only strictly applies for steady flow. Under steady-state conditions, there is no circulation at the trailing edge, resulting in no wake vortices being shed. However, behavior that causes unsteady flow conditions, such as pitching or acceleration, will result in transient changes in local circulation at the trailing edge, which if unaccounted for would cause the rear stagnation point to decouple from the trailing edge. The Kutta condition is preserved by balancing these transient changes in circulation by means of a [starting vortex]<sup><a id="return-3" href="#footnote-3">[3]</a></sup>, which locally conserves circulation and ensures a flow profile that maintains the location of the rear stagnation point.
 
 
 
@@ -160,7 +160,7 @@ This configuration describes a setup in which the thin body is discretized as a 
 <img height="200" alt="Single Surface Body Configuration" src="https://open.oregonstate.education/app/uploads/sites/64/2021/07/6.6.png" />
 </p>
 
-This results in the trailing edge of the airfoil being represented by a single panel and its associated circulation<sup>[[4]](#footnote-4)</sup>, which allows us to directly apply the unsteady Kutta condition described above in which the transient trailing edge circulation is balanced by the shedding of a wake vortex of opposite strength. This enforces conservation locally between the trailing edge and the shed vortex.
+This results in the trailing edge of the airfoil being represented by a single panel and its associated circulation<sup><a id="return-4" href="#footnote-4">[4]</a></sup>, which allows us to directly apply the unsteady Kutta condition described above in which the transient trailing edge circulation is balanced by the shedding of a wake vortex of opposite strength. This enforces conservation locally between the trailing edge and the shed vortex.
 
 ```math
 \Gamma^{\mathrm{TE}} + \Gamma^{\mathrm{shed}} = 0
@@ -451,11 +451,17 @@ This term may alternatively be called 'Induced velocity kernels', 'Normal veloci
 </a>
 <br/>
 
-<a name="footnote-3"></a>
-[3] In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior in this context, not just from accelerating from rest, but the term 'shed wake vortex' is used here to emphasize the flexibility of its behavior and differentiate it from the typical meaning regarding startup flow
+<a id="footnote-3"></a> 
+<a href="#return-3">[3]</a>
+In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior in this context, not just from accelerating from rest, but the term 'shed wake vortex' is used here to emphasize the flexibility of its behavior and differentiate it from the typical meaning regarding startup flow
+</a>
+<br/>
 
-<a name="footnote-4"></a>
-[4] For single surface configurations, the body is defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This is a typical convention but not necessarily universal
+<a id="footnote-4"></a> 
+<a href="#return-4">[4]</a>
+For single surface configurations, the body is defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This is a typical convention but not necessarily universal
+</a>
+<br/>
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
