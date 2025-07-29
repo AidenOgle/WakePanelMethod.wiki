@@ -213,7 +213,7 @@ b_N \\ \hline
 <br/>
 
 
-### Upper and Lower Surface Configuration
+### Dual Surface Configuration
 
 
 <p align="center">
@@ -270,10 +270,15 @@ b_N \\ \hline
 
 #### Quasisteady Condition
 
+Unlike for the single surface configuration, which represents the trailing edge using a single panel and is therefore required to maintain conservation through the inclusion of the shed vortex, the dual surface configuration uses two panels, which offers a degree of freedom for maintaining conservation without direclty involving the shed vortex or overconstraining the system. This allows us to enforce a quasisteady form of the Kutta condition.
+
 ```math
 \Gamma^{\mathrm{TE}}_{\mathrm{upper}} + \Gamma^{\mathrm{TE}}_{\mathrm{lower}} = 0
 ```
 
+<br/>
+
+This condition directly enforces flow tangency conditions by conserving local circulation across the trailing edge independently of the shed vortex. By balancing the upper and lower trailing edge circulations, unsteady behavior and the resultant perturbation of the stagnation point can be modeled by changes in the relative strengths of these circulations. Importantly, although $\Gamma^{\mathrm{shed}}$ is not present in this condition, its presence in the main system of equations allows us to solve for shed vortex strength implicitly.
 <br/>
 
 ```math
@@ -313,6 +318,11 @@ b_N \\ \hline
 \end{array} \right]
 \end{array}
 ```
+
+<br/>
+
+It should be noted that this condition uses the geometric representation of the trailing edge to justify the use of the steady Kutta condition in unsteady conditions, which may not necessarily be valid. Additionally, this condition weakens the relationship between the trailing edge and the shed wake vortex, instead relying on nonpenetration equations to find the strength of the shed vortex.
+
 
 
 ## Kelvin's Circulation Theorem
