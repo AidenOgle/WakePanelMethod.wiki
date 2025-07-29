@@ -139,8 +139,9 @@ It is important to note that the Kutta condition only strictly applies for stead
 
 
 
-
 ### Single-Surface Configuration
+
+This configuration describes a setup in which the thin body is discretized as a single surface, typically as a flat plate or cambered surface, in which the trailing edge corresponds to a single panel representing both upper and lower surfaces.
 
 ```math
 \Gamma^{\mathrm{TE}} + \Gamma^{\mathrm{shed}} = 0
