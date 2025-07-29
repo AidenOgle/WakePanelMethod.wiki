@@ -168,7 +168,7 @@ This results in the trailing edge of the airfoil being represented by a single p
 
 <br/>
 
-This closure condition can then be applied to the system of equations as shown below.
+This closure condition can be applied to the system of equations as shown below.
 
 <br/>
 
@@ -232,7 +232,7 @@ The Kutta condition can be applied in the same method as for the single surface 
 
 <br/>
 
-This closure condition can then be applied to the system of equations as shown below.
+This closure condition can be applied to the system of equations as shown below.
 
 ```math
 \begin{array}{cccc}
@@ -357,7 +357,7 @@ By defining our contour as surrounding the entire body-wake system and therefore
 
 <br/>
 
-
+This closure condition can be applied to the system of equations as shown below.
 
 ```math
 \begin{array}{cccc}
@@ -396,7 +396,11 @@ b_N \\ \hline
 \end{array} \right]
 \end{array}
 ```
+
  <br/>
+
+This condition is particularly flexible because it accurately represents the relationship between body and wake vortices without direcly enforcing trailing edge behavior. Unlike the Kutta condition, the location of the stagnation point is not prescribed and no direct assumptions are made about the flow profile, thus allowing the flow to develop naturally. Ideally, this results in the flow developing to match the Kutta condition as steady state is approached, but this is not garunteed.
+
 
 ### Local Conservation
 
