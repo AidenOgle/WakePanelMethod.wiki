@@ -345,7 +345,7 @@ Stated mathematically:
 
 <br/>
 
-The conservation of circulation (and vorticity by extension) within the larger system is [critical to understanding] how unsteady behavior allows us to represent flow over a body as a superposition of bound vorticity.
+The conservation of circulation (and vorticity by extension) is [critical to understanding] how unsteady behavior allows us to represent flow over a body as a superposition of bound vorticity in a closed system, as well as the development of steady state conditions from unsteady behavior.
 
 ### Global Conservation
 
@@ -404,9 +404,15 @@ This condition is particularly flexible because it accurately represents the rel
 
 ### Local Conservation
 
+Occasionally the Kelvin's theory condition is simplified to only consider local conservation between the body and the newly shed wake vortex, mirroring the structure of the Kutta condition but instead considering all bound vortices instead of just the trailing edge.
+
 ```math
 \sum_{j=1}^N \Gamma_j^{\mathrm{panel}} + \Gamma^{\mathrm{shed}} = 0
 ```
+
+<br/>
+
+Mathematically, this would mean defining the contour around which circulation is defined to only include the body and its immediate surroundings, excluding the effects of the far wake. While not strictly valid, this approach can yield reasonable results for short timescale simulations. The exclusion of past wake contributions will ultimately result in an accumulation of error that will cause nonphysical results 
 
 <br/>
 
