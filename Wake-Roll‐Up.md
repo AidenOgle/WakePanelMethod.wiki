@@ -1,22 +1,10 @@
 
-
-
-
-```math
-\begin{array}{cc} \\
-\mathrm{for} i = 1,...,M \qquad &
-\left( \mathbf{v}_{ij} \right)_{\mathrm{wake}} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
-\end{array}
-```
-
-<br/>
-
 ```math
 \begin{array}{cc}
-\begin{array}{c} \\
-\mathrm{for} i = 1,...,M \\
-\mathrm{for} j = 1,...,N
-\end{array} \qquad &
+\begin{aligned}
+\mathrm{for}& i = 1,...,M \\
+\mathrm{for}& j = 1,...,N
+\end{aligned} \qquad &
 \left( \mathbf{v}_{ij} \right)_{\mathrm{wake}}^{\mathrm{body}} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_j)^2 + (y_i-y_j)^2} \right) \begin{bmatrix} -(y_i-y_j) \\ (x_i-x_j) \end{bmatrix}
 \end{array}
 ```
@@ -37,10 +25,10 @@
 
 ```math
 \begin{array}{cc}
-\begin{array}{c} \\
-\mathrm{for} i = 1,...,M \\
-\mathrm{for} k = 1,...,M \\ k \neq i
-\end{array} \qquad &
+\begin{aligned} 
+\mathrm{for}& i = 1,...,M \\
+\mathrm{for}& k = 1,...,M \quad k \neq i
+\end{aligned} \qquad &
 \left( \mathbf{v}_{ik} \right)_{\mathrm{wake}}^{\mathrm{wake}} = \frac{1}{2 \pi} \left( \frac{1}{(x_i-x_k)^2 + (y_i-y_k)^2} \right) \begin{bmatrix} -(y_i-y_k) \\ (x_i-x_k) \end{bmatrix}
 \end{array}
 ```
@@ -50,10 +38,10 @@
 ```math
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
 \left[ \begin{array}{cccc}
-0  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
-\mathbf{v}_{21}  &  0  &  \cdots  &  \mathbf{v}_{2M} \\
+\mathbf{0}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
+\mathbf{v}_{21}  &  \mathbf{0}  &  \cdots  &  \mathbf{v}_{2M} \\
 \vdots  &  \vdots  &  \ddots  &  \vdots \\
-\mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  0
+\mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{0}
 \end{array} \right]_{\, \mathrm{wake}}
 ```
 
