@@ -75,20 +75,21 @@
 
 =&
 \left[ \begin{array}{c}
-\left[ \begin{array}{cccc}
+\left( \begin{array}{cccc}
 \mathbf{v}_{11}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1N} \\
 \mathbf{v}_{21}  &  \mathbf{v}_{22}  &  \cdots  &  \mathbf{v}_{2N} \\
 \vdots  &  \vdots  &  \ddots  &  \vdots \\
 \mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{v}_{MN}
-\end{array} \right]_{\, \mathrm{body}}
+\end{array} \right)_{\, \mathrm{body}}
 \\
-\left[ \begin{array}{cccc}
+\left( \begin{array}{cccc}
 \mathbf{0}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
 \mathbf{v}_{21}  &  \mathbf{0}  &  \cdots  &  \mathbf{v}_{2M} \\
 \vdots  &  \vdots  &  \ddots  &  \vdots \\
 \mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{0}
-\end{array} \right]_{\, \mathrm{wake}}
+\end{array} \right)_{\, \mathrm{wake}}
 \end{array} \right]
+
 
 \end{aligned}
 ```
