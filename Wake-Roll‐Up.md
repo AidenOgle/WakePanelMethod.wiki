@@ -60,8 +60,8 @@
 ```math
 \begin{aligned}
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} 
-=& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}}
-=
+=& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}} \\
+=&
 
 \left[ \begin{array}{cc}
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} &
@@ -97,7 +97,7 @@
 \Gamma^{wake}_1 \\
 \vdots \\
 \Gamma^{wake}_M
-\end{array} \right]
+\end{array} \right] 
 \end{aligned}
 ```
 
