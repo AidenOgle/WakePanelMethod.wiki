@@ -91,16 +91,29 @@
 \end{array} \right]
 \,
 \left[ \begin{array}{c}
-\Gamma^{body}_1 \\
+\Gamma^{\mathrm{body}}_1 \\
 \vdots \\
-\Gamma^{body}_N \\
-\Gamma^{wake}_1 \\
+\Gamma^{\mathrm{body}}_N \\
+\Gamma^{\mathrm{wake}}_1 \\
 \vdots \\
-\Gamma^{wake}_M
+\Gamma^{\mathrm{wake}}_M
 \end{array} \right] 
 \end{aligned}
 ```
 
+
+<br/>
+
+
+```math
+\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
+\left[ \begin{array}{c}
+\mathbf{u}_1 \\
+\mathbf{u}_2 \\
+\vdots \\
+\mathbf{u}_M
+\end{array} \right] 
+```
 
 <br/>
 
