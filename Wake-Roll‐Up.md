@@ -36,7 +36,7 @@
 <br/>
 
 ```math
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} = 
 \left[ \begin{array}{cccc}
 \mathbf{0}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
 \mathbf{v}_{21}  &  \mathbf{0}  &  \cdots  &  \mathbf{v}_{2M} \\
