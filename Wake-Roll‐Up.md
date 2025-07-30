@@ -63,8 +63,8 @@
 =& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}}
 =
 
-\left[ \begin{array}{c}
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \\
+\left[ \begin{array}{cc}
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} &
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}}
 \end{array} \right]
 
@@ -74,14 +74,14 @@
 \end{array} \right] \\
 
 =&
-\left[ \begin{array}{c}
+\left[ \begin{array}{cc}
 \left( \begin{array}{cccc}
 \mathbf{v}_{11}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1N} \\
 \mathbf{v}_{21}  &  \mathbf{v}_{22}  &  \cdots  &  \mathbf{v}_{2N} \\
 \vdots  &  \vdots  &  \ddots  &  \vdots \\
 \mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{v}_{MN}
 \end{array} \right)_{\, \mathrm{body}}
-\\
+&
 \left( \begin{array}{cccc}
 \mathbf{0}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
 \mathbf{v}_{21}  &  \mathbf{0}  &  \cdots  &  \mathbf{v}_{2M} \\
@@ -89,7 +89,7 @@
 \mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{0}
 \end{array} \right)_{\, \mathrm{wake}}
 \end{array} \right]
-
+\,
 \left[ \begin{array}{c}
 \Gamma^{body}_1 \\
 \vdots \\
