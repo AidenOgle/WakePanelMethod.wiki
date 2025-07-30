@@ -32,4 +32,5 @@
   - [ ] allow for roaming shed location based off of sign change of circulation (rear stagnation point)
   - [ ] position averaging between panels (potentially weighted based on circulation strength)
 - [ ] have a debugging term tracking nonconserverd circulation
+- [ ] include body motion (rotation and heaving) to induced velocity
 
