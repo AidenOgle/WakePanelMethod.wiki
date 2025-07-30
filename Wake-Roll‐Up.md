@@ -59,6 +59,13 @@
 
 <br/>
 
+```math
+\mathbf{V}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathsf{skew}(\mathbb{R}^{M \times M}),
+\quad
+\mathrm{where} \, \mathbf{v}_{ik} = -\mathbf{v}_{ki},\ \mathbf{v}_{ii} = \mathbf{0}
+
+```
+
 
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
@@ -75,3 +82,6 @@
 \Gamma_{\mathrm{wake}}
 \end{array} \right]
 ```
+
+<br/>
+
