@@ -102,7 +102,7 @@
 \end{array} \right)_{\, \mathrm{wake}}
 \end{array} \right]
 \,
-\left[ \begin{array}{c}
+\left[ \begin{array}{c} \\
 \Gamma^{\mathrm{body}}_1 \\
 \vdots \\
 \Gamma^{\mathrm{body}}_N \\
@@ -119,7 +119,7 @@
 
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
-\left[ \begin{array}{c}
+\left[ \begin{array}{c} \\
 \mathbf{u}_1(x,y) \\
 \mathbf{u}_2(x,y) \\
 \vdots \\
@@ -129,5 +129,24 @@
 
 <br/>
 
+
+```math
+\begin{aligned}
+\mathbf{x}_{t+1}(x,y) =& \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} \Delta t + \mathbf{x}_{t}(x,y) \\
+\left[ \begin{array}{c} \\ \\
+(x,y)_1 \\
+\vdots \\
+(x,y)_M
+\end{array} \right]_{\,\, t+1}
+=&
+\left[ \begin{array}{c} \\
+\mathbf{u}_1 \Delta t + (x,y)_1 \\
+\vdots \\
+\mathbf{u}_M \Delta t + (x,y)_M
+\end{array} \right]_{\,\, t}
+\end{aligned}
+```
+
+<br/>
 
 
