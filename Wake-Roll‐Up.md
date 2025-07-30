@@ -59,6 +59,18 @@
 
 ```math
 \begin{aligned}
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in& \mathbb{R}^{M \times N} \\
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in& \mathbb{R}^{M \times M} \\
+\Gamma_{\mathrm{body}} \in& \mathbb{R}^{N} \\
+\Gamma_{\mathrm{wake}} \in& \mathbb{R}^{M}
+\end{aligned}
+```
+
+<br/>
+
+
+```math
+\begin{aligned}
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} 
 =& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}} \\
 =&
@@ -108,25 +120,14 @@
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
 \left[ \begin{array}{c}
-\mathbf{u}_1 \\
-\mathbf{u}_2 \\
+\mathbf{u}_1(x,y) \\
+\mathbf{u}_2(x,y) \\
 \vdots \\
-\mathbf{u}_M
+\mathbf{u}_M(x,y)
 \end{array} \right] 
 ```
 
 <br/>
 
 
-```math
-\begin{aligned}
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in& \mathbb{R}^{M \times N} \\
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in& \mathbb{R}^{M \times M} \\
-\Gamma_{\mathrm{body}} \in& \mathbb{R}^{N} \\
-\Gamma_{\mathrm{wake}} \in& \mathbb{R}^{M}
-\end{aligned}
-```
-
-
-<br/>
 
