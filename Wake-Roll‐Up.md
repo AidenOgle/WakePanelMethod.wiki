@@ -58,12 +58,12 @@
 
 
 ```math
-\begin{aligned}
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in& \mathbb{R}^{M \times N} \\
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in& \mathbb{R}^{M \times M} \\
-\Gamma_{\mathrm{body}} \in& \mathbb{R}^{N} \\
-\Gamma_{\mathrm{wake}} \in& \mathbb{R}^{M}
-\end{aligned}
+\begin{array}{cc}
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \mathbb{R}^{M \times N} \quad &
+\Gamma_{\mathrm{body}} \in \mathbb{R}^{N} \\
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathbb{R}^{M \times M} \quad &
+\Gamma_{\mathrm{wake}} \in \mathbb{R}^{M}
+\end{array}
 ```
 
 <br/>
