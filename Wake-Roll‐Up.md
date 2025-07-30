@@ -90,7 +90,16 @@
 \end{array} \right)_{\, \mathrm{wake}}
 \end{array} \right]
 
-
+\left[ \begin{array}{c}
+\Gamma^{body}_1 \\
+\Gamma^{body}_2 \\
+\vdots \\
+\Gamma^{body}_N \\
+\Gamma^{wake}_1 \\
+\Gamma^{wake}_2 \\
+\vdots \\
+\Gamma^{wake}_M
+\end{array} \right]
 \end{aligned}
 ```
 
