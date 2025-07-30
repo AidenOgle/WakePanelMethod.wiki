@@ -24,6 +24,18 @@
 <br/>
 
 ```math
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
+\left[ \begin{array}{cccc}
+\mathbf{v}_{11}  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1N} \\
+\mathbf{v}_{21}  &  \mathbf{v}_{22}  &  \cdots  &  \mathbf{v}_{2N} \\
+\vdots  &  \vdots  &  \ddots  &  \vdots \\
+\mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  \mathbf{v}_{MN}
+\end{array} \right]_{\, \mathrm{body}}
+```
+
+<br/>
+
+```math
 \begin{array}{cc}
 \begin{array}{c} \\
 \mathrm{for} i = 1,...,M \\
@@ -34,6 +46,19 @@
 ```
 
 <br/>
+
+```math
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
+\left[ \begin{array}{cccc}
+0  &  \mathbf{v}_{12}  &  \cdots  &  \mathbf{v}_{1M} \\
+\mathbf{v}_{21}  &  0  &  \cdots  &  \mathbf{v}_{2M} \\
+\vdots  &  \vdots  &  \ddots  &  \vdots \\
+\mathbf{v}_{M1}  &  \mathbf{v}_{M2}  &  \cdots  &  0
+\end{array} \right]_{\, \mathrm{wake}}
+```
+
+<br/>
+
 
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
