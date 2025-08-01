@@ -11,11 +11,7 @@ Similarly to how induced velocity was found at the body collocation points by me
 
 ## Body-Wake Influence
 
-
-
-
-
-
+For finding the influence the bound body vortices exert on the shed wake vortices, the influence coefficient formulation can be directly applied.
 
 ```math
 \begin{array}{cc}
@@ -28,6 +24,8 @@ Similarly to how induced velocity was found at the body collocation points by me
 ```
 
 <br/>
+
+Here, $N$ designates the number of body vortices (corresponding to the number of panels), and $M$ designates the number of wake vortices. The pairwise influences can be found and constructed into an $M \times N$ matrix.
 
 ```math
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
