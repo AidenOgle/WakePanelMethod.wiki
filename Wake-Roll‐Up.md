@@ -178,6 +178,7 @@ The elimination of self-influence terms is critical for both physical and mathem
 <br/>
 
 <br/>
+
 ***
 
 <a id="footnote-1">
