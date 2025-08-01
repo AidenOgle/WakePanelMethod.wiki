@@ -39,7 +39,10 @@ Here, $N$ designates the number of body vortices (corresponding to the number of
 
 <br/>
 
+
 ## Wake-Wake Influence
+
+For the influence that the wake vortices exert on eachother, the process is much the same with the exception of the elimination of self-influence terms.
 
 ```math
 \begin{array}{cc}
@@ -54,6 +57,9 @@ Here, $N$ designates the number of body vortices (corresponding to the number of
 <br/>
 
 ### Self-Influence Term Elimination
+
+The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This results in the mathematical reason for the elimination of self-influence terms, as this null distance causes a singularity in the calculation of the influence coefficient.
+
 
 ```math
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} = 
