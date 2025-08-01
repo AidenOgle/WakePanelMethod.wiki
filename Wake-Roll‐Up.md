@@ -42,7 +42,7 @@ Here, $N$ designates the number of body vortices (corresponding to the number of
 
 ## Wake-Wake Influence
 
-For the influence that the wake vortices exert on eachother, the process is much the same with the exception of the elimination of self-influence terms.
+For the influence that the wake vortices exert on each other, the process is much the same with the exception of the elimination of self-influence terms.
 
 ```math
 \begin{array}{cc}
@@ -58,7 +58,9 @@ For the influence that the wake vortices exert on eachother, the process is much
 
 ### Self-Influence Term Elimination
 
-The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.<sup><a id="return-1" href="#footnote-1">[1]</a></sup>
+The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.
+
+Calculated influence coefficients can be arranged into an $M \times M$ matrix and self-influence terms eliminated.<sup><a id="return-1" href="#footnote-1">[1]</a></sup>
 
 
 ```math
@@ -73,7 +75,7 @@ The elimination of self-influence terms is critical for both physical and mathem
 
 <br/>
 
-It should be noted that the resulting influence coefficient matrix is inherently skew symmetric.
+
 
 ```math
 \mathbf{V}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathsf{skew}(\mathbb{R}^{M \times M}),
@@ -81,8 +83,9 @@ It should be noted that the resulting influence coefficient matrix is inherently
 \mathrm{where} \, \mathbf{v}_{ik} = -\mathbf{v}_{ki},\ \mathbf{v}_{ii} = \mathbf{0}
 
 ```
+<br/>
 
-This property could potentially be leveraged to improve efficiency for simulations with a large number of wake vortices.
+It should be noted that the resulting influence coefficient matrix is inherently skew symmetric. This property could potentially be leveraged to improve efficiency for simulations with a large number of wake vortices.
 
 <br/>
 
@@ -187,7 +190,7 @@ This property could potentially be leveraged to improve efficiency for simulatio
 
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
-There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the distance term in the denominator to infinity or a sufficiently large number such that the influence coefficient goes to zero. The core size could alternatively be used in the same manner if it is present.
+There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the distance term in the denominator (or core size term, if it is present) to infinity or a sufficiently large number such that the influence coefficient goes to zero. Alternatively, elimination can be preformed after matrix construction.
 <br/> 
 
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
