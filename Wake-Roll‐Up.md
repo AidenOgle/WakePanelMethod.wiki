@@ -177,6 +177,14 @@ The elimination of self-influence terms is critical for both physical and mathem
 
 <br/>
 
+<br/>
+***
+
+<a id="footnote-1">
+<a href="#return-1">[1]</a> 
+There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the lever arm distance $(x_i-x_j)^2 + (y_i-y_j)^2$ to infinity or a sufficiently large number such that the influence coefficient goes to zero. The core size could alternatively be used in the same manner if it is present.
+</a>
+<br/> 
 
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
 [Simulating Viscous Wake Effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
