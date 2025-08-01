@@ -1,3 +1,11 @@
+# Motivation
+
+An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. While the primary role of the shed wake vortices in the context of our simulation is to influence flow around the airfoil, the flow at the location of the wake vortices themselves are in turn influenced by both the bound body vortices and the other wake vortices.
+
+
+
+
+
 
 ```math
 \begin{array}{cc}
