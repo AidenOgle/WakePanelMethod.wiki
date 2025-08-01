@@ -1,8 +1,12 @@
 # Motivation
 
-An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. While the primary role of the shed wake vortices in the context of our simulation is to influence flow around the airfoil, the flow at the wake vortices are in turn influenced by both the bound body vortices and the other wake vortices. This mutual influence results in the induced motion of the previously shed wake vortices, which unlike the geometrically constrained body vortices are free to be moved by the resultant flow field.
+An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. In this section, we will focus primarily on induced motion of the wake, with viscous effects being described in
 
-Similarly to how induced velocity was found at the body collocation points by means of influence coefficients in the [Vortex Strength Distribution Solving] section,
+While the primary role of the shed wake vortices in the context of our simulation is to influence flow around the airfoil, the flow at the wake vortices are in turn influenced by both the bound body vortices and the other wake vortices. This mutual influence results in the induced motion of the previously shed wake vortices, which, unlike the geometrically constrained body vortices, are free to be moved by the resultant flow field.
+
+Similarly to how induced velocity was found at the body collocation points by means of influence coefficients in the [Vortex Strength Distribution Solving] section, the same formulation can be applied by defining the wake vortex of interest as the probe location and comparing against all other vortices. 
+
+# Bound Vortex Influence on Wake Movement
 
 
 
@@ -162,4 +166,4 @@ Similarly to how induced velocity was found at the body collocation points by me
 <br/>
 
 
-[Vortex Strength Distribution Solving]: 
+[Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
