@@ -43,7 +43,7 @@ The contribution from the newly shed wake vortex is isolated from the rest of th
 
 <br/>
 
-Returning to our original boundary condition, we can now expand our terms.
+Where $i$ designates the point defined on a panel where the boundary condition is enforced, called a 'collocation' point, and $j$ designates the bortex whose influence is being applied. Returning to our original boundary condition, we can now expand our terms.
 
 ```math
 \begin{aligned}
