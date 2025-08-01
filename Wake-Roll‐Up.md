@@ -162,3 +162,4 @@ Similarly to how induced velocity was found at the body collocation points by me
 <br/>
 
 
+[Vortex Strength Distribution Solving]: 
