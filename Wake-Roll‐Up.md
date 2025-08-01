@@ -58,7 +58,7 @@ For the influence that the wake vortices exert on eachother, the process is much
 
 ### Self-Influence Term Elimination
 
-The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.
+The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.<sup><a id="return-1" href="#footnote-1">[1]</a></sup>
 
 
 ```math
