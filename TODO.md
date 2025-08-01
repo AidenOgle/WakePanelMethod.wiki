@@ -33,4 +33,5 @@
   - [ ] position averaging between panels (potentially weighted based on circulation strength)
 - [ ] have a debugging term tracking nonconserverd circulation
 - [ ] include body motion (rotation and heaving) to induced velocity
+- [ ] add more vortex blob methods (kaufmann, vatistas, etc.)
 
