@@ -2,7 +2,8 @@
 
 An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. While the primary role of the shed wake vortices in the context of our simulation is to influence flow around the airfoil, the flow at the wake vortices are in turn influenced by both the bound body vortices and the other wake vortices. This mutual influence results in the induced motion of the previously shed wake vortices, which unlike the geometrically constrained body vortices are free to be moved by the resultant flow field.
 
-Similarly to how influence coefficients were found for the body forces in the 
+Similarly to how induced velocity was found at the body collocation points by means of influence coefficients in the [Vortex Strength Distribution Solving] section,
+
 
 
 
