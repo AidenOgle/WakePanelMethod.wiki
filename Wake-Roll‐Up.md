@@ -153,13 +153,16 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 
 ```math
+\mathbf{u}_{\mathrm{wake}} = 
+\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} + \mathbf{u}_\infty  \qquad
+
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
 \left[ \begin{array}{c} \\
 \mathbf{u}_1(x,y) \\
 \mathbf{u}_2(x,y) \\
 \vdots \\
 \mathbf{u}_M(x,y)
-\end{array} \right] 
+\end{array} \right]
 ```
 
 <br/>
@@ -167,7 +170,7 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 ```math
 \begin{aligned}
-\mathbf{x}_{t+1}(x,y) =& \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} \Delta t + \mathbf{x}_{t}(x,y) \\
+\mathbf{x}_{t+1}(x,y) =& \mathbf{u}_{\mathrm{wake}} \Delta t + \mathbf{x}_{t}(x,y) \\
 \left[ \begin{array}{c} \\ \\
 (x,y)_1 \\
 \vdots \\
@@ -175,9 +178,9 @@ It should be noted that the resulting influence coefficient matrix is inherently
 \end{array} \right]_{\,\, t+1}
 =&
 \left[ \begin{array}{c} \\
-\mathbf{u}_1 \Delta t + (x,y)_1 \\
+\left( \mathbf{u}_1 + \mathbf{u}_\infty \right) \Delta t + (x,y)_1 \\
 \vdots \\
-\mathbf{u}_M \Delta t + (x,y)_M
+\left( \mathbf{u}_M + \mathbf{u}_\infty \right) \Delta t + (x,y)_M
 \end{array} \right]_{\,\, t}
 \end{aligned}
 ```
