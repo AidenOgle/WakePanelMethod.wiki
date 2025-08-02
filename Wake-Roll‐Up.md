@@ -203,5 +203,10 @@ Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and
 There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the distance term in the denominator (or core size term, if it is present) to infinity or a sufficiently large number such that the influence coefficient goes to zero. Alternatively, elimination can be preformed after matrix construction.
 <br/> 
 
+<a id="footnote-3"></a>
+<a href="#return-3">[3]</a> 
+This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the surrounding fluid is stationary, only vortex induced velocity affects the motion of the wake. Regardless of reference frame, once shed, the motion of the wake vortices are only caused by the resultant fluid velocity field and is independent from the actual motion of the body.
+
+
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
 [Simulating Viscous Wake Effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
