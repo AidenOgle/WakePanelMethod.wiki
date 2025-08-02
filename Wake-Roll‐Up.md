@@ -60,7 +60,7 @@ For the influence that the wake vortices exert on each other, the process is muc
 
 The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.
 
-Calculated influence coefficients can be arranged into an $M \times M$ matrix and self-influence terms eliminated.<sup><a id="return-2" href="#footnote-2">[2]</a></sup>
+Calculated influence coefficients can be arranged into an $M \times M$ matrix<sup><a id="return-1" href="#footnote-1">[1]</a></sup> and self-influence terms eliminated.<sup><a id="return-2" href="#footnote-2">[2]</a></sup>
 
 
 ```math
@@ -191,7 +191,7 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
-Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant matrix is represented here as a symbolic 2D matrix of vectors. In reality, when properly expanded it is a $(M \times N \times 2)$ tensor (or equivalent flattened matrix representation). The reason why it can reasonably be left as a symbolic matrix here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
+Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrix of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
 <br/>
 
 
