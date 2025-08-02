@@ -191,7 +191,7 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
-Because each term $\mathbf{v}_{ij}$ is vector valued and contains both $x$ and $y$ components, The resultant matrix is represented here as a symbolic 2D matrix of vectors. In reality, it is a $M \times N \times 2$ tensor (or similarly flattened matrix form). The reason why it can reasonably be left as a symbolic matrix here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
+Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant matrix is represented here as a symbolic 2D matrix of vectors. In reality, when properly expanded it is a $(M \times N \times 2)$ tensor (or equivalent flattened matrix representation). The reason why it can reasonably be left as a symbolic matrix here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
 <br/>
 
 
