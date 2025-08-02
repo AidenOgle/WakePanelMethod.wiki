@@ -25,7 +25,7 @@ For finding the influence the bound body vortices exert on the shed wake vortice
 
 <br/>
 
-Here, $N$ designates the number of body vortices (corresponding to the number of panels), and $M$ designates the number of wake vortices. The pairwise influences can be found and constructed into an $M \times N$ matrix.
+Here, $N$ designates the number of body vortices (corresponding to the number of panels), and $M$ designates the number of wake vortices. The pairwise influences can be found and constructed into an $M \times N$ matrix.<sup><a id="return-1" href="#footnote-1">[1]</a></sup>
 
 ```math
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} = 
@@ -60,7 +60,7 @@ For the influence that the wake vortices exert on each other, the process is muc
 
 The elimination of self-influence terms is critical for both physical and mathematical reasons. Physically, while a vortex can move and have motion induced, a vortex cannot induce motion in itself. Induced velocity requires a 'lever arm' distance along which to act, which is zero for a point object acting on itself. This null distance in turn gives the mathematical reason for the elimination of self-influence terms, as it will cause a singularity in the calculation of the influence coefficient.
 
-Calculated influence coefficients can be arranged into an $M \times M$ matrix and self-influence terms eliminated.<sup><a id="return-1" href="#footnote-1">[1]</a></sup>
+Calculated influence coefficients can be arranged into an $M \times M$ matrix and self-influence terms eliminated.<sup><a id="return-2" href="#footnote-2">[2]</a></sup>
 
 
 ```math
@@ -188,8 +188,15 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 ***
 
+
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
+Because each term $\mathbf{v}_{ij}$ is vector valued and contains both $x$ and $y$ components, The resultant matrix is represented here as a symbolic 2D matrix of vectors. In reality, it is a $M \times N \times 2$ tensor (or similarly flattened matrix form). The reason why it can reasonably be left as a symbolic matrix here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
+<br/>
+
+
+<a id="footnote-2"></a>
+<a href="#return-2">[2]</a> 
 There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the distance term in the denominator (or core size term, if it is present) to infinity or a sufficiently large number such that the influence coefficient goes to zero. Alternatively, elimination can be preformed after matrix construction.
 <br/> 
 
