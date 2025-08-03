@@ -92,12 +92,15 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 # Solving For Induced Velocity Field
 
+From the [Vortex Strength Distribution Solving] section, we found the vortex strengths of the bound body vortices and the wake vortex shed at the current timestep. The strengths of the previously shed wake vortices are also known, either from direct inheritance from previous timesteps or from a secondary decay calculation in the presence of [viscous effects]. Combined with the construction of the influence coefficient matrices with respect to the wake, we have the following tensors that can be combined into a linear system.
+
+
 ```math
 \begin{array}{cc}
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \mathbb{R}^{M \times N} \quad &
-\Gamma_{\mathrm{body}} \in \mathbb{R}^{N} \\
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathbb{R}^{M \times M} \quad &
-\Gamma_{\mathrm{wake}} \in \mathbb{R}^{M}
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \mathbb{R}^{M \times N \times 2} \quad &
+\Gamma_{\mathrm{body}} \in \mathbb{R}^{N \times 2} \\
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathbb{R}^{M \times M \times 2} \quad &
+\Gamma_{\mathrm{wake}} \in \mathbb{R}^{M \times 2}
 \end{array}
 ```
 
@@ -210,3 +213,4 @@ This formulation assumes a Body-fixed reference frame in which the fluid moves a
 
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
 [Simulating Viscous Wake Effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
+[viscous effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
