@@ -105,6 +105,17 @@ From the [Vortex Strength Distribution Solving] section, we found the vortex str
 
 <br/>
 
+The total induced velocity profile along the wake can be treated as the superposition of the velocity contributions from both the wake and body vortices. Using the tensor definitions above, this superposition can be represented as the linear combination of 2D influence coefficient vectors, scaled by their corresponding vortex strengths.
+
+
+```math
+\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} 
+= \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}}
+```
+<br/>
+
+This corresponds to a tensor contraction between a vector-valued influence coefficient matrix and a real-valued strength vector. This expression can be expressed in the following symbolic matrix form
+
 
 ```math
 \begin{aligned}
@@ -150,8 +161,9 @@ From the [Vortex Strength Distribution Solving] section, we found the vortex str
 \end{aligned}
 ```
 
-
 <br/>
+
+
 
 
 ```math
