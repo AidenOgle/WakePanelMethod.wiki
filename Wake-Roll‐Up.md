@@ -189,7 +189,11 @@ When evaluated, we obtain the induced velocity field generated at the wake point
 
 <br/>
 
+# Evaluating Wake Motion
 
+For a given timestep, we presumably know the initial positions of all wake points, and we can now determine their velocity using the method above. Using this information, we are therefore able to perform numerical integration to find the displacement of each wake point over the given timestep. When performed over many timesteps, we begin to describe the general motion of the wake as it evolves in our simulation. Assuming a wake point is shed for every timestep, both the accuracy and resolution of our wake simulation will improve as the length of timesteps is shortened.
+
+A wide variety of numerical methods can potentially be applied to solve for displacement, but for the purposes of our simulation we will use the [Euler method] due to its simplicity and computational efficiency. Additionally, due to the assumptions and simplifications made elsewhere in our model, error associated with the Euler method will not be the limiting factor for fidelity of our simulation given a sufficiently small timestep.
 
 
 ```math
@@ -233,3 +237,4 @@ This formulation assumes a Body-fixed reference frame in which the fluid moves a
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
 [Simulating Viscous Wake Effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
 [viscous effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
+[Euler method]:https://en.wikipedia.org/wiki/Euler_method
