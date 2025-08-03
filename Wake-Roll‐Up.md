@@ -114,6 +114,13 @@ The total induced velocity profile along the wake can be treated as the superpos
 ```
 <br/>
 
+```math
+\left( \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} \right)_i = 
+\sum_{j=1}^{N} \Gamma_j^{\mathrm{body}} \, \mathbf{v}_{ij}^{\mathrm{body}} +
+\sum_{k=1}^{M} \Gamma_k^{\mathrm{wake}} \, \mathbf{v}_{ik}^{\mathrm{wake}} \in \mathbb{R}^2
+```
+<br/>
+
 This corresponds to a tensor contraction between a vector-valued influence coefficient matrix and a real-valued strength vector. This expression can be expressed in the following symbolic matrix form
 
 
