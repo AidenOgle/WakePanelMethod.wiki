@@ -194,7 +194,7 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
-Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrix of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the $\mathbf{v}_{ij}$ terms.
+Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrices of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the individual $\mathbf{v}_{ij}$ terms.
 <br/>
 
 
@@ -205,7 +205,7 @@ There are multiple ways of handling the elimination of self-influence terms in c
 
 <a id="footnote-3"></a>
 <a href="#return-3">[3]</a> 
-This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the surrounding fluid is stationary, only vortex induced velocity affects the motion of the wake. Regardless of reference frame, once shed, the motion of the wake vortices are only caused by the resultant fluid velocity field and is independent from the actual motion of the body.
+This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the surrounding fluid is stationary, only vortex induced velocity affects the motion of the wake. Once shed, the motion of the wake vortices are only caused by the resultant fluid velocity field and is independent from the actual motion of the body.
 
 
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
