@@ -154,7 +154,7 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 ```math
 \mathbf{u}_{\mathrm{wake}} = 
-\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} + \mathbf{u}_\infty  \qquad
+\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} + \mathbf{u}_\infty  \qquad \qquad
 
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
 \left[ \begin{array}{c} \\
