@@ -215,7 +215,8 @@ Represented in matrix notation, the displacement at each panel for a given times
 \left( \mathbf{u}_1 + \mathbf{u}_\infty \right) \Delta t + (x,y)_1 \\
 \vdots \\
 \left( \mathbf{u}_M + \mathbf{u}_\infty \right) \Delta t + (x,y)_M
-\end{array} \right]_{\,\, t}
+\end{array} \right]_{\,\, t} 
+\qquad \mathrm{for} i = 1,...,M
 ```
 
 <br/>
