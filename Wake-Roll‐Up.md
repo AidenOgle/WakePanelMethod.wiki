@@ -205,7 +205,7 @@ There are multiple ways of handling the elimination of self-influence terms in c
 
 <a id="footnote-3"></a>
 <a href="#return-3">[3]</a> 
-This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the surrounding fluid is stationary, only vortex induced velocity affects the motion of the wake. Once shed, the motion of the wake vortices are only caused by the resultant fluid velocity field and is independent from the actual motion of the body.
+This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the body is moving in stationary surrounding fluid, only vortex induced velocity affects the motion of the wake. Regardless of reference frame, once shed, the motion of the wake vortices are only dependent on the resultant fluid velocity field within the current coordinate system, and the relative motion between the body and wake should be preserved if the relationship between the free stream and body velocities are handled correctly in the reference frame.
 
 
 
