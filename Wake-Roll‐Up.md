@@ -1,6 +1,6 @@
 # Motivation
 
-An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. In this section, we will focus primarily on induced motion of the wake, with behavior such as core spreading and diffusion being addressed in the [Simulating Viscous Wake Effects] section.[5]
+An essential aspect of modeling unsteady airfoil behavior is correctly handling long term wake behavior. In this section, we will focus primarily on induced motion of the wake, with behavior such as core spreading and diffusion being addressed in the [Simulating Viscous Wake Effects] section.
 
 While the primary role of the shed wake vortices in the context of our simulation is to influence flow around the airfoil, the flow at the wake vortices are in turn influenced by both the bound body vortices and the other wake vortices. This mutual influence results in the induced motion of the previously shed wake vortices, which, unlike the geometrically constrained body vortices, are free to be moved by the resultant flow field.
 
@@ -196,21 +196,18 @@ From the [Vortex Strength Distribution Solving] section, we found the vortex str
 
 
 <a id="footnote-1"></a>
-<a href="#return-1">[1]</a> 
-Because each term $\mathbf{v}_{ij}$ is vector valued $\left(\mathbf{v}_{ij}\in\mathbb{R}^2\right)$ and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrices of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the individual $\mathbf{v}_{ij}$ terms.
-<br/>
-
+<a href="#return-1">[1]</a>
+Because each term $`\mathbf{v}_{ij}`$ is vector valued $`\left(\mathbf{v}_{ij}\in\mathbb{R}^2\right)`$ and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrices of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the individual $\mathbf{v}_{ij}$ terms.
 
 <a id="footnote-2"></a>
 <a href="#return-2">[2]</a> 
 There are multiple ways of handling the elimination of self-influence terms in code. One of the more efficient and numerically stable methods is to artificially set the distance term in the denominator (or core size term, if it is present) to infinity or a sufficiently large number such that the influence coefficient goes to zero. Alternatively, elimination can be preformed after matrix construction.
-<br/> 
 
 <a id="footnote-3"></a>
 <a href="#return-3">[3]</a> 
 This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the surrounding fluid is stationary, only vortex induced velocity affects the motion of the wake. Once shed, the motion of the wake vortices are only caused by the resultant fluid velocity field and is independent from the actual motion of the body.
 
-[5]:test
+
 
 [Vortex Strength Distribution Solving]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Strength-Distribution-Solving
 [Simulating Viscous Wake Effects]:https://github.com/AidenOgle/WakePanelMethod/wiki/Simulating-Viscous-Wake-Effects
