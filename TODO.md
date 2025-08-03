@@ -34,4 +34,6 @@
 - [ ] have a debugging term tracking nonconserverd circulation
 - [ ] include body motion (rotation and heaving) to induced velocity
 - [ ] add more vortex blob methods (kaufmann, vatistas, etc.)
+- [ ] switching between body and lab reference frames, especially for different plots
+- [ ] Mesh/node based pressure/flow field plotting
 
