@@ -172,7 +172,7 @@ This corresponds to a tensor contraction between a vector-valued influence coeff
 <br/>
 
 
-When evaluated, we obtain the induced velocity field generated at the wake point locations. Combining this vortex induced velocity contribution to the free stream velocity that the wake is subject to yields the total velocity profile describing the motion of the wake points for a given timestep.
+When evaluated, we obtain the induced velocity field generated at the wake point locations. Combining this vortex induced velocity contribution to the free stream velocity that the wake is subject to yields the total velocity profile describing the motion of the wake points for a given timestep.<sup><a id="return-3" href="#footnote-3">[3]</a></sup>
 
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
@@ -193,24 +193,29 @@ When evaluated, we obtain the induced velocity field generated at the wake point
 
 For a given timestep, we presumably know the initial positions of all wake points, and we can now determine their velocity using the method above. Using this information, we are therefore able to perform numerical integration to find the displacement of each wake point over the given timestep. When performed over many timesteps, we begin to describe the general motion of the wake as it evolves in our simulation. Assuming a wake point is shed for every timestep, both the accuracy and resolution of our wake simulation will improve as the length of timesteps is shortened.
 
-A wide variety of numerical methods can potentially be applied to solve for displacement, but for the purposes of our simulation we will use the [Euler method] due to its simplicity and computational efficiency. Additionally, due to the assumptions and simplifications made elsewhere in our model, error associated with the Euler method will not be the limiting factor for fidelity of our simulation given a sufficiently small timestep.
-
+A wide variety of numerical methods can potentially be applied to solve for displacement, but for the purposes of our simulation we will use the [Euler method] due to its simplicity and computational efficiency. Additionally, due to the assumptions and simplifications made elsewhere in our model, the error associated with the Euler method will not be the limiting factor for fidelity of our simulation given a sufficiently small timestep. The general form of the Euler method is shown below applied to our scenario.
 
 ```math
-\begin{aligned}
-\mathbf{x}_{t+1}(x,y) =& \mathbf{u}_{\mathrm{wake}} \Delta t + \mathbf{x}_{t}(x,y) \\
-\left[ \begin{array}{c} \\ \\
+
+\mathbf{x}_{t+1}(x,y) = \mathbf{u}_{\mathrm{wake}} \Delta t + \mathbf{x}_{t}(x,y)
+```
+<br/>
+
+
+Represented in matrix notation, the displacement at each panel for a given timestep can be found using the following formulation.
+
+```math
+\left[ \begin{array}{c} \\
 (x,y)_1 \\
 \vdots \\
 (x,y)_M
 \end{array} \right]_{\,\, t+1}
-=&
+=
 \left[ \begin{array}{c} \\
 \left( \mathbf{u}_1 + \mathbf{u}_\infty \right) \Delta t + (x,y)_1 \\
 \vdots \\
 \left( \mathbf{u}_M + \mathbf{u}_\infty \right) \Delta t + (x,y)_M
 \end{array} \right]_{\,\, t}
-\end{aligned}
 ```
 
 <br/>
@@ -230,7 +235,7 @@ There are multiple ways of handling the elimination of self-influence terms in c
 
 <a id="footnote-3"></a>
 <a href="#return-3">[3]</a> 
-This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the body is moving in stationary surrounding fluid, only vortex induced velocity affects the motion of the wake. Regardless of reference frame, once shed, the motion of the wake vortices are only dependent on the resultant fluid velocity field within the current coordinate system, and the relative motion between the body and wake should be preserved if the relationship between the free stream and body velocities are handled correctly in the reference frame.
+This formulation assumes a Body-fixed reference frame in which the fluid moves around the (translationally) stationary body. If a Lab-fixed reference frame is considered in which the body is moving in stationary surrounding fluid, only vortex induced velocity affects the motion of the wake. Regardless of reference frame, once shed, the motion of the wake vortices are only dependent on the resultant fluid velocity field within the current coordinate system, and the relative motion between the body and wake will be preserved if the relationship between the free stream and body velocities are handled correctly in the reference frame.
 
 
 
