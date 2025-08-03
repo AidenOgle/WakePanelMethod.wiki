@@ -78,14 +78,14 @@ Calculated influence coefficients can be arranged into an $M \times M$ matrix<su
 
 
 ```math
-\mathbf{V}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathsf{skew}(\mathbb{R}^{M \times M}),
+\mathbf{V}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathsf{skew}\left(\left( \mathbb{R}^2 \right)^{M \times M}\right),
 \quad
-\mathrm{where} \, \mathbf{v}_{ik} = -\mathbf{v}_{ki},\ \mathbf{v}_{ii} = \mathbf{0}
+\mathrm{where} \, \mathbf{v}_{ik} = -\mathbf{v}_{ki},\quad \mathbf{v}_{ii} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}
 
 ```
 <br/>
 
-It should be noted that the resulting influence coefficient matrix is inherently skew symmetric. This property could potentially be leveraged to improve efficiency for simulations with a large number of wake vortices.
+It should be noted that the resulting influence coefficient matrix is inherently skew symmetric with respect to its component coefficient vectors. This property could potentially be leveraged to improve efficiency for simulations with a large number of wake vortices.
 
 <br/>
 
