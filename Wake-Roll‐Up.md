@@ -117,7 +117,7 @@ The total induced velocity profile along the wake can be treated as the superpos
 ```math
 \left( \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} \right)_i = 
 \sum_{j=1}^{N} \Gamma_j^{\mathrm{body}} \, \mathbf{v}_{ij}^{\mathrm{body}} +
-\sum_{k=1}^{M} \Gamma_k^{\mathrm{wake}} \, \mathbf{v}_{ik}^{\mathrm{wake}} \in \mathbb{R}^2
+\sum_{k=1}^{M} \Gamma_k^{\mathrm{wake}} \, \mathbf{v}_{ik}^{\mathrm{wake}} \in \mathbb{R}^2 \qquad \mathrm{for} i = 1,...,M
 ```
 <br/>
 
@@ -172,12 +172,9 @@ This corresponds to a tensor contraction between a vector-valued influence coeff
 <br/>
 
 
-
+When evaluated, we obtain the induced velocity field generated at the wake point locations. Combining this vortex induced velocity contribution to the free stream velocity that the wake is subject to yields the total velocity profile describing the motion of the wake points for a given timestep.
 
 ```math
-\mathbf{u}_{\mathrm{wake}} = 
-\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} + \mathbf{u}_\infty  \qquad \qquad
-
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} = 
 \left[ \begin{array}{c} \\
 \mathbf{u}_1(x,y) \\
@@ -185,9 +182,14 @@ This corresponds to a tensor contraction between a vector-valued influence coeff
 \vdots \\
 \mathbf{u}_M(x,y)
 \end{array} \right]
+\qquad \qquad
+\mathbf{u}_{\mathrm{wake}} = 
+\mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} + \mathbf{u}_\infty 
 ```
 
 <br/>
+
+
 
 
 ```math
