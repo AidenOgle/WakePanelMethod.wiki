@@ -409,35 +409,30 @@ With the inclusion of a closure condition, we now have a complete system of line
 
 ***
 
-<a id="footnote-1">
+<a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
 It is still possible to solve our configuration in the case that viscous effects are present that would cause wake vortex strength to decay. Viscous effects, including wake vortex decay, are typically prescribed using a separate function based on physical or empirical properties that independently update the strength of previously shed wake vortices every timestep, allowing us to treat these strengths as known values in our equations
-</a>
-<br/> 
 
-<a id="footnote-2"></a> 
+
+<a id="footnote-2"></a></a> 
 <a href="#return-2">[2]</a>
 This term may alternatively be called 'Induced velocity kernels', 'Normal velocity contributions', or other similar terms depending on the source. They represent the velocity induced at location $i$ due to a unit vortex at $j$. These coefficients are inherently vector-valued before being projected to the local normal panel direction and resolving to scalar coefficients
-</a>
-<br/>
 
-<a id="footnote-3"></a> 
+
+<a id="footnote-3"></a></a> 
 <a href="#return-3">[3]</a>
 In our scenario it is described as a 'shed wake vortex' for clarity. The term 'starting vortex' can actually describe all vortices shed due to unsteady behavior in this context, not just from accelerating from rest, but the term 'shed wake vortex' is used here to emphasize the flexibility of its behavior and differentiate it from the typical meaning regarding startup flow
-</a>
-<br/>
 
-<a id="footnote-4"></a> 
+
+<a id="footnote-4"></a></a> 
 <a href="#return-4">[4]</a>
 For single surface configurations, the body is typically defined from LE to TE, with the last panel corresponding to the TE. For the dual surface configuration, the body is typically defined counterclockwise, starting at the upper TE and ending with the lower TE so that the first and last panels correspond to the TE. This convention is relatively common for how airfoils are defined, especially for panel methods, but is not universal
-</a>
-<br/>
 
-<a id="footnote-5"></a> 
+
+<a id="footnote-5"></a></a> 
 <a href="#return-5">[5]</a>
 Because the strength of previous wake vortices are present in the conservation equation, applying viscous effects will lead to this closure condition being violated unless accounted for. Kelvin's circulation theory assumes inviscid behavior in which vortices do not decay, meaning that the loss in circulation contribution from the wake structure would need to be accounted for by a correction factor if viscous decay is incorporated
-</a>
-<br/>
+
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
 [Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Induced-Velocity-Derivation
