@@ -121,13 +121,14 @@ The total induced velocity profile along the wake can be treated as the superpos
 ```
 <br/>
 
-This corresponds to a tensor contraction between a vector-valued influence coefficient matrix and a real-valued strength vector. This expression can be expressed in the following symbolic matrix form
+This corresponds to a tensor contraction between a vector-valued influence coefficient matrix and a real-valued strength vector. This expression can be expressed in the following symbolic matrix form in which contraction is implied over the second dimension, corresponding to vortex index.
 
 
 ```math
 \begin{aligned}
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} 
-=& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}} \\
+=& \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}} 
+\in \left(\mathbb{R}^2\right)^M\\
 =&
 
 \left[ \begin{array}{cc}
