@@ -197,7 +197,7 @@ From the [Vortex Strength Distribution Solving] section, we found the vortex str
 
 <a id="footnote-1"></a>
 <a href="#return-1">[1]</a> 
-Because each term $`\mathbf{v}_{ij}`$ is vector valued and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrices of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the individual $\mathbf{v}_{ij}$ terms.
+Because each term $\mathbf{v}_{ij}$ is vector valued $\left(\mathbf{v}_{ij}\in\mathbb{R}^2\right)$ and contains both $x$ and $y$ components, the resultant influence coefficient matrices are represented here as a symbolic 2D matrices of vectors. In reality when properly expanded, they are $(M \times N \times 2)$ and $(M \times M \times 2)$ tensors respectively (or equivalent flattened matrix representations). The reason why they can reasonably be left as symbolic matrices here is because only scalar operations are performed on the individual $\mathbf{v}_{ij}$ terms.
 <br/>
 
 
