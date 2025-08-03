@@ -92,14 +92,14 @@ It should be noted that the resulting influence coefficient matrix is inherently
 
 # Solving For Induced Velocity Field
 
-From the [Vortex Strength Distribution Solving] section, we found the vortex strengths of the bound body vortices and the wake vortex shed at the current timestep. The strengths of the previously shed wake vortices are also known, either from direct inheritance from previous timesteps or from a secondary decay calculation if [viscous effects] are present. Combined with the construction of the influence coefficient matrices with respect to the wake, we have the following tensors that can be combined into a linear system.
+From the [Vortex Strength Distribution Solving] section, we found the vortex strengths of the bound body vortices and the wake vortex shed at the current timestep. The strengths of the previously shed wake vortices are also known, either from direct inheritance from previous timesteps or from a secondary decay calculation if [viscous effects] are present. Combined with the construction of the influence coefficient matrices with respect to the wake, we have tensors of the following shape that can be combined into a linear system.
 
 ```math
 \begin{array}{cc}
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \left( \mathbb{R}^2 \right)^{M \times N} \quad &
-\Gamma_{\mathrm{body}} \in \left( \mathbb{R}^2 \right)^{N} \\
+\Gamma_{\mathrm{body}} \in \mathbb{R}^{N} \\
 \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \left( \mathbb{R}^2 \right)^{M \times M} \quad &
-\Gamma_{\mathrm{wake}} \in \left( \mathbb{R}^2 \right)^{M}
+\Gamma_{\mathrm{wake}} \in \mathbb{R}^{M}
 \end{array}
 ```
 
