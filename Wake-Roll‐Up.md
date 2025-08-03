@@ -97,10 +97,10 @@ From the [Vortex Strength Distribution Solving] section, we found the vortex str
 
 ```math
 \begin{array}{cc}
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \mathbb{R}^{M \times N \times 2} \quad &
-\Gamma_{\mathrm{body}} \in \mathbb{R}^{N \times 2} \\
-\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \mathbb{R}^{M \times M \times 2} \quad &
-\Gamma_{\mathrm{wake}} \in \mathbb{R}^{M \times 2}
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \in \left( \mathbb{R}^2 \right)^{M \times N} \quad &
+\Gamma_{\mathrm{body}} \in \left( \mathbb{R}^2 \right)^{N} \\
+\mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \in \left( \mathbb{R}^2 \right)^{M \times M} \quad &
+\Gamma_{\mathrm{wake}} \in \left( \mathbb{R}^2 \right)^{M}
 \end{array}
 ```
 
