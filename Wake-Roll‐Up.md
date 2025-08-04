@@ -110,7 +110,7 @@ The total induced velocity profile along the wake can be treated as the superpos
 
 ```math
 \mathbf{u}_{\mathrm{wake}}^{\mathrm{induced}} 
-= \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \Gamma_{\mathrm{wake}}
+= \mathbf{v}_{\mathrm{wake}}^{\mathrm{body}} \, \Gamma_{\mathrm{body}} + \mathbf{v}_{\mathrm{wake}}^{\mathrm{wake}} \, \Gamma_{\mathrm{wake}}
 ```
 <br/>
 
