@@ -5,7 +5,11 @@ The actual cause of lift can ultimately be resolved to the pressure distribution
 
 ```math
 \mathbf{F} 
-= \oint_{S} \left( -p \, \hat{\mathbf{n}} \right) + \left( \boldsymbol{\tau} \cdot \hat{\mathbf{n}} \right)  \, d\mathrm{S}
+= \oint_{S} 
+\underbrace{\left(-p \, \hat{\mathbf{n}} \right)}_{\text{pressure}}
+\;+\;
+\underbrace{\left( \boldsymbol{\tau} \cdot \hat{\mathbf{n}} \right)}_{\text{shear}}
+\, d\mathrm{S}
 ```
 
 
