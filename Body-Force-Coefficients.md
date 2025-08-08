@@ -13,7 +13,16 @@ The actual cause of lift can ultimately be resolved to the pressure distribution
 ```
 <br/>
 
-Under inviscid assumptions, viscous forces are eliminated and only normal pressure forces remain. 
+Under inviscid assumptions, viscous forces are eliminated and only normal pressure forces remain.<sup><a id="return-1" href="#footnote-1">[1]</a></sup> 
+
+
+***
+
+
+<a id="footnote-1"></a> 
+<a href="#return-1">[1]</a>
+In the presence of viscosity, the lift force can still adequately be represented by just the normal pressure contribution. This is due to the geometric configuration of airfoils, where the streamlined shape means that the majority of tangential components associated with skin friction are typically aligned perpendicular to the lift direction. This means while viscous forces contribute massively to drag, their contribution to lift is negligible and pressure forces dominate. The contribution of viscous forces can potentially increase depending on camber profile and Reynolds number.
+
 
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
