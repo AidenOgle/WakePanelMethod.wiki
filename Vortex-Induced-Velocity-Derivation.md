@@ -205,14 +205,10 @@ This definition of stream function follows the convention for fluid dynamics. Th
 <a id="footnote-2"></a> 
 <a href="#return-2">[2]</a>
 Position vectors are used here for concise notation. It should be noted that the stream function is a scalar function
-</a>
-<br/>
 
 <a id="footnote-3"></a> 
 <a href="#return-3">[3]</a>
 The choice of magnitude is deliberate to emphasize that the arc length is unsigned and acts as an influence strength factor. The panel method typically applies the vortex sheet at the chord line, integrating from the leading to trailing edge. However, in setups where the panel coordinates are not monotonically increasing, this could potentially lead to confusion
-</a>
-<br/>
 
 
 [Helmholtz Decomposition]: https://en.wikipedia.org/wiki/Helmholtz_decomposition
