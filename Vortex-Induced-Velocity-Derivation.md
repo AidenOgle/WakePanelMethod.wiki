@@ -201,8 +201,6 @@ The figure below shows different levels of how an airfoil can be abstracted into
 <a id="footnote-1"></a> 
 <a href="#return-1">[1]</a>
 This definition of stream function follows the convention for fluid dynamics. The use of oppositely signed stream function is mathematically valid and the directionality will resolve when solving for induced velocity field
-</a>
-<br/>
 
 <a id="footnote-2"></a> 
 <a href="#return-2">[2]</a>
