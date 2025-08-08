@@ -36,5 +36,5 @@
 - [ ] add more vortex blob methods (kaufmann, vatistas, etc.)
 - [ ] switching between body and lab reference frames, especially for different plots
 - [ ] Mesh/node based pressure/flow field plotting
-- [ ] document added mass
+- [ ] document added mass, basset force
 
