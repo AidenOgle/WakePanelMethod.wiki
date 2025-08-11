@@ -2,12 +2,12 @@
 
 ```math
 \mathbf{L}_{\text{steady}} = \rho u_\infty \sum_j \Gamma_{i,j}
-= \rho u_\infty \oint_S \Gamma(s) \,\mathrm{d}s
+= \rho u_\infty \oint_S \gamma(s) \,\mathrm{d}s
 ```
 
 ```math
 \mathbf{L}_{\text{unsteady}} = \rho \sum_j \frac{s_j \left( \Gamma_{i,j} - \Gamma_{i-1,j} \right)}{\Delta t}
-= \rho \oint_S \frac{\mathrm{d}\Gamma(s,t)}{\mathrm{d}t} \,\mathrm{d}s
+= \rho \oint_S \frac{\partial \gamma(s,t)}{\partial t} \,\mathrm{d}s
 ```
 
 ```math
