@@ -13,7 +13,11 @@ The actual cause of lift can ultimately be resolved to the pressure distribution
 ```
 <br/>
 
-Under inviscid assumptions, viscous forces are eliminated and only normal pressure forces remain.<sup><a id="return-1" href="#footnote-1">[1]</a></sup> 
+Under inviscid assumptions, viscous forces are eliminated and only normal pressure forces remain.<sup><a id="return-1" href="#footnote-1">[1]</a></sup> Finding the resultant body forces depends on resolving the pressure distribution around the body, which is nontrivial for unsteady flow.
+
+```math
+\mathbf{F} = \oint_{S} -p \, \hat{\mathbf{n}} d\mathrm{S} \qquad \qquad p = ?
+```
 
 
 ***
