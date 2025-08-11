@@ -35,16 +35,16 @@ By applying the [Coulomb Gauge] condition $\nabla \cdot \vec{\mathbf{A}} = 0$, t
 This is of the form of [Poisson's Equation] which can then be solved for the vector potential $\vec{\mathbf{A}}$
 
 ```math
-\vec{\mathbf{A}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \mathrm{d}^3 \vec{\mathbf{x}}'
+\vec{\mathbf{A}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \text{d}^3 \vec{\mathbf{x}}'
 ```
 
-Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where velocity is being induced, whereas $\vec{\mathbf{x}}'$ denotes the position vector of the vortex of interest, with $\mathrm{d}^3$ $\vec{\mathbf{x}}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
+Here, $\vec{\mathbf{x}}$ denotes the position vector of the field point where velocity is being induced, whereas $\vec{\mathbf{x}}'$ denotes the position vector of the vortex of interest, with $\text{d}^3$ $\vec{\mathbf{x}}'$ corresponding to the differential volume surrounding the vortex. We can then substitute the solution for $\vec{\mathbf{A}}$ into the original decomposition
 
 ```math
 \begin{aligned}
 \vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \nabla \times \vec{\mathbf{A}}(\vec{\mathbf{x}}) \\
-&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \mathrm{d}^3 \vec{\mathbf{x}}' \right) \\
-&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) \mathrm{d}^3 \vec{\mathbf{x}}'
+&= \nabla \times \left( \frac{1}{4 \pi} \int_\Omega \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \text{d}^3 \vec{\mathbf{x}}' \right) \\
+&= \frac{1}{4 \pi} \int_\Omega \nabla \times \left(\frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|} \right) \text{d}^3 \vec{\mathbf{x}}'
 \end{aligned}
 ```
 
@@ -63,7 +63,7 @@ Because the curl is being taken w.r.t. $\vec{\mathbf{x}}$ and not $\vec{\mathbf{
 This results in the final generalized equation for vortex induced velocity in 3D space
 
 ```math
-\vec{\mathbf{u}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \times (\vec{\mathbf{x}}-\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|^3} \mathrm{d}^3 \vec{\mathbf{x}}'
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) = \frac{1}{4 \pi} \int_{\mathbb{R}^3} \frac{\vec{\boldsymbol{\omega}}(\vec{\mathbf{x}}') \times (\vec{\mathbf{x}}-\vec{\mathbf{x}}')}{\left| \vec{\mathbf{x}}-\vec{\mathbf{x}}' \right|^3} \text{d}^3 \vec{\mathbf{x}}'
 ```
 
 
@@ -83,8 +83,8 @@ Additionally, the generalized vector potential $\vec{\mathbf{A}}$ resolves to th
 
 ```math
 \vec{\mathbf{A}} = \begin{bmatrix} 0 \\ 0 \\ \psi(x,y) \end{bmatrix} ,\qquad
-u(x,y) = \frac{\mathrm{d}\psi}{\mathrm{d}y} \qquad
-v(x,y) = -\frac{\mathrm{d}\psi}{\mathrm{d}x} ,\qquad
+u(x,y) = \frac{\text{d}\psi}{\text{d}y} \qquad
+v(x,y) = -\frac{\text{d}\psi}{\text{d}x} ,\qquad
 \vec{\mathbf{u}}(x,y) = \nabla \psi(x,y) \times \hat{\mathbf{z}}
 ```
 
@@ -108,7 +108,7 @@ By evaluating the definition of vorticity using this formulation of the stream f
 Solving in the same manner as in the 3D flow scenario using a [Green's function] results in the following expression for the stream function <sup><a id="return-2" href="#footnote-2">[2]</a></sup>
 
 ```math
-\psi(\vec{\mathbf{x}}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln}\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \mathrm{d}^2 \vec{\mathbf{x}}'
+\psi(\vec{\mathbf{x}}) = - \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln}\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \text{d}^2 \vec{\mathbf{x}}'
 ```
 
 This solution for the stream function can then be used to evaluate the expression for induced velocity
@@ -117,9 +117,9 @@ This solution for the stream function can then be used to evaluate the expressio
 \begin{aligned}
 \vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \nabla \psi(\vec{\mathbf{x}}) \times \hat{\mathbf{z}} \\
 &= - \hat{\mathbf{z}} \times \nabla \psi(\vec{\mathbf{x}}) \\
-&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \mathrm{d}^2 \vec{\mathbf{x}}' \right) \\
-&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \nabla \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \right) \mathrm{d}^2 \vec{\mathbf{x}}' \\
-\vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \frac{\vec{\mathbf{x}} - \vec{\mathbf{x}}'}{\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right|^2} \right) \mathrm{d}^2 \vec{\mathbf{x}}' \\
+&= - \hat{\mathbf{z}} \times \nabla \left( \frac{-1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \text{d}^2 \vec{\mathbf{x}}' \right) \\
+&= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \nabla \, \mathrm{ln} \left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right| \right) \text{d}^2 \vec{\mathbf{x}}' \\
+\vec{\mathbf{u}}(\vec{\mathbf{x}}) &= \frac{1}{2\pi} \int_{\mathbb{R}^2} \omega(\vec{\mathbf{x}}') \hat{\mathbf{z}} \times \left( \frac{\vec{\mathbf{x}} - \vec{\mathbf{x}}'}{\left| \vec{\mathbf{x}} - \vec{\mathbf{x}}' \right|^2} \right) \text{d}^2 \vec{\mathbf{x}}' \\
 \end{aligned}
 ```
 
@@ -130,13 +130,13 @@ We can further simplify this expression by evaluating the position vectors $\vec
 ```
 
 ```math
-\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{\left| \mathbf{r} \right|} \right) \mathrm{d}\!x_k \mathrm{d}\!y_k
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{\hat{\mathbf{z}} \times \hat{\mathbf{r}}}{\left| \mathbf{r} \right|} \right) \text{d}x_k \text{d}y_k
 ```
 
 The $\hat{\mathbf{z}} \times \hat{\mathbf{r}}$ term indicates that the induced velocity is directed tangentially to the radial distance to the vorticity source. This expression can be evaluated for Cartesian vectors
 
 ```math
-\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} \mathrm{d}\!x_k \mathrm{d}\!y_k
+\vec{\mathbf{u}}(x,y) = \frac{1}{2\pi} \iint \omega(x_k,y_k) \left( \frac{1}{(x-x_k)^2 + (y-y_k)^2} \right) \begin{bmatrix} -(y-y_k) \\ (x-x_k) \end{bmatrix} \text{d}x_k \text{d}y_k
 ```
 
 If we treat the vorticity source as a point vortex located at $(x_0,y_0)$, we can represent the vorticity field with the following expression which can then be integrated over
@@ -173,13 +173,13 @@ The fundamental principle of the panel method involves the discretization of the
 The 'strength' of a vortex filament is represented by its circulation $\Gamma$ acting in the local axial direction of the filament
 
 ```math
-\Gamma = \oint_C \vec{\mathbf{u}} \mathrm{d}\!s = \iint_A \vec{\boldsymbol{\omega}} \cdot \hat{\mathbf{n}} \mathrm{d}\!S
+\Gamma = \oint_C \vec{\mathbf{u}} \text{d}s = \iint_A \vec{\boldsymbol{\omega}} \cdot \hat{\mathbf{n}} \text{d}S
 ```
 
 This $\Gamma$ term is sometimes alternatively described as 'vortex intensity' or 'vortex flux', with these terms also occasionally being used interchangeably with the closely related term $\gamma$, which can be defined as
 
 ```math
-\gamma(s) = \frac{\mathrm{d}\Gamma}{\mathrm{d}s} = \lim_{\mathrm{d}r \to 0} \omega \, \mathrm{d}\!r
+\gamma(s) = \frac{\text{d}\Gamma}{\text{d}s} = \lim_{\text{d}r \to 0} \omega \, \text{d}r
 ```
 
 This $\gamma$ term functions as circulation per unit arc length, which allows us to represent the strength of a vortex applied over a differential distance. In 3D, this arc length is typically applied along the length of individual vortex filaments in the creation of a vortex sheet. However, we can slightly abuse the mathematical formulation and treat d$`s`$ instead as an effective radius/diameter that the vortex filament acts over. This will allow us to model a body as a series of discretized panels of length $\left| \Delta s \right|$<sup><a id="return-3" href="#footnote-3">[3]</a></sup>, each with an associated bound vortex filament whose strength acts over the width of the panel. Conceptually, we treat each point vortex as a differential element of a vortex filament oriented orthogonal to the flow plane, and we integrate over their length of influence represented by panel width. As above, we can then find the total contribution from all panel-vortex pairs $k$ by taking the summation
