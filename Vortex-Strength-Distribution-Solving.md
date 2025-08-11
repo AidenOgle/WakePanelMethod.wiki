@@ -340,7 +340,7 @@ Whereas the Kutta condition uses a prescribed form of conservation fixed at the 
 Stated mathematically:
 
 ```math
-\frac{\mathrm{D}\Gamma}{\mathrm{D}t} = 0 \, , \qquad \Gamma(t) = \oint_C \mathbf{u} \cdot \mathrm{d} \mathbf{s}
+\frac{\text{D}\Gamma}{\text{D}t} = 0 \, , \qquad \Gamma(t) = \oint_C \mathbf{u} \cdot \text{d} \mathbf{s}
 ```
 
 <br/>
