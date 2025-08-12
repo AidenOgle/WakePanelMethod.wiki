@@ -183,4 +183,4 @@ In the presence of viscosity, the lift force can still adequately be represented
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
 [aerodynamic forces]:https://en.wikipedia.org/wiki/Aerodynamic_force
-[vortex momentum]:
+[vortex momentum]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Momentum-Derivation
