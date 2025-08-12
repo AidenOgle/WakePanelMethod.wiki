@@ -1,13 +1,13 @@
 # Previous Methodology (temporary, will be deleted later)
 
 ```math
-\mathbf{L}_{\text{steady}} = \rho u_\infty \sum_j \Gamma_{i,j}
+\mathbf{L}_{\text{steady}} = \rho u_\infty \sum_k \Gamma_{t,k}
 = \rho u_\infty \oint_S \gamma(s) \,\text{d}s
 = \rho u_\infty \Gamma_{\text{bound}}
 ```
 
 ```math
-\mathbf{L}_{\text{unsteady}} = \rho \sum_j \frac{s_j \left( \Gamma_{i,j} - \Gamma_{i-1,j} \right)}{\Delta t}
+\mathbf{L}_{\text{unsteady}} = \rho \sum_k \frac{s_k \left( \Gamma_{t,k} - \Gamma_{t-1,k} \right)}{\Delta t}
 = \rho \oint_S \frac{\partial \gamma(s,t)}{\partial t} \,\text{d}s
 = \rho S \frac{\partial \Gamma_{\text{bound}}}{\partial t}
 ```
