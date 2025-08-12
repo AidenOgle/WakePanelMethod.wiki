@@ -104,9 +104,13 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 <br/>
 
 ```math
-\mathbf{F}_{\text{body}} =
+\begin{aligned}
+\mathbf{F}_{\text{body}} &=
 \oint_S -p_{\text{steady}} \hat{\mathbf{n}} \, \text{d}s - 
+\frac{\partial}{\partial t} \int_V \rho \mathbf{u}\,\text{d}V \\
+&= \mathbf{F}_{\text{steady}} - 
 \frac{\partial}{\partial t} \int_V \rho \mathbf{u}\,\text{d}V
+\end{aligned}
 ```
 <br/>
 
