@@ -114,7 +114,7 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 ```
 <br/>
 
-This unknown term requires complete knowledge of the change of momentum within the entire control volume, which is infeasible for our method if approached from the perspective of velocity. Instead, we can use the fact that the momentum change in our system is driven entirely by point vortices. The analytical form of '[vortex momentum]' is known, as well as the respective strengths of each vortex in the system.
+This unknown term requires complete knowledge of the change of momentum within the entire control volume, which is infeasible for our method if approached from the perspective of velocity. Instead, we can use the fact that the momentum change in our system is driven entirely by point vortices. The analytical form of '[vortex impulse]' is known, as well as the respective strengths of each vortex in the system.
 
 ```math
 \int_V \rho \mathbf{u}\,\text{d}V = \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V
@@ -183,4 +183,4 @@ In the presence of viscosity, the lift force can still adequately be represented
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
 [aerodynamic forces]:https://en.wikipedia.org/wiki/Aerodynamic_force
-[vortex momentum]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Momentum-Derivation
+[vortex impulse]:https://github.com/AidenOgle/WakePanelMethod/wiki/Vortex-Momentum-Derivation
