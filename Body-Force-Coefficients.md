@@ -143,8 +143,8 @@ p_{\text{unsteady}} &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \fr
 <br/>
 
 ```math
-\phi = \frac{\Gamma}{2 \pi} \theta \, , \qquad 
-\frac{\partial \phi}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma} \theta + \Gamma \dot{\theta} \right)
+\phi_k = \frac{\Gamma_k}{2 \pi} \theta_k \, , \qquad 
+\frac{\partial \phi_k}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma}_k \theta_k + \Gamma_k \dot{\theta}_k \right)
 ```
 
 
