@@ -117,6 +117,13 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 
 ## Bernoulli's Principle (unsteady potential flow)
 
+
+```math
+\rho \frac{\partial \phi}{\partial t} + \frac{1}{2} \rho u^2 + \rho g h + p = C(t)
+```
+<br/>
+
+
 ***
 
 
