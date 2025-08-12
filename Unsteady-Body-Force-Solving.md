@@ -85,6 +85,9 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 \frac{\text{D}}{\text{D}t} \int_{V(t)} (\rho \mathbf{u})\,\text{d}V =
 \int_{V(t)}  \left( \nabla \cdot \underline{\underline{\sigma}} \right) + \left(\rho \mathbf{f} \right) \, \text{d}V
 ```
+<br/>
+
+Applying the [Reynold's transport theorem] to the LHS and the [divergence theorem] to the [Cauchy stress tensor] term yields the following formulation of the integral momentum transport equation.
 
 ```math
 \underbrace{\frac{\partial}{\partial t} \int_V \rho \mathbf{u}\,\text{d}V}_{\text{unsteady momentum}} +
@@ -196,3 +199,6 @@ In the presence of viscosity, the lift force can still adequately be represented
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
 [aerodynamic forces]:https://en.wikipedia.org/wiki/Aerodynamic_force
+[Reynold's transport theorem]:https://en.wikipedia.org/wiki/Reynolds_transport_theorem
+[divergence theorem]:https://en.wikipedia.org/wiki/Divergence_theorem
+[Cauchy stress tensor]:https://en.wikipedia.org/wiki/Cauchy_stress_tensor
