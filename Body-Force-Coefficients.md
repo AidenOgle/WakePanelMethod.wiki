@@ -158,7 +158,7 @@ p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\
 
 ```math
 \dot{\theta}_k = \frac{(y - y_k) \, \dot{x}_k - (x - x_k) \, \dot{y}_k}{(x - x_k)^2 + (y - y_k)^2} \, , \qquad
-\theta_k = \mathrm{atan2}(y - y_k, x - x_k)
+\theta_k = \mathrm{atan2} \left( y - y_k\,,\; x - x_k \right)
 ```
 <br/>
 
@@ -169,6 +169,7 @@ p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\
 \dot{\Gamma}_k &= \frac{\Gamma_{t,k} - \Gamma_{t-1,k}}{\Delta t}
 \end{aligned}
 ```
+<br/>
 
 ***
 
