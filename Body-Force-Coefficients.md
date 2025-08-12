@@ -136,8 +136,16 @@ C(t) = \rho \frac{\partial \phi_\infty}{\partial t} + \frac{1}{2} \rho u_\infty^
 
 ```math
 \begin{aligned}
-p &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) \\
-&= - \rho \frac{\partial \phi}{\partial t} + p_{\text{steady}}
+p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\partial \phi}{\partial t} \\
+&= p_{\text{steady}} - \rho \frac{\partial \phi}{\partial t}
+\end{aligned}
+```
+<br/>
+
+```math
+\begin{aligned}
+\mathbf{F}_{\text{body}} &= \mathbf{F}_{\text{steady}} + \mathbf{F}_{\text{unsteady}} \\
+&= \mathbf{F}_{\text{steady}} - \oint_S \rho \frac{\partial \phi}{\partial t} \hat{\mathbf{n}} \, \text{d}s
 \end{aligned}
 ```
 <br/>
