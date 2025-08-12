@@ -160,7 +160,15 @@ p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\
 \dot{\theta}_k = \frac{(y - y_k) \, \dot{x}_k - (x - x_k) \, \dot{y}_k}{(x - x_k)^2 + (y - y_k)^2} \, , \qquad
 \theta_k = \mathrm{atan2}(y - y_k, x - x_k)
 ```
+<br/>
 
+```math
+\begin{aligned}
+\dot{x}_k &= \frac{x_{t,k} - x_{t-1,k}}{\Delta t} \\
+\dot{y}_k &= \frac{y_{t,k} - y_{t-1,k}}{\Delta t} \\
+\dot{\Gamma}_k &= \frac{\Gamma_{t,k} - \Gamma_{t-1,k}}{\Delta t}
+\end{aligned}
+```
 
 ***
 
