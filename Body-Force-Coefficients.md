@@ -146,6 +146,12 @@ p_{\text{unsteady}} &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \fr
 \phi_k = \frac{\Gamma_k}{2 \pi} \theta_k \, , \qquad 
 \frac{\partial \phi_k}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma}_k \theta_k + \Gamma_k \dot{\theta}_k \right)
 ```
+<br/>
+
+```math
+\dot{\theta}_k = \frac{(y - y_k) \, \dot{x}_k - (x - x_k) \, \dot{y}_k}{(x - x_k)^2 + (y - y_k)^2} \, , \qquad
+\theta_k = \mathrm{atan2}(y - y_k, x - x_k)
+```
 
 
 ***
