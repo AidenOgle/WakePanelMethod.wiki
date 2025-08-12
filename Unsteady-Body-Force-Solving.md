@@ -114,11 +114,24 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 ```
 <br/>
 
-This unknown term requires complete knowledge of the change of momentum within the entire control volume, which is infeasible for our method if approached from the perspective of velocity. Instead, we can use the fact that the momentum change in our system is driven entirely by point vortices. The analytical form of 'vortex impulse' is known, as well as the respective strengths of each vortex in the system.
+This unknown term would require complete knowledge of the change of momentum within the entire control volume, which is infeasible for our method. Instead, we can use an 'impulse-momentum' formulation, in which the unsteady change of momentum within the system is resolved into rotational and irrotational impulse components.
 
 ```math
-\int_V \rho \mathbf{u}\,\text{d}V = \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V
+\begin{aligned}
+\mathbf{F}_{\text{unsteady}} &= - \frac{\partial}{\partial t} \int_V \rho \mathbf{u}\,\text{d}V \\
+&= - \frac{\partial}{\partial t} \left( \mathbf{I}_V + \mathbf{I}_P \right)
+\end{aligned}
 ```
+<br/>
+
+```math
+\begin{aligned}
+\mathbf{I}_V &\equiv \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V \\
+\mathbf{I}_P &\equiv \frac{\rho}{2} \int_S \mathbf{x} \times \left( \hat{\mathbf{n}} \times \nabla \phi \right) \, \text{d}S
+= \int_S \rho \phi \hat{\mathbf{n}} \, \text{d}S
+\end{aligned}
+```
+<br/>
 
 ## Bernoulli's Principle (unsteady potential flow)
 
