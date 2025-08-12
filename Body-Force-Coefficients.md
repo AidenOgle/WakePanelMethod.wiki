@@ -124,6 +124,22 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 <br/>
 
 
+```math
+C(t) = \rho \frac{\partial \phi_\infty}{\partial t} + \frac{1}{2} \rho u_\infty^2 + \rho g h + p_\infty
+```
+<br/>
+
+
+```math
+p = - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
+
+```
+<br/>
+
+```math
+= - \rho \frac{\partial \phi}{\partial t} + p_{\text{steady}}
+```
+
 ***
 
 
