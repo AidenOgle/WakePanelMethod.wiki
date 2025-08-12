@@ -82,8 +82,8 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 ## Integral Momentum Approach
 
 ```math
-\frac{\text{D}}{\text{D}t} \int_V (\rho \mathbf{u})\,\text{d}V =
-\int_V \left( \nabla \cdot \underline{\underline{\sigma}} \right) + \left(\rho \mathbf{f} \right) \, \text{d}V
+\frac{\text{D}}{\text{D}t} \int_{V(t)} (\rho \mathbf{u})\,\text{d}V =
+\int_{V(t)}  \left( \nabla \cdot \underline{\underline{\sigma}} \right) + \left(\rho \mathbf{f} \right) \, \text{d}V
 ```
 
 ```math
