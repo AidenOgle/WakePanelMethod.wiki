@@ -138,6 +138,11 @@ p_{\text{unsteady}} &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \fr
 ```
 <br/>
 
+```math
+\phi = \frac{\Gamma}{2 \pi} \theta \, , \qquad 
+\frac{\partial \phi}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma} \theta + \Gamma \dot{\theta} \right)
+```
+
 
 ***
 
