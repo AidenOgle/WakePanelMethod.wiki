@@ -38,7 +38,7 @@ The actual cause of lift can ultimately be resolved to the pressure distribution
 Under inviscid assumptions, viscous forces are eliminated and only normal pressure forces remain.<sup><a id="return-1" href="#footnote-1">[1]</a></sup> Finding the resultant body forces depends on resolving the unsteady pressure distribution around the body, which is nontrivial for unsteady flow.
 
 ```math
-\mathbf{F}_{\text{body}} = \oint_{S} -p_{\text{unsteady}} \, \hat{\mathbf{n}} \, \text{d}s
+\mathbf{F}_{\text{body}} = \oint_{S} -p \, \hat{\mathbf{n}} \, \text{d}s
 ```
 <br/>
 
@@ -136,7 +136,7 @@ C(t) = \rho \frac{\partial \phi_\infty}{\partial t} + \frac{1}{2} \rho u_\infty^
 
 ```math
 \begin{aligned}
-p_{\text{unsteady}} &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) \\
+p &= - \rho \frac{\partial \phi}{\partial t} + p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) \\
 &= - \rho \frac{\partial \phi}{\partial t} + p_{\text{steady}}
 \end{aligned}
 ```
