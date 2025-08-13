@@ -127,7 +127,7 @@ This unknown term would require complete knowledge of the change of momentum wit
 ```
 <br/>
 
-These terms are typically referred to as 'hydrodynamic impulse', and their definitions are presented below. Their derivations are omitted here for brevity but are available in literature.<sup><a id="return-2" href="#footnote-2">[2]</a></sup> 
+The general inclusion of an impulse term in this context is called 'hydrodynamic impulse', with the respective terms occasionally being called 'vortex impulse' and 'pressure impulse'. Their definitions are presented below. Their derivations are omitted here for brevity but are available in literature sources.<sup><a id="return-2" href="#footnote-2">[2]</a></sup> 
 
 ```math
 \begin{aligned}
@@ -138,7 +138,7 @@ These terms are typically referred to as 'hydrodynamic impulse', and their defin
 ```
 <br/>
 
-By the [Helmholtz decomposition], vector fields can be decomposed into rotational and irrotational components. Decomposing the velocity potential results in the irrotational velocity potential $\phi$ present here.
+By the [Helmholtz decomposition], vector fields can be decomposed into rotational and irrotational components. Decomposing the velocity potential yields the irrotational velocity potential component $\phi$ present in the pressure impulse. This irrotational term corresponds to potential flow due to body acceleration or added mass effects.
 
 ```math
 \mathbf{u} = \nabla \varphi = \nabla \varphi_\omega + \nabla \phi
