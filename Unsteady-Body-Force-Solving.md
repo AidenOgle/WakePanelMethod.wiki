@@ -127,6 +127,8 @@ This unknown term would require complete knowledge of the change of momentum wit
 ```
 <br/>
 
+These terms are typically referred to as 'hydrodynamic impulse', and their definitions are presented below. Their derivations are omitted here for brevity but are available in literature.<sup><a id="return-2" href="#footnote-2">[2]</a></sup> 
+
 ```math
 \begin{aligned}
 \mathbf{I}_V &\equiv \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V \\
@@ -135,6 +137,10 @@ This unknown term would require complete knowledge of the change of momentum wit
 \end{aligned}
 ```
 <br/>
+
+```math
+\varphi = \phi + \varphi_\omega
+```
 
 ## Bernoulli's Principle (unsteady potential flow)
 
@@ -196,6 +202,10 @@ p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\
 In the presence of viscosity, the lift force can still adequately be represented by just the normal pressure contribution. This is due to the geometric configuration of airfoils, where the streamlined shape means that the majority of tangential components associated with skin friction are typically aligned perpendicular to the lift direction. This means while viscous forces contribute massively to drag, their contribution to lift is negligible and pressure forces dominate. The contribution of viscous forces can potentially increase depending on camber profile and Reynolds number.
 
 
+<a id="footnote-2"></a> 
+<a href="#return-1">[2]</a>
+Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications.
+Saffman, P. G. (1995). Vortex dynamics. Cambridge University Press.
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
 [aerodynamic forces]:https://en.wikipedia.org/wiki/Aerodynamic_force
