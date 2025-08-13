@@ -138,6 +138,8 @@ These terms are typically referred to as 'hydrodynamic impulse', and their defin
 ```
 <br/>
 
+By the [Helmholtz decomposition], vector fields can be decomposed into rotational and irrotational components. Decomposing the velocity potential results in the irrotational velocity potential $\phi$ present here.
+
 ```math
 \mathbf{u} = \nabla \varphi = \nabla \varphi_\omega + \nabla \phi
 ```
@@ -212,3 +214,4 @@ Saffman, P. G. (1995). Vortex dynamics. Cambridge University Press.
 [Reynold's transport theorem]:https://en.wikipedia.org/wiki/Reynolds_transport_theorem
 [divergence theorem]:https://en.wikipedia.org/wiki/Divergence_theorem
 [Cauchy stress tensor]:https://en.wikipedia.org/wiki/Cauchy_stress_tensor
+[Helmholtz decomposition]:https://en.wikipedia.org/wiki/Helmholtz_decomposition
