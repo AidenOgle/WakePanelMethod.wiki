@@ -157,7 +157,7 @@ While necessary for faithful modeling of an unsteady system, the inclusion of th
 Here, the potential flow around the body is split into freestream, rotational, translational, and body deformation modes for demonstration purposes. Due to the linear nature of potential flow, the pressure impulse component of unsteady force can be represented by the contributions of each mode.
 
 ```math
-F_{p} = -\frac{dI_p}{dt}
+\mathbf{F}_{p} = -\frac{dI_p}{dt}
     = -\frac{dI_{p,\infty}}{dt}
       -\frac{dI_{p,\mathrm{rot}}}{dt}
       -\frac{dI_{p,\mathrm{trans}}}{dt}
@@ -188,7 +188,7 @@ By neglecting modes that are present in the flow, error is introduced into the s
 By neglecting the pressure impulse contribution, the unsteady force due to momentum change within the system becomes the following
 
 ```math
-\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V \right)
+\mathbf{F}_{\text{unsteady}} = - \frac{\partial \mathbf{I}_V}{\partial t} = - \frac{\partial}{\partial t} \left( \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V \right)
 ```
 <br/>
 
