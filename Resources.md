@@ -9,3 +9,5 @@
 * https://en.wikipedia.org/wiki/Lift_(force)#Quantifying_lift
 * https://www.researchgate.net/publication/285627675_Evaluation_of_the_radial_pressure_distribution_of_vortex_models_and_comparison_with_experimental_data
 * Epps, B. P. (2010). An impulse framework for hydrodynamic force analysis: Fish propulsion, water entry of spheres, and marine propellers (Ph.D. thesis, Massachusetts Institute of Technology, Department of Mechanical Engineering). MIT.
+* Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications.
+* Saffman, P. G. (1995). Vortex dynamics. Cambridge University Press.
