@@ -183,7 +183,7 @@ This formulation shows that if a specific mode is steady, its contribution to th
 By neglecting modes that are present in the flow, error is introduced into the simulation that will contribute to nonphysical results. This leads to a tradeoff in computation, in which more robust and complete flow representation requires either a more complicated potential flow setup (incorporating elements such as sources and sinks) or the inclusion of secondary corrective factors to account for neglected terms. The motivation behind a simple vortex panel method is that the potential flow is represented entirely by vortical elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). This allows the evaluation of $\phi$ to be ignored, and the cumbersome pressure impulse term is neglected entirely. While not physically complete, the resultant model is sufficient in modeling general behavior under quasisteady conditions.
 <br/>
 
-### Applying Vortex Impulse
+### Applying Vortex Impulse in 2D Flow
 
 By neglecting the pressure impulse contribution, the unsteady force due to momentum change within the system becomes the following
 
@@ -195,7 +195,37 @@ By neglecting the pressure impulse contribution, the unsteady force due to momen
 When resolving flow to 2D for use in finding unsteady force on a per unit span basis, the leading 1/2 factor drops out due to how vortex line termination is applied.<sup><a id="return-3" href="#footnote-3">[3]</a></sup> Representing the vorticity field $\boldsymbol{\omega}$ using our discrete vortices, the integral over the control volume/area becomes a summation over the bound body vortices $N$ and the shed wake vortices $M$.
 
 ```math
-\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \rho \sum_k^{N+M} \mathbf{x}_k \times \left( \Gamma_k \hat{\mathbf{z}} \right) \, \text{d}A \right)
+\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \rho \sum_k^{N+M} \mathbf{x}_k \times \left( \Gamma_k \hat{\mathbf{z}} \right) \right)
+```
+<br/>
+
+The time derivative can be handled in two ways, either before or after the evaluation of $\mathbf{I}_V$. Both are conceptually the same but vary in how error associated with numerical differentiation is accumulated. Evaluating $\mathbf{I}_V$ at every time step and then differentiating using the backwards difference method yields the following result.
+
+```math
+\mathbf{F}_{\text{unsteady}} \approx - \frac{\mathbf{I}_V(t) - \mathbf{I}_V(t-1)}{\Delta t}
+```
+<br/>
+
+Alternatively, the analytical derivative of $\mathbf{I}_V(t)$ can be applied. This still ultimately results in numerical differentiation, but it occurs in a more granular vortex-focused process.
+
+```math
+\mathbf{F}_{\text{unsteady}} = - \rho \sum_k^{N+M} \left( \dot{\mathbf{x}}_k \times \Gamma_k \hat{\mathbf{z}} + \mathbf{x}_k \times \dot{\Gamma}_k \hat{\mathbf{z}} \right)
+```
+<br/>
+
+```math
+\begin{aligned}
+\dot{x}_k &= \frac{x_{t,k} - x_{t-1,k}}{\Delta t} \\
+\dot{y}_k &= \frac{y_{t,k} - y_{t-1,k}}{\Delta t} \\
+\dot{\Gamma}_k &= \frac{\Gamma_{t,k} - \Gamma_{t-1,k}}{\Delta t}
+\end{aligned}
+```
+<br/>
+
+If viscous effects are not present such that the strengths of the shed wake vortices are constant in time, the unsteady force expression can be slightly simplified computationally by breaking out the body and wake vortices.
+
+```math
+\mathbf{F}_{\text{unsteady}} = - \rho \sum_k^{N} \left( \dot{\mathbf{x}}_k \times \Gamma_k \hat{\mathbf{z}} + \mathbf{x}_k \times \dot{\Gamma}_k \hat{\mathbf{z}} \right)_{\text{body}} - \rho \sum_k^{M} \left( \dot{\mathbf{x}}_k \times \Gamma_k \hat{\mathbf{z}} + \cancel{\mathbf{x}_k \times \dot{\Gamma}_k \hat{\mathbf{z}} } \right) _{\text{wake}} 
 ```
 <br/>
 
