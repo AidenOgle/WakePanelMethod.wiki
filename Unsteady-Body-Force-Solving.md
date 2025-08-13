@@ -163,6 +163,17 @@ F_{p} = -\frac{dI_p}{dt}
       -\frac{dI_{p,\mathrm{trans}}}{dt}
       -\frac{dI_{p,\mathrm{def}}}{dt}    
 ```
+<br/>
+
+This formulation shows that if a specific mode is steady, its contribution to the pressure impulse goes to zero. While not mathematically complete, individual modes can be treated as negligible by showing that their behavior approaches steady conditions in relation to the unsteady contribution of vortex impulse. Alternatively, negligibility can be approached by showing that the steady body force dominates over the force contribution from specific modes.
+
+| Term | Physical origin | Condition for neglect |
+|------|----------------|---------------------|
+| $-\frac{dI_{p,\infty}}{dt}$ | Freestream flow acceleration | Freestream is steady or slowly varying |
+| $-\frac{dI_{p,\text{rot}}}{dt}$ | Rigid-body rotation | Rotation is zero or sufficiently slow |
+| $-\frac{dI_{p,\text{trans}}}{dt}$ | Rigid-body translation 9heave, surge) | Body is stationary |
+| $-\frac{dI_{p,\text{def}}}{dt}$ | Body shape deformation | Body shape is fixed |
+
 
 
 More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
