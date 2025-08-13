@@ -145,8 +145,14 @@ By the [Helmholtz decomposition], vector fields can be decomposed into rotationa
 ```
 <br/>
 
-While necessary for faithful modeling of an unsteady system, the inclusion of the pressure impulse is often omitted for the vortex panel method, as under sufficiently quasisteady conditions, the vortex impulse begins to dominate over the pressure impulse and the pressure impulse contribution can be treated as negligible. More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
+While necessary for faithful modeling of an unsteady system, the inclusion of the pressure impulse is often omitted for the vortex panel method, as under sufficiently quasisteady conditions, the vortex impulse begins to dominate over the pressure impulse and the pressure impulse contribution can be treated as negligible. More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
 
+By neglecting the pressure impulse contribution, the unsteady force due to momentum change within the system becomes the following
+
+```math
+\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \frac{\rho}{2} \int_V \mathbf{x} \times \boldsymbol{\omega} \, \text{d}V \right)
+```
+<br/>
 
 
 ## Bernoulli's Principle (unsteady potential flow)
