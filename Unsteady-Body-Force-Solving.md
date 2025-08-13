@@ -204,7 +204,7 @@ In the presence of viscosity, the lift force can still adequately be represented
 
 <a id="footnote-2"></a> 
 <a href="#return-1">[2]</a>
-Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications.
+Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications. \
 Saffman, P. G. (1995). Vortex dynamics. Cambridge University Press.
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
