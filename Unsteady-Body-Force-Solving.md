@@ -139,7 +139,7 @@ These terms are typically referred to as 'hydrodynamic impulse', and their defin
 <br/>
 
 ```math
-\varphi = \phi + \varphi_\omega
+\mathbf{u} = \nabla \varphi = \nabla \varphi_\omega + \nabla \phi
 ```
 
 ## Bernoulli's Principle (unsteady potential flow)
