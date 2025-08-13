@@ -140,21 +140,21 @@ This unknown term would require complete knowledge of the change of momentum wit
 
 
 ```math
-\rho \frac{\partial \phi}{\partial t} + \frac{1}{2} \rho u^2 + \rho g h + p = C(t)
+\rho \frac{\partial \varphi}{\partial t} + \frac{1}{2} \rho u^2 + \rho g h + p = C(t)
 ```
 <br/>
 
 
 ```math
-C(t) = \rho \frac{\partial \phi_\infty}{\partial t} + \frac{1}{2} \rho u_\infty^2 + \rho g h + p_\infty
+C(t) = \rho \frac{\partial \varphi_\infty}{\partial t} + \frac{1}{2} \rho u_\infty^2 + \rho g h + p_\infty
 ```
 <br/>
 
 
 ```math
 \begin{aligned}
-p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\partial \phi}{\partial t} \\
-&= p_{\text{steady}} - \rho \frac{\partial \phi}{\partial t}
+p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\partial \varphi}{\partial t} \\
+&= p_{\text{steady}} - \rho \frac{\partial \varphi}{\partial t}
 \end{aligned}
 ```
 <br/>
@@ -162,14 +162,14 @@ p &= p_\infty  + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right) - \rho \frac{\
 ```math
 \begin{aligned}
 \mathbf{F}_{\text{body}} &= \mathbf{F}_{\text{steady}} + \mathbf{F}_{\text{unsteady}} \\
-&= \mathbf{F}_{\text{steady}} - \oint_S \rho \frac{\partial \phi}{\partial t} \hat{\mathbf{n}} \, \text{d}S
+&= \mathbf{F}_{\text{steady}} - \oint_S \rho \frac{\partial \varphi}{\partial t} \hat{\mathbf{n}} \, \text{d}S
 \end{aligned}
 ```
 <br/>
 
 ```math
-\phi_k = \frac{\Gamma_k}{2 \pi} \theta_k \, , \qquad 
-\frac{\partial \phi_k}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma}_k \theta_k + \Gamma_k \dot{\theta}_k \right)
+\varphi_k = \frac{\Gamma_k}{2 \pi} \theta_k \, , \qquad 
+\frac{\partial \varphi_k}{\partial t} = \frac{1}{2 \pi} \left( \dot{\Gamma}_k \theta_k + \Gamma_k \dot{\theta}_k \right)
 ```
 <br/>
 
