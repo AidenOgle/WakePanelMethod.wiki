@@ -167,16 +167,21 @@ F_{p} = -\frac{dI_p}{dt}
 
 This formulation shows that if a specific mode is steady, its contribution to the pressure impulse goes to zero. While not mathematically complete, individual modes can be treated as negligible by showing that their behavior approaches steady conditions in relation to the unsteady contribution of vortex impulse. Alternatively, negligibility can be approached by showing that the steady body force dominates over the force contribution from specific modes.
 
+<div align="center">
+
 | Term | Physical origin | Condition for neglect |
 |------|----------------|---------------------|
 | $-\frac{dI_{p,\infty}}{dt}$ | Freestream flow acceleration | Freestream is steady or slowly varying |
 | $-\frac{dI_{p,\text{rot}}}{dt}$ | Rigid-body rotation | Rotation is zero or sufficiently slow |
-| $-\frac{dI_{p,\text{trans}}}{dt}$ | Rigid-body translation 9heave, surge) | Body is stationary |
-| $-\frac{dI_{p,\text{def}}}{dt}$ | Body shape deformation | Body shape is fixed |
+| $-\frac{dI_{p,\text{trans}}}{dt}$ | Rigid-body translation (heave, surge) | Body is stationary in flow|
+| $-\frac{dI_{p,\text{def}}}{dt}$ | Body shape deformation | Body shape is fixed or slowly varying|
 
+</div>
+<br/>
 
+By neglecting modes that are present in the flow, error is introduced into the simulation that will contribute to nonphysical results. This leads to a tradeoff in computation, in which more robust and complete flow representation requires either a more complicated potential flow setup (incorporating elements such as sources and sinks) or the inclusion of secondary corrective factors to account for neglected terms. The motivation behind a simple vortex panel method is that the potential flow is represented entirely by vortical elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). This allows the evaluation of $\phi$ to be ignored, and the cumbersome pressure impulse term is neglected entirely. While not physically complete, the resultant model is sufficient in modeling general behavior under quasisteady conditions.
 
-More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
+### Applying Vortex Impulse
 
 By neglecting the pressure impulse contribution, the unsteady force due to momentum change within the system becomes the following
 
