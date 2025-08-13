@@ -138,11 +138,16 @@ The general inclusion of an impulse term in this context is called 'hydrodynamic
 ```
 <br/>
 
-By the [Helmholtz decomposition], vector fields can be decomposed into rotational and irrotational components. Decomposing the velocity potential yields the irrotational velocity potential component $\phi$ present in the pressure impulse. This irrotational term corresponds to potential flow due to body acceleration or added mass effects.
+By the [Helmholtz decomposition], vector fields can be decomposed into rotational and irrotational components. Decomposing the velocity potential yields the irrotational velocity potential component $\phi$ present in the pressure impulse. This term corresponds to irrotational potential flow effects such as body acceleration or added mass.
 
 ```math
-\mathbf{u} = \nabla \varphi = \nabla \varphi_\omega + \nabla \phi
+\mathbf{u} = \nabla \varphi = \nabla \varphi_{\text{rot}} + \nabla \phi
 ```
+<br/>
+
+While necessary for faithful modeling of an unsteady system, the inclusion of the pressure impulse is often omitted for the vortex panel method, as under sufficiently quasisteady conditions, the vortex impulse begins to dominate over the pressure impulse and the pressure impulse contribution can be treated as negligible. More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
+
+
 
 ## Bernoulli's Principle (unsteady potential flow)
 
