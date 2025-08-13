@@ -79,7 +79,7 @@ p_{\text{steady}} = p_\infty + \frac{1}{2} \rho \left( u_\infty^2 - u^2 \right)
 
 # Unsteady
 
-## Integral Momentum Approach
+## Impulse Momentum Approach
 
 ```math
 \frac{\text{D}}{\text{D}t} \int_{V(t)} (\rho \mathbf{u})\,\text{d}V =
