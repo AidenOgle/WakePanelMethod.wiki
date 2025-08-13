@@ -154,7 +154,15 @@ While necessary for faithful modeling of an unsteady system, the inclusion of th
 ```
 <br/>
 
-Here, the potential flow around the body is split into freestream, rotational, translational, and body deformation components for demonstration purposes.
+Here, the potential flow around the body is split into freestream, rotational, translational, and body deformation modes for demonstration purposes. Due to the linear nature of potential flow, the pressure impulse component of unsteady force can be represented by the contributions of each mode.
+
+```math
+F_{p} = -\frac{dI_p}{dt}
+    = -\frac{dI_{p,\infty}}{dt}
+      -\frac{dI_{p,\mathrm{rot}}}{dt}
+      -\frac{dI_{p,\mathrm{trans}}}{dt}
+      -\frac{dI_{p,\mathrm{def}}}{dt}    
+```
 
 
 More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
