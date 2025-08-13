@@ -167,13 +167,14 @@ F_{p} = -\frac{dI_p}{dt}
 
 This formulation shows that if a specific mode is steady, its contribution to the pressure impulse goes to zero. While not mathematically complete, individual modes can be treated as negligible by showing that their behavior approaches steady conditions in relation to the unsteady contribution of vortex impulse. Alternatively, negligibility can be approached by showing that the steady body force dominates over the force contribution from specific modes.
 
+<br/>
 <div align="center">
 
 | Term | Physical origin | Condition for neglect |
 |------|----------------|---------------------|
 | $-\frac{dI_{p,\infty}}{dt}$ | Freestream flow acceleration | Freestream is steady or slowly varying |
 | $-\frac{dI_{p,\text{rot}}}{dt}$ | Rigid-body rotation | Rotation is zero or sufficiently slow |
-| $-\frac{dI_{p,\text{trans}}}{dt}$ | Rigid-body translation (heave, surge) | Body is stationary in flow|
+| $-\frac{dI_{p,\text{trans}}}{dt}$ | Rigid-body translation (heave, surge) | Body is stationary or drifting in flow|
 | $-\frac{dI_{p,\text{def}}}{dt}$ | Body shape deformation | Body shape is fixed or slowly varying|
 
 </div>
