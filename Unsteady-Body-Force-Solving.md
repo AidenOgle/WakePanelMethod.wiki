@@ -154,6 +154,14 @@ By neglecting the pressure impulse contribution, the unsteady force due to momen
 ```
 <br/>
 
+When resolving flow to 2D for use in finding unsteady force on a per unit span basis, the leading 1/2 factor drops out due to how vortex line termination is applied.<sup><a id="return-3" href="#footnote-3">[3]</a></sup>  
+
+```math
+\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \rho \int_A \mathbf{x} \times \boldsymbol{\omega} \, \text{d}A \right)
+```
+<br/>
+
+
 
 ## Bernoulli's Principle (unsteady potential flow)
 
