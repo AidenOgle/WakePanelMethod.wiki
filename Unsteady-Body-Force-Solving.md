@@ -222,14 +222,14 @@ Alternatively, the analytical derivative of $\mathbf{I}_V(t)$ can be applied. Th
 ```
 <br/>
 
-If viscous effects are not present such that the strengths of the shed wake vortices are constant in time, the unsteady force expression can be slightly simplified computationally by breaking out the body and wake vortices.
+If viscous effects are not present such that the strengths of the shed wake vortices are constant in time, the unsteady force expression can be slightly simplified by breaking out the body and wake vortices and eliminating the time dependent wake vortex strength term.
 
 ```math
 \mathbf{F}_{\text{unsteady}} = - \rho \sum_k^{N} \left( \dot{\mathbf{x}}_k \times \Gamma_k \hat{\mathbf{z}} + \mathbf{x}_k \times \dot{\Gamma}_k \hat{\mathbf{z}} \right)_{\text{body}} - \rho \sum_k^{M} \left( \dot{\mathbf{x}}_k \times \Gamma_k \hat{\mathbf{z}} + \cancel{\mathbf{x}_k \times \dot{\Gamma}_k \hat{\mathbf{z}} } \right) _{\text{wake}} 
 ```
 <br/>
 
-
+In summary, the impulse momentum principle allows the unsteady forces on the airfoil to be represented by a change in hydrodynamic impulse associated with vortex strength and position, both of which are known in our model at this step. This method neglects irrotational contributions to hydrodynamic impulse (unless explicitly accounted for) by assuming quasisteady behavior for the body motion and driving flow, which allows for computational simplicity to be maintained.
 
 ## Bernoulli's Principle (unsteady potential flow)
 
