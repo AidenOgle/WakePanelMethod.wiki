@@ -147,11 +147,14 @@ By the [Helmholtz decomposition], vector fields can be decomposed into rotationa
 
 ### Neglecting Pressure Impulse
 
-While necessary for faithful modeling of an unsteady system, the inclusion of the pressure impulse is often omitted for the vortex panel method, as under sufficiently quasisteady conditions, the vortex impulse begins to dominate over the pressure impulse and its contribution can be treated as negligible. The irrotational velocity potential included in the pressure impulse encompasses all non-vortical aspects of the potential flow around the body, and it can be decomposed into individual components.
+While necessary for faithful modeling of an unsteady system, the inclusion of the pressure impulse is often omitted for the vortex panel method, as under sufficiently quasisteady conditions, the vortex impulse begins to dominate over the pressure impulse and its contribution can be treated as negligible. The irrotational velocity potential included in the pressure impulse encompasses all non-vortical aspects of the potential flow around the body, and it can be decomposed into individual components of body motion.
 
 ```math
 \phi = \phi_\infty + \phi_{\text{body}} = \phi_\infty + \left( \phi_{\text{rot}} + \phi_{\text{trans}} + \phi_{\text{def}} \right)_{\text{body}}
 ```
+<br/>
+
+Here, the potential flow around the body is split into freestream, rotational, translational, and body deformation components for demonstration purposes.
 
 
 More practically, most vortex panel methods only incorporate vortex elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). To represent the irrotational component $\nabla \phi$ and include added mass in the model, it is necessary to incorporate irrotational potential flow elements such as sources and sinks.
