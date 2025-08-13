@@ -127,7 +127,7 @@ This unknown term would require complete knowledge of the change of momentum wit
 ```
 <br/>
 
-The general inclusion of an impulse term in this context is called 'hydrodynamic impulse', with the respective terms occasionally being called 'vortex impulse' and 'pressure impulse'. Their definitions are presented below. Their derivations are omitted here for brevity but are available in literature sources.<sup><a id="return-2" href="#footnote-2">[2]</a></sup> 
+The general inclusion of an impulse term in this context is called 'hydrodynamic impulse', with the respective terms occasionally being called 'vortex impulse' and 'pressure impulse'. Their definitions are presented below. Their derivations are omitted here for brevity but are available in literature sources.<sup><a id="return-2" href="#footnote-2">[2]</a></sup><sup><a id="return-3" href="#footnote-3">[3]</a></sup>  
 
 ```math
 \begin{aligned}
@@ -216,8 +216,11 @@ In the presence of viscosity, the lift force can still adequately be represented
 
 
 <a id="footnote-2"></a> 
-<a href="#return-1">[2]</a>
-Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications. \
+<a href="#return-2">[2]</a>
+Lamb, H. (1945). Hydrodynamics (6th ed.). Dover Publications.
+
+<a id="footnote-3"></a> 
+<a href="#return-3">[3]</a>
 Saffman, P. G. (1995). Vortex dynamics. Cambridge University Press.
 
 [Kutta-Joukowsky theorem]:https://en.wikipedia.org/wiki/Kutta%E2%80%93Joukowski_theorem
