@@ -181,6 +181,7 @@ This formulation shows that if a specific mode is steady, its contribution to th
 <br/>
 
 By neglecting modes that are present in the flow, error is introduced into the simulation that will contribute to nonphysical results. This leads to a tradeoff in computation, in which more robust and complete flow representation requires either a more complicated potential flow setup (incorporating elements such as sources and sinks) or the inclusion of secondary corrective factors to account for neglected terms. The motivation behind a simple vortex panel method is that the potential flow is represented entirely by vortical elements, meaning that the velocity potential is fully described by its rotational component ($\mathbf{u}=\nabla \varphi_{\text{rot}}$ , $\phi=0$). This allows the evaluation of $\phi$ to be ignored, and the cumbersome pressure impulse term is neglected entirely. While not physically complete, the resultant model is sufficient in modeling general behavior under quasisteady conditions.
+<br/>
 
 ### Applying Vortex Impulse
 
@@ -191,10 +192,10 @@ By neglecting the pressure impulse contribution, the unsteady force due to momen
 ```
 <br/>
 
-When resolving flow to 2D for use in finding unsteady force on a per unit span basis, the leading 1/2 factor drops out due to how vortex line termination is applied.<sup><a id="return-3" href="#footnote-3">[3]</a></sup>  
+When resolving flow to 2D for use in finding unsteady force on a per unit span basis, the leading 1/2 factor drops out due to how vortex line termination is applied.<sup><a id="return-3" href="#footnote-3">[3]</a></sup> Representing the vorticity field $\boldsymbol{\omega}$ using our discrete vortices, the integral over the control volume/area becomes a summation over the bound body vortices $N$ and the shed wake vortices $M$.
 
 ```math
-\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \rho \int_A \mathbf{x} \times \boldsymbol{\omega} \, \text{d}A \right)
+\mathbf{F}_{\text{unsteady}} = - \frac{\partial}{\partial t} \left( \rho \sum_k^{N+M} \mathbf{x}_k \times \left( \Gamma_k \hat{\mathbf{z}} \right) \, \text{d}A \right)
 ```
 <br/>
 
