@@ -1,4 +1,4 @@
-# Previous Methodology (temporary, will be deleted later)
+###  Previous Methodology from original matlab script (temporary writeup section, will be deleted or incorporated later)
 
 ```math
 \mathbf{L}_{\text{steady}} = \rho u_\infty \sum_k \Gamma_{t,k}
@@ -17,6 +17,8 @@ Where circulation is weighted by panel length
 ```math
 \mathbf{L} = \mathbf{L}_{\text{steady}} + \mathbf{L}_{\text{unsteady}} 
 ```
+
+Similar method to the vortex impulse, I think it only uses bound vorticity and fixed length scales for computational simplicity
 
 
 
