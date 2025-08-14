@@ -241,6 +241,8 @@ In summary, the impulse momentum principle allows the unsteady forces on the air
 
 ## Bernoulli's Principle (unsteady potential flow)
 
+(Placeholder Section text)
+(Is fundamentally equivalent to momentum balance applied from a different perspective. Same assumptions are made about potential flow, only rotational sources are present, will have the same caveats. The time derivative needs to be found analytically because the velocity potential is evaluated along a contour that changes with time instead of a fixed control volume. Cant find velocity potential then differentiate, have to use product rule)
 
 ```math
 \rho \frac{\partial \varphi}{\partial t} + \frac{1}{2} \rho u^2 + \rho g h + p = C(t)
