@@ -1,4 +1,6 @@
-###  Previous Methodology from original matlab script (temporary writeup section, will be deleted or incorporated later)
+###  Previous Methodology from original matlab script 
+
+(temporary writeup section, will be deleted or incorporated later)
 
 ```math
 \mathbf{L}_{\text{steady}} = \rho u_\infty \sum_k \Gamma_{t,k}
