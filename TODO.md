@@ -38,3 +38,11 @@
 - [ ] Mesh/node based pressure/flow field plotting
 - [ ] document added mass, basset force
 
+***
+
+- [ ] fix core size smoothing for bound vortices
+- [ ] continue reformatting matrices to take advantage of numpy
+- [ ] explore using classes for info passing and storage
+- [ ] readdress vortex shedding position
+ - [ ] either offset, or use previous timestep location
+ - [ ] make located at stagnation point
