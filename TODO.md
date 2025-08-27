@@ -46,3 +46,4 @@
 - [ ] readdress vortex shedding position
   - [ ] either offset, or use previous timestep location
   - [ ] make located at stagnation point
+- [ ] handle induced velocity as a function, maybe use class structure
