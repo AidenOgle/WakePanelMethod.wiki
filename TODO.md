@@ -44,5 +44,5 @@
 - [ ] continue reformatting matrices to take advantage of numpy
 - [ ] explore using classes for info passing and storage
 - [ ] readdress vortex shedding position
- - [ ] either offset, or use previous timestep location
- - [ ] make located at stagnation point
+  - [ ] either offset, or use previous timestep location
+  - [ ] make located at stagnation point
