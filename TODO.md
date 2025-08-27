@@ -5,7 +5,7 @@
 - [x] ~~offset of initial wakepoint for vortex blob mechanism~~ Limit vortex blobs to wake votices
 - [x] vectorize rollup loops
 - [x] vectorization self influence terms
-- [ ] vortex core merging
+- [ ] ~~vortex core merging~~
 - [ ] rotation and offset point for body geometry definition
   - [ ] define quarterchord point directly, can then be used in moment coeff calculations
 - [ ] refactor code into modules
@@ -47,3 +47,4 @@
   - [ ] either offset, or use previous timestep location
   - [ ] make located at stagnation point
 - [ ] handle induced velocity as a function, maybe use class structure
+- [ ] store undecayed values for wake vortices for kelvin calculation
