@@ -40,11 +40,12 @@
 
 ***
 
-- [ ] fix core size smoothing for bound vortices
+- [ ] fix core size smoothing for bound vortices - make consistent with wake
 - [ ] continue reformatting matrices to take advantage of numpy
 - [ ] explore using classes for info passing and storage
 - [ ] readdress vortex shedding position
   - [ ] either offset, or use previous timestep location
   - [ ] make located at stagnation point
-- [ ] handle induced velocity as a function, maybe use class structure
+- [ ] handle induced velocity as a function
+  - [ ] include core size regularization in function
 - [ ] store undecayed values for wake vortices for kelvin calculation
