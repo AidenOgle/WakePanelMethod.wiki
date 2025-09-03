@@ -435,7 +435,7 @@ Because the strength of previous wake vortices are present in the conservation e
 
 
 [this site]: https://aerodynamics4students.com/subsonic-aerofoil-and-wing-theory/2d-panel-methods.php
-[Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/1-Vortex-Induced-Velocity-Derivation
+[Vortex Biot Savart equation]: https://github.com/AidenOgle/WakePanelMethod/wiki/1---Vortex-Induced-Velocity-Derivation
 [Kutta condition]: https://en.wikipedia.org/wiki/Kutta_condition
 [starting vortex]: https://en.wikipedia.org/wiki/Starting_vortex
 [Kelvin's circulation theorem]: https://en.wikipedia.org/wiki/Kelvin%27s_circulation_theorem
