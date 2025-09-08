@@ -241,7 +241,7 @@ a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\
 \\
 a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
 \\
-\vdots & \vdots & \ddots & \vdots & \vdots & vdots
+\vdots & \vdots & \ddots & \vdots & \vdots & \vdots
 \\
 a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
 \\ \hline
@@ -294,7 +294,7 @@ a_{11}^{\mathrm{panel}}  &  a_{12}^{\mathrm{panel}}  &  \cdots  &  a_{1(N-1)}^{\
 \\
 a_{21}^{\mathrm{panel}}  &  a_{22}^{\mathrm{panel}}  &  \cdots  &  a_{2(N-1)}^{\mathrm{panel}}  &  a_{2N}^{\mathrm{panel}}  &  a_2^{\mathrm{shed}} 
 \\
-\vdots & \vdots & \ddots & \vdots & \vdots & vdots
+\vdots & \vdots & \ddots & \vdots & \vdots & \vdots
 \\
 a_{N1}^{\mathrm{panel}}  &  a_{N2}^{\mathrm{panel}}  &  \cdots  &  a_{N(N-1)}^{\mathrm{panel}}  &  a_{NN}^{\mathrm{panel}}  &  a_N^{\mathrm{shed}} 
 \\ \hline
